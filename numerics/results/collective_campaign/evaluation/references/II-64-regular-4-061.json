@@ -1,0 +1,1 @@
+{"case":"II-64-regular-4-061","complete_cpu_s":9.233475999999996,"complete_wall_s":11.876486791006755,"digest":"f7a64cb77a9efba4cd90e0bde47f7f065b8a4a87a63109733400a6c2ec7ea7ae","meter":{"cpu_s":9.072208,"exit":0,"peak_MiB":323.6875,"status":"ok","stderr":"","wall_s":11.869344874983653},"pool":"reference","status":"ok"}

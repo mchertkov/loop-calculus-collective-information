@@ -1,0 +1,414 @@
+{
+  "rows": [
+    {
+      "seed": 150101,
+      "geometry": "regular",
+      "group": "F",
+      "constant": 1.8285511593774118e-07,
+      "linear": 3.0364521493186913e-05,
+      "quadratic": 0.0006269717581357526,
+      "zero_max": 1.8285511593774118e-07,
+      "reconstruction": 1.0700774745735653e-15
+    },
+    {
+      "seed": 150101,
+      "geometry": "regular",
+      "group": "field",
+      "constant": 1.7295050667790306e-05,
+      "linear": 0.000777821486794584,
+      "quadratic": 0.050552776257958384,
+      "zero_max": 9.682472592931202e-05,
+      "reconstruction": 1.4101540031161153e-15
+    },
+    {
+      "seed": 150101,
+      "geometry": "regular",
+      "group": "retained",
+      "constant": 1.0358534128200397e-05,
+      "linear": 0.0005302756845344289,
+      "quadratic": 0.009085780804704287,
+      "zero_max": 7.932975162491807e-05,
+      "reconstruction": 9.03099752098957e-16
+    },
+    {
+      "seed": 150101,
+      "geometry": "regular",
+      "group": "omitted",
+      "constant": 0.0002583802222152086,
+      "linear": 0.011977952072072164,
+      "quadratic": 6.823245672175442e-17,
+      "zero_max": 0.0008010030675485447,
+      "reconstruction": 2.1546557940621546e-16
+    },
+    {
+      "seed": 150101,
+      "geometry": "irregular",
+      "group": "F",
+      "constant": 0.00024946820044746687,
+      "linear": 0.0005456921203135234,
+      "quadratic": 0.006156445944676792,
+      "zero_max": 0.00024946820044746687,
+      "reconstruction": 5.15853229273236e-16
+    },
+    {
+      "seed": 150101,
+      "geometry": "irregular",
+      "group": "field",
+      "constant": 0.007412087024488972,
+      "linear": 0.06294484017657448,
+      "quadratic": 0.3901464300187549,
+      "zero_max": 0.014139465874375035,
+      "reconstruction": 1.862361176732663e-15
+    },
+    {
+      "seed": 150101,
+      "geometry": "irregular",
+      "group": "retained",
+      "constant": 0.001851251254741688,
+      "linear": 0.007429616422171238,
+      "quadratic": 0.05187970853725893,
+      "zero_max": 0.02861668711239118,
+      "reconstruction": 6.377141653288176e-16
+    },
+    {
+      "seed": 150101,
+      "geometry": "irregular",
+      "group": "omitted",
+      "constant": 0.018117956939903763,
+      "linear": 0.09903660998347474,
+      "quadratic": 8.789265611615822e-17,
+      "zero_max": 0.03505883809543375,
+      "reconstruction": 2.485383426842347e-16
+    },
+    {
+      "seed": 150102,
+      "geometry": "regular",
+      "group": "F",
+      "constant": 2.0303459269399582e-07,
+      "linear": 3.0359024280501856e-05,
+      "quadratic": 0.00013771399524808992,
+      "zero_max": 2.0303459269399582e-07,
+      "reconstruction": 4.945376186858019e-16
+    },
+    {
+      "seed": 150102,
+      "geometry": "regular",
+      "group": "field",
+      "constant": 1.6614121734545628e-05,
+      "linear": 0.0009401826116087733,
+      "quadratic": 0.07190702654068971,
+      "zero_max": 9.41466133566049e-05,
+      "reconstruction": 1.505414716496123e-15
+    },
+    {
+      "seed": 150102,
+      "geometry": "regular",
+      "group": "retained",
+      "constant": 2.125134203513051e-05,
+      "linear": 0.0008580059242161232,
+      "quadratic": 0.011825279002197838,
+      "zero_max": 0.00015981261299063965,
+      "reconstruction": 4.480736528339468e-16
+    },
+    {
+      "seed": 150102,
+      "geometry": "regular",
+      "group": "omitted",
+      "constant": 0.00041268206779339806,
+      "linear": 0.01322642734977843,
+      "quadratic": 5.589664533703045e-17,
+      "zero_max": 0.0015918428042883126,
+      "reconstruction": 1.9077747194506944e-16
+    },
+    {
+      "seed": 150102,
+      "geometry": "irregular",
+      "group": "F",
+      "constant": 3.107797421275649e-05,
+      "linear": 0.00045179791457106155,
+      "quadratic": 0.0010413818205246006,
+      "zero_max": 3.107797421275649e-05,
+      "reconstruction": 4.0500922724611733e-16
+    },
+    {
+      "seed": 150102,
+      "geometry": "irregular",
+      "group": "field",
+      "constant": 0.004793985302114356,
+      "linear": 0.036854236710400556,
+      "quadratic": 0.21061229699462938,
+      "zero_max": 0.01107240773310425,
+      "reconstruction": 4.165830007341054e-15
+    },
+    {
+      "seed": 150102,
+      "geometry": "irregular",
+      "group": "retained",
+      "constant": 0.0011943488608723552,
+      "linear": 0.005167964299093004,
+      "quadratic": 0.02677971106100561,
+      "zero_max": 0.03395430805468386,
+      "reconstruction": 5.952583329135903e-16
+    },
+    {
+      "seed": 150102,
+      "geometry": "irregular",
+      "group": "omitted",
+      "constant": 0.01174923954282477,
+      "linear": 0.050012889642466404,
+      "quadratic": 9.174759717388446e-17,
+      "zero_max": 0.03335280933676099,
+      "reconstruction": 2.6176560918855787e-16
+    },
+    {
+      "seed": 150103,
+      "geometry": "regular",
+      "group": "F",
+      "constant": 2.024576493120378e-07,
+      "linear": 3.1797321669024825e-06,
+      "quadratic": 0.0006515770270860699,
+      "zero_max": 2.024576493120378e-07,
+      "reconstruction": 6.679108898984334e-17
+    },
+    {
+      "seed": 150103,
+      "geometry": "regular",
+      "group": "field",
+      "constant": 9.905056532434925e-06,
+      "linear": 0.0006253839726583607,
+      "quadratic": 0.0415387046954021,
+      "zero_max": 3.797001808084066e-05,
+      "reconstruction": 1.709968091060353e-15
+    },
+    {
+      "seed": 150103,
+      "geometry": "regular",
+      "group": "retained",
+      "constant": 2.000880824433875e-05,
+      "linear": 0.0006055666244214887,
+      "quadratic": 0.00851579378293575,
+      "zero_max": 0.00010639187376387804,
+      "reconstruction": 6.208366103383021e-16
+    },
+    {
+      "seed": 150103,
+      "geometry": "regular",
+      "group": "omitted",
+      "constant": 0.00040344111361564753,
+      "linear": 0.009538547536709522,
+      "quadratic": 6.746146851020916e-17,
+      "zero_max": 0.0013727911943663407,
+      "reconstruction": 1.973564974638853e-16
+    },
+    {
+      "seed": 150103,
+      "geometry": "irregular",
+      "group": "F",
+      "constant": 0.0002997192563451989,
+      "linear": 0.00046078745299360513,
+      "quadratic": 0.002001352532235101,
+      "zero_max": 0.0002997192563451989,
+      "reconstruction": 5.734061534238503e-16
+    },
+    {
+      "seed": 150103,
+      "geometry": "irregular",
+      "group": "field",
+      "constant": 0.004183209077201524,
+      "linear": 0.057965725425245994,
+      "quadratic": 0.40361930874738733,
+      "zero_max": 0.01235195329728464,
+      "reconstruction": 2.2199039481640703e-15
+    },
+    {
+      "seed": 150103,
+      "geometry": "irregular",
+      "group": "retained",
+      "constant": 0.002377392825544019,
+      "linear": 0.009989720630902438,
+      "quadratic": 0.052301840866178596,
+      "zero_max": 0.038017500816489025,
+      "reconstruction": 6.854935998175382e-16
+    },
+    {
+      "seed": 150103,
+      "geometry": "irregular",
+      "group": "omitted",
+      "constant": 0.01984450150301521,
+      "linear": 0.09439717895125538,
+      "quadratic": 1.4031985450123506e-16,
+      "zero_max": 0.033942745586528045,
+      "reconstruction": 3.306320495166659e-16
+    }
+  ],
+  "finite_differences": [
+    {
+      "geometry": "regular",
+      "t": 0.02,
+      "order": 1,
+      "axis": "field",
+      "error": 9.341982742938626e-11
+    },
+    {
+      "geometry": "regular",
+      "t": 0.02,
+      "order": 2,
+      "axis": "field",
+      "error": 1.585900022416098e-10
+    },
+    {
+      "geometry": "regular",
+      "t": 0.02,
+      "order": 1,
+      "axis": "retained",
+      "error": 1.7101120519669166e-10
+    },
+    {
+      "geometry": "regular",
+      "t": 0.02,
+      "order": 2,
+      "axis": "retained",
+      "error": 3.721054575578364e-10
+    },
+    {
+      "geometry": "regular",
+      "t": 0.02,
+      "order": 1,
+      "axis": "omitted",
+      "error": 2.0641824360900785e-10
+    },
+    {
+      "geometry": "regular",
+      "t": 0.02,
+      "order": 2,
+      "axis": "omitted",
+      "error": 2.4515783847434136e-10
+    },
+    {
+      "geometry": "regular",
+      "t": 0.16,
+      "order": 1,
+      "axis": "field",
+      "error": 5.130340596792848e-12
+    },
+    {
+      "geometry": "regular",
+      "t": 0.16,
+      "order": 2,
+      "axis": "field",
+      "error": 8.72356353820436e-11
+    },
+    {
+      "geometry": "regular",
+      "t": 0.16,
+      "order": 1,
+      "axis": "retained",
+      "error": 8.170197851598004e-11
+    },
+    {
+      "geometry": "regular",
+      "t": 0.16,
+      "order": 2,
+      "axis": "retained",
+      "error": 1.6193490992577608e-10
+    },
+    {
+      "geometry": "regular",
+      "t": 0.16,
+      "order": 1,
+      "axis": "omitted",
+      "error": 2.0641827136458346e-10
+    },
+    {
+      "geometry": "regular",
+      "t": 0.16,
+      "order": 2,
+      "axis": "omitted",
+      "error": 2.3211813027224082e-10
+    },
+    {
+      "geometry": "irregular",
+      "t": 0.02,
+      "order": 1,
+      "axis": "field",
+      "error": 2.1934187799388383e-10
+    },
+    {
+      "geometry": "irregular",
+      "t": 0.02,
+      "order": 2,
+      "axis": "field",
+      "error": 7.745698527017453e-11
+    },
+    {
+      "geometry": "irregular",
+      "t": 0.02,
+      "order": 1,
+      "axis": "retained",
+      "error": 1.4557954841620813e-10
+    },
+    {
+      "geometry": "irregular",
+      "t": 0.02,
+      "order": 2,
+      "axis": "retained",
+      "error": 1.0673506523062315e-10
+    },
+    {
+      "geometry": "irregular",
+      "t": 0.02,
+      "order": 1,
+      "axis": "omitted",
+      "error": 1.5727463775760953e-10
+    },
+    {
+      "geometry": "irregular",
+      "t": 0.02,
+      "order": 2,
+      "axis": "omitted",
+      "error": 1.3588252745222462e-10
+    },
+    {
+      "geometry": "irregular",
+      "t": 0.16,
+      "order": 1,
+      "axis": "field",
+      "error": 4.141863518825062e-10
+    },
+    {
+      "geometry": "irregular",
+      "t": 0.16,
+      "order": 2,
+      "axis": "field",
+      "error": 4.284168020340928e-10
+    },
+    {
+      "geometry": "irregular",
+      "t": 0.16,
+      "order": 1,
+      "axis": "retained",
+      "error": 1.2064860221983054e-10
+    },
+    {
+      "geometry": "irregular",
+      "t": 0.16,
+      "order": 2,
+      "axis": "retained",
+      "error": 9.165157521806577e-11
+    },
+    {
+      "geometry": "irregular",
+      "t": 0.16,
+      "order": 1,
+      "axis": "omitted",
+      "error": 1.2694251205758178e-10
+    },
+    {
+      "geometry": "irregular",
+      "t": 0.16,
+      "order": 2,
+      "axis": "omitted",
+      "error": 2.980790614337536e-10
+    }
+  ]
+}

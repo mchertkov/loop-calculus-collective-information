@@ -1,0 +1,2697 @@
+{
+ "evidence": {
+  "gbp": {
+   "verification": {
+    "full": [
+     {
+      "model": "Model",
+      "res": 8.454129063473204e-11,
+      "F_gap": 0.0,
+      "gradient_gap": 4.440892098500626e-16
+     },
+     {
+      "model": "Checker",
+      "res": 8.719314506522302e-11,
+      "F_gap": 5.080380560684716e-13,
+      "gradient_gap": 9.308928627937973e-12
+     }
+    ],
+    "finite_field": [
+     {
+      "method": "GBP",
+      "F_per_site": 0.00012020267497860004,
+      "m_mae": 0.00015800427696487402,
+      "q_mae": 0.0009438714262195738,
+      "max_m": 0.000711236495025358,
+      "max_q": 0.0025205045191112885
+     },
+     {
+      "method": "BP+CCE",
+      "F_per_site": 0.002129953496958592,
+      "m_mae": 0.00247816595476292,
+      "q_mae": 0.00889631035792155,
+      "max_m": 0.009262790485094236,
+      "max_q": 0.021670453357589547
+     }
+    ],
+    "torus": {
+     "physical_configurations": 64,
+     "face_only": 128,
+     "physical_dual": 32,
+     "string": 0.39307722557188546,
+     "spin_pair": 0.3930772255718855
+    }
+   },
+   "compatible_entropy": {
+    "H3": 4.812394230105999,
+    "H2": 4.593318908534249,
+    "shared_edge_MI": 0.21907532157175136,
+    "shared_edges": 4
+   }
+  },
+  "cdl": [
+   {
+    "alpha": 0.1,
+    "D": 36,
+    "rows": [
+     {
+      "rank": 1,
+      "error": 0.9431431228031943,
+      "leading_cost": 1679616
+     },
+     {
+      "rank": 2,
+      "error": 0.624938117147233,
+      "leading_cost": 6718464
+     },
+     {
+      "rank": 3,
+      "error": 0.4078546223691045,
+      "leading_cost": 15116544
+     },
+     {
+      "rank": 4,
+      "error": 0.2561343885022448,
+      "leading_cost": 26873856
+     },
+     {
+      "rank": 5,
+      "error": 0.14261546165446562,
+      "leading_cost": 41990400
+     },
+     {
+      "rank": 6,
+      "error": 0.0,
+      "leading_cost": 60466176
+     }
+    ],
+    "one_face_error": 0.4568368450806102,
+    "two_face_error": 0.0,
+    "single_cost": 46656,
+    "double_cost": 1679616,
+    "published_single": 0.46702127659574466,
+    "published_single_pixel": 0.00425531914893617
+   },
+   {
+    "alpha": 0.4,
+    "D": 36,
+    "rows": [
+     {
+      "rank": 1,
+      "error": 0.28552477853303065,
+      "leading_cost": 1679616
+     },
+     {
+      "rank": 2,
+      "error": 0.05764638225620114,
+      "leading_cost": 6718464
+     },
+     {
+      "rank": 3,
+      "error": 0.011638225777133736,
+      "leading_cost": 15116544
+     },
+     {
+      "rank": 4,
+      "error": 0.0023478438631790127,
+      "leading_cost": 26873856
+     },
+     {
+      "rank": 5,
+      "error": 0.00046464608782984223,
+      "leading_cost": 41990400
+     },
+     {
+      "rank": 6,
+      "error": 0.0,
+      "leading_cost": 60466176
+     }
+    ],
+    "one_face_error": 0.040770671827784426,
+    "two_face_error": 0.0,
+    "single_cost": 46656,
+    "double_cost": 1679616,
+    "published_single": 0.15857142857142856,
+    "published_single_pixel": 0.0014285714285714286
+   }
+  ],
+  "joint": [
+   {
+    "case": "II-32-regular-0-005",
+    "method": "shared-exact",
+    "mi_error": -1.0658141036401503e-14,
+    "site_half_L1": 2.7755575615628914e-15,
+    "pair_half_L1": 2.8449465006019636e-15,
+    "crossing_half_L1": 3.885780586188048e-16,
+    "negative": 0,
+    "median_cpu": 0.06721100000000002,
+    "peak_MiB": 61.4609375,
+    "median_worker_wall": 1.0576436255068984
+   },
+   {
+    "case": "II-32-regular-0-005",
+    "method": "separate-exact",
+    "mi_error": -1.0658141036401503e-14,
+    "site_half_L1": 2.7755575615628914e-15,
+    "pair_half_L1": 2.8449465006019636e-15,
+    "crossing_half_L1": 3.0531133177191805e-16,
+    "negative": 0,
+    "median_cpu": 0.07705399999999996,
+    "peak_MiB": 60.76171875,
+    "median_worker_wall": 0.9804783335130196
+   },
+   {
+    "case": "II-32-regular-0-005",
+    "method": "separate-production",
+    "mi_error": -1.0658141036401503e-14,
+    "site_half_L1": 1.1657824594557553e-08,
+    "pair_half_L1": 1.5185826283958814e-08,
+    "crossing_half_L1": 2.5106204615266137e-09,
+    "negative": 0,
+    "median_cpu": 0.38975399999999993,
+    "peak_MiB": 53.93359375,
+    "median_worker_wall": 1.3576576669584028
+   },
+   {
+    "case": "II-32-regular-0-005",
+    "method": "separate-MPS8",
+    "mi_error": 4.3340516953094266e-08,
+    "site_half_L1": 1.1657824594557553e-08,
+    "pair_half_L1": 1.5185826283958814e-08,
+    "crossing_half_L1": 9.320992214179036e-09,
+    "negative": 0,
+    "median_cpu": 0.3173895,
+    "peak_MiB": 53.59375,
+    "median_worker_wall": 1.1227521254913881
+   },
+   {
+    "case": "II-32-regular-0-005",
+    "method": "matched-separate",
+    "mi_error": 4.3340516953094266e-08,
+    "site_half_L1": 8.291786035563575e-09,
+    "pair_half_L1": 2.1056087325110884e-08,
+    "crossing_half_L1": 1.1130530830349983e-08,
+    "negative": 0,
+    "median_cpu": 0.29027349999999996,
+    "peak_MiB": 57.6640625,
+    "median_worker_wall": 1.1246099375130143
+   },
+   {
+    "case": "II-32-regular-0-005",
+    "method": "shared-MPS8",
+    "mi_error": 4.334050984766691e-08,
+    "site_half_L1": 8.291786035563575e-09,
+    "pair_half_L1": 2.1056087325110884e-08,
+    "crossing_half_L1": 1.1130530871983346e-08,
+    "negative": 0,
+    "median_cpu": 0.27724550000000003,
+    "peak_MiB": 59.69921875,
+    "median_worker_wall": 1.1299449375073891
+   },
+   {
+    "case": "II-32-irregular-0-007",
+    "method": "shared-exact",
+    "mi_error": 1.7763568394002505e-15,
+    "site_half_L1": 2.3314683517128287e-15,
+    "pair_half_L1": 2.3592239273284576e-15,
+    "crossing_half_L1": 4.163336342344337e-16,
+    "negative": 0,
+    "median_cpu": 0.09679350000000003,
+    "peak_MiB": 80.15234375,
+    "median_worker_wall": 1.1265318539808504
+   },
+   {
+    "case": "II-32-irregular-0-007",
+    "method": "separate-exact",
+    "mi_error": 1.7763568394002505e-15,
+    "site_half_L1": 2.3314683517128287e-15,
+    "pair_half_L1": 2.3592239273284576e-15,
+    "crossing_half_L1": 4.163336342344337e-16,
+    "negative": 0,
+    "median_cpu": 0.11088749999999997,
+    "peak_MiB": 81.63671875,
+    "median_worker_wall": 1.0341316665289924
+   },
+   {
+    "case": "II-32-irregular-0-007",
+    "method": "separate-production",
+    "mi_error": 1.7763568394002505e-15,
+    "site_half_L1": 1.2494449325162194e-07,
+    "pair_half_L1": 1.3170468139700464e-07,
+    "crossing_half_L1": 1.236013593558516e-07,
+    "negative": 0,
+    "median_cpu": 0.32539999999999997,
+    "peak_MiB": 57.10546875,
+    "median_worker_wall": 1.1670038744923659
+   },
+   {
+    "case": "II-32-irregular-0-007",
+    "method": "separate-MPS8",
+    "mi_error": -5.3736107119561893e-08,
+    "site_half_L1": 1.2494449325162194e-07,
+    "pair_half_L1": 1.3170468139700464e-07,
+    "crossing_half_L1": 1.2046081032668354e-07,
+    "negative": 0,
+    "median_cpu": 0.3434189999999999,
+    "peak_MiB": 56.72265625,
+    "median_worker_wall": 1.1723949375154916
+   },
+   {
+    "case": "II-32-irregular-0-007",
+    "method": "matched-separate",
+    "mi_error": -5.3736107119561893e-08,
+    "site_half_L1": 2.3947233113164046e-08,
+    "pair_half_L1": 3.3516650427278805e-08,
+    "crossing_half_L1": 9.609324697068544e-09,
+    "negative": 0,
+    "median_cpu": 0.3288895000000001,
+    "peak_MiB": 76.09375,
+    "median_worker_wall": 1.1543181880260818
+   },
+   {
+    "case": "II-32-irregular-0-007",
+    "method": "shared-MPS8",
+    "mi_error": -5.373611422498925e-08,
+    "site_half_L1": 2.3947233113164046e-08,
+    "pair_half_L1": 3.3516650427278805e-08,
+    "crossing_half_L1": 9.60932472482412e-09,
+    "negative": 0,
+    "median_cpu": 0.332899,
+    "peak_MiB": 82.8515625,
+    "median_worker_wall": 1.2013925835199188
+   },
+   {
+    "case": "II-64-regular-0-009",
+    "method": "shared-exact",
+    "mi_error": 7.105427357601002e-14,
+    "site_half_L1": 2.6922908347160046e-15,
+    "pair_half_L1": 2.8171909249863347e-15,
+    "crossing_half_L1": 1.9984014443252818e-15,
+    "negative": 0,
+    "median_cpu": 3.9265480000000004,
+    "peak_MiB": 360.4609375,
+    "median_worker_wall": 5.290870916476706
+   },
+   {
+    "case": "II-64-regular-0-009",
+    "method": "separate-exact",
+    "mi_error": 7.105427357601002e-14,
+    "site_half_L1": 2.6922908347160046e-15,
+    "pair_half_L1": 2.8171909249863347e-15,
+    "crossing_half_L1": 1.887379141862766e-15,
+    "negative": 0,
+    "median_cpu": 4.1531655,
+    "peak_MiB": 361.46484375,
+    "median_worker_wall": 5.2732027920137625
+   },
+   {
+    "case": "II-64-regular-0-009",
+    "method": "separate-production",
+    "mi_error": 7.105427357601002e-14,
+    "site_half_L1": 2.555713798924053e-08,
+    "pair_half_L1": 2.807089566347898e-08,
+    "crossing_half_L1": 1.3504651424911529e-08,
+    "negative": 0,
+    "median_cpu": 3.6162,
+    "peak_MiB": 88.7265625,
+    "median_worker_wall": 4.569768812507391
+   },
+   {
+    "case": "II-64-regular-0-009",
+    "method": "separate-MPS8",
+    "mi_error": 4.1104485148935055e-08,
+    "site_half_L1": 2.555713798924053e-08,
+    "pair_half_L1": 2.807089566347898e-08,
+    "crossing_half_L1": 5.1725096303356644e-08,
+    "negative": 0,
+    "median_cpu": 3.1821194999999998,
+    "peak_MiB": 69.60546875,
+    "median_worker_wall": 4.08963170851348
+   },
+   {
+    "case": "II-64-regular-0-009",
+    "method": "matched-separate",
+    "mi_error": 4.1104485148935055e-08,
+    "site_half_L1": 2.2835983187752262e-08,
+    "pair_half_L1": 3.5978364842925714e-08,
+    "crossing_half_L1": 2.613409090523877e-08,
+    "negative": 0,
+    "median_cpu": 3.1022315,
+    "peak_MiB": 78.24609375,
+    "median_worker_wall": 4.001001333002932
+   },
+   {
+    "case": "II-64-regular-0-009",
+    "method": "shared-MPS8",
+    "mi_error": 4.1104485148935055e-08,
+    "site_half_L1": 2.2835983187752262e-08,
+    "pair_half_L1": 3.5978364842925714e-08,
+    "crossing_half_L1": 2.6134091127283376e-08,
+    "negative": 0,
+    "median_cpu": 3.374761,
+    "peak_MiB": 68.3359375,
+    "median_worker_wall": 4.419220708485227
+   },
+   {
+    "case": "II-64-irregular-0-011",
+    "method": "shared-exact",
+    "mi_error": 2.3447910280083306e-13,
+    "site_half_L1": 3.9968028886505635e-15,
+    "pair_half_L1": 4.052314039881821e-15,
+    "crossing_half_L1": 2.9837243786801082e-15,
+    "negative": 0,
+    "median_cpu": 3.7276705,
+    "peak_MiB": 389.921875,
+    "median_worker_wall": 4.8714861670159735
+   },
+   {
+    "case": "II-64-irregular-0-011",
+    "method": "separate-exact",
+    "mi_error": 2.3447910280083306e-13,
+    "site_half_L1": 3.9968028886505635e-15,
+    "pair_half_L1": 4.052314039881821e-15,
+    "crossing_half_L1": 3.0531133177191805e-15,
+    "negative": 0,
+    "median_cpu": 4.1445505,
+    "peak_MiB": 377.92578125,
+    "median_worker_wall": 5.197264999995241
+   },
+   {
+    "case": "II-64-irregular-0-011",
+    "method": "separate-production",
+    "mi_error": 2.3447910280083306e-13,
+    "site_half_L1": 1.1462110761056854e-05,
+    "pair_half_L1": 1.1462110761056854e-05,
+    "crossing_half_L1": 4.3422725133773765e-06,
+    "negative": 0,
+    "median_cpu": 3.7625675000000003,
+    "peak_MiB": 90.49609375,
+    "median_worker_wall": 4.77785170901916
+   },
+   {
+    "case": "II-64-irregular-0-011",
+    "method": "separate-MPS8",
+    "mi_error": 9.567781980024392e-06,
+    "site_half_L1": 1.1462110761056854e-05,
+    "pair_half_L1": 1.1462110761056854e-05,
+    "crossing_half_L1": 8.877098649148762e-06,
+    "negative": 0,
+    "median_cpu": 3.2890705000000002,
+    "peak_MiB": 74.87109375,
+    "median_worker_wall": 4.204922103963327
+   },
+   {
+    "case": "II-64-irregular-0-011",
+    "method": "matched-separate",
+    "mi_error": 9.567781980024392e-06,
+    "site_half_L1": 9.33676119055371e-06,
+    "pair_half_L1": 1.0393055540569573e-05,
+    "crossing_half_L1": 7.601436153428787e-06,
+    "negative": 0,
+    "median_cpu": 3.2295195000000003,
+    "peak_MiB": 107.7109375,
+    "median_worker_wall": 4.1407069170090836
+   },
+   {
+    "case": "II-64-irregular-0-011",
+    "method": "shared-MPS8",
+    "mi_error": 9.567781980024392e-06,
+    "site_half_L1": 9.33676119055371e-06,
+    "pair_half_L1": 1.0393055540569573e-05,
+    "crossing_half_L1": 7.6014361533732755e-06,
+    "negative": 0,
+    "median_cpu": 3.4086105,
+    "peak_MiB": 91.2265625,
+    "median_worker_wall": 4.47054747902439
+   },
+   {
+    "case": "II-32-regular-0-005",
+    "method": "separate-t16",
+    "mi_error": -1.0658141036401503e-14,
+    "site_half_L1": 2.220446049250313e-15,
+    "pair_half_L1": 2.3037127760972e-15,
+    "crossing_half_L1": 1.3739009929736312e-15,
+    "negative": 0,
+    "median_cpu": 0.12567999999999996,
+    "peak_MiB": 53.65234375,
+    "median_worker_wall": 1.1593944584892597
+   },
+   {
+    "case": "II-32-regular-0-005",
+    "method": "separate-rect7",
+    "mi_error": -1.0658141036401503e-14,
+    "site_half_L1": 1.6231165172381212e-05,
+    "pair_half_L1": 1.62311651724506e-05,
+    "crossing_half_L1": 5.726212666826158e-06,
+    "negative": 0,
+    "median_cpu": 0.11797350000000006,
+    "peak_MiB": 63.21875,
+    "median_worker_wall": 1.1361980834626593
+   },
+   {
+    "case": "II-32-irregular-0-007",
+    "method": "separate-t16",
+    "mi_error": 1.7763568394002505e-15,
+    "site_half_L1": 1.7763568394002505e-15,
+    "pair_half_L1": 1.8041124150158794e-15,
+    "crossing_half_L1": 1.5404344466674047e-15,
+    "negative": 0,
+    "median_cpu": 0.13952149999999996,
+    "peak_MiB": 57.5078125,
+    "median_worker_wall": 1.027151520975167
+   },
+   {
+    "case": "II-32-irregular-0-007",
+    "method": "separate-rect7",
+    "mi_error": 1.7763568394002505e-15,
+    "site_half_L1": 0.033792594615778354,
+    "pair_half_L1": 0.03379259461577838,
+    "crossing_half_L1": 0.009997510859169514,
+    "negative": 11,
+    "median_cpu": 0.133955,
+    "peak_MiB": 76.859375,
+    "median_worker_wall": 0.9898881874687504
+   },
+   {
+    "case": "II-64-regular-0-009",
+    "method": "separate-t16",
+    "mi_error": 7.105427357601002e-14,
+    "site_half_L1": 2.831068712794149e-15,
+    "pair_half_L1": 2.8449465006019636e-15,
+    "crossing_half_L1": 1.8735013540549517e-15,
+    "negative": 0,
+    "median_cpu": 4.309031,
+    "peak_MiB": 296.6171875,
+    "median_worker_wall": 6.275861479021842
+   },
+   {
+    "case": "II-64-regular-0-009",
+    "method": "separate-rect7",
+    "mi_error": 7.105427357601002e-14,
+    "site_half_L1": 3.574254638591401e-05,
+    "pair_half_L1": 3.5742546385941765e-05,
+    "crossing_half_L1": 2.2565383936509753e-05,
+    "negative": 0,
+    "median_cpu": 0.9432715,
+    "peak_MiB": 103.7734375,
+    "median_worker_wall": 1.9146862495108508
+   },
+   {
+    "case": "II-64-irregular-0-011",
+    "method": "separate-t16",
+    "mi_error": 2.3447910280083306e-13,
+    "site_half_L1": 5.3013149425851225e-15,
+    "pair_half_L1": 5.329070518200751e-15,
+    "crossing_half_L1": 2.942091015256665e-15,
+    "negative": 0,
+    "median_cpu": 3.834953,
+    "peak_MiB": 319.80859375,
+    "median_worker_wall": 4.882539625512436
+   },
+   {
+    "case": "II-64-irregular-0-011",
+    "method": "separate-rect7",
+    "mi_error": 2.3447910280083306e-13,
+    "site_half_L1": 0.15748534711542597,
+    "pair_half_L1": 0.15748534711542603,
+    "crossing_half_L1": 0.07788494340008836,
+    "negative": 794,
+    "median_cpu": 1.0189769999999998,
+    "peak_MiB": 110.359375,
+    "median_worker_wall": 1.920161124493461
+   }
+  ],
+  "bridge": [
+   {
+    "shape": "regular",
+    "I": 8.326601341874092,
+    "sum_bridge_I": 8.793588030820759,
+    "TC": [
+     0.5154068298933616,
+     0.5134604862386496,
+     0.561880627185344
+    ]
+   },
+   {
+    "shape": "irregular",
+    "I": 4.030601965250348,
+    "sum_bridge_I": 6.0299536506291265,
+    "TC": [
+     2.582148309478936,
+     2.7570344233570188,
+     3.339831047457176
+    ]
+   }
+  ],
+  "entropy": [
+   {
+    "shape": "regular",
+    "k": 1,
+    "physical": 8.326601341874092,
+    "window_I": 8.793588030820759,
+    "difference": 0.46698668894666717,
+    "excess": [
+     0.5154068298933616,
+     0.5134604862386496,
+     0.561880627185344
+    ]
+   },
+   {
+    "shape": "regular",
+    "k": 2,
+    "physical": 8.326601341874092,
+    "window_I": 8.331578208858252,
+    "difference": 0.004976866984160111,
+    "excess": [
+     0.007378261662637442,
+     0.007038928970281688,
+     0.00944032364875902
+    ]
+   },
+   {
+    "shape": "regular",
+    "k": 3,
+    "physical": 8.326601341874092,
+    "window_I": 8.326995786913555,
+    "difference": 0.00039444503946306497,
+    "excess": [
+     0.0006136534190055443,
+     0.0005007069159947974,
+     0.0007199152955355004
+    ]
+   },
+   {
+    "shape": "regular",
+    "k": 4,
+    "physical": 8.326601341874092,
+    "window_I": 8.326621592061194,
+    "difference": 2.025018710227755e-05,
+    "excess": [
+     3.6779862446323364e-05,
+     2.8054983856051763e-05,
+     4.4584659200097576e-05
+    ]
+   },
+   {
+    "shape": "regular",
+    "k": 5,
+    "physical": 8.326601341874092,
+    "window_I": 8.326602633488584,
+    "difference": 1.2916144918051486e-06,
+    "excess": [
+     2.4843820156661423e-06,
+     1.7921063246717495e-06,
+     2.984873848532743e-06
+    ]
+   },
+   {
+    "shape": "regular",
+    "k": 6,
+    "physical": 8.326601341874092,
+    "window_I": 8.326601391569557,
+    "difference": 4.969546552047177e-08,
+    "excess": [
+     1.2965155882227464e-07,
+     6.928661733240915e-08,
+     1.4924271241056886e-07
+    ]
+   },
+   {
+    "shape": "irregular",
+    "k": 1,
+    "physical": 4.030601965250348,
+    "window_I": 6.0299536506291265,
+    "difference": 1.9993516853787785,
+    "excess": [
+     2.582148309478936,
+     2.7570344233570188,
+     3.339831047457176
+    ]
+   },
+   {
+    "shape": "irregular",
+    "k": 2,
+    "physical": 4.030601965250348,
+    "window_I": 4.295016558630357,
+    "difference": 0.2644145933800086,
+    "excess": [
+     0.24078150293035083,
+     0.2464226392233977,
+     0.2227895487737399
+    ]
+   },
+   {
+    "shape": "irregular",
+    "k": 3,
+    "physical": 4.030601965250348,
+    "window_I": 4.098224043633434,
+    "difference": 0.06762207838308587,
+    "excess": [
+     0.06662162259769744,
+     0.0376281235618956,
+     0.03662766777650628
+    ]
+   },
+   {
+    "shape": "irregular",
+    "k": 4,
+    "physical": 4.030601965250348,
+    "window_I": 4.0468777117161165,
+    "difference": 0.01627574646576857,
+    "excess": [
+     0.016074150234778983,
+     0.0053350445908026956,
+     0.005133448359813109
+    ]
+   },
+   {
+    "shape": "irregular",
+    "k": 5,
+    "physical": 4.030601965250348,
+    "window_I": 4.033599512609891,
+    "difference": 0.0029975473595431623,
+    "excess": [
+     0.00293307774118734,
+     0.0013088022524385678,
+     0.0012443326340818572
+    ]
+   },
+   {
+    "shape": "irregular",
+    "k": 6,
+    "physical": 4.030601965250348,
+    "window_I": 4.031341694327047,
+    "difference": 0.0007397290766988363,
+    "excess": [
+     0.0006942958583193715,
+     0.0006329427526230447,
+     0.0005875095342435799
+    ]
+   }
+  ],
+  "fresh": {
+   "methods": [
+    {
+     "method": "simple",
+     "passed_all": 8,
+     "passed_strong": 4,
+     "refused": 0,
+     "max_strong_error": 0.0005541784943687844,
+     "strong_cpu": 2.186395,
+     "all_cpu": 2.189425,
+     "strong_cold_wall": 6.119598248915281,
+     "peak_MiB": 520.9921875
+    },
+    {
+     "method": "MPS8-full",
+     "passed_all": 8,
+     "passed_strong": 4,
+     "refused": 0,
+     "max_strong_error": 1.5595745594509935e-05,
+     "strong_cpu": 3.070355,
+     "all_cpu": 6.269941,
+     "strong_cold_wall": 7.381347457005177,
+     "peak_MiB": 443.94140625
+    },
+    {
+     "method": "MPS8-4",
+     "passed_all": 6,
+     "passed_strong": 2,
+     "refused": 0,
+     "max_strong_error": 0.04566484762416323,
+     "strong_cpu": 0.8728579999999999,
+     "all_cpu": 1.781234,
+     "strong_cold_wall": 4.7862827510689385,
+     "peak_MiB": 63.109375
+    },
+    {
+     "method": "MPS8-6",
+     "passed_all": 7,
+     "passed_strong": 3,
+     "refused": 0,
+     "max_strong_error": 0.004000861468528072,
+     "strong_cpu": 1.108139,
+     "all_cpu": 2.198335,
+     "strong_cold_wall": 5.0761981250252575,
+     "peak_MiB": 78.6953125
+    },
+    {
+     "method": "MPS8-8",
+     "passed_all": 8,
+     "passed_strong": 4,
+     "refused": 0,
+     "max_strong_error": 0.0005541784943758898,
+     "strong_cpu": 3.585769,
+     "all_cpu": 7.380632,
+     "strong_cold_wall": 7.549916873918846,
+     "peak_MiB": 200.73828125
+    },
+    {
+     "method": "variable",
+     "passed_all": 8,
+     "passed_strong": 4,
+     "refused": 0,
+     "max_strong_error": 0.0005541784943687844,
+     "strong_cpu": 2.209542,
+     "all_cpu": 2.211729,
+     "strong_cold_wall": 5.6502530830330215,
+     "peak_MiB": 552.078125
+    },
+    {
+     "method": "portfolio",
+     "passed_all": 7,
+     "passed_strong": 3,
+     "refused": 0,
+     "max_strong_error": 0.0017431640650382718,
+     "strong_cpu": 4.367936,
+     "all_cpu": 4.370009,
+     "strong_cold_wall": 8.219677707005758,
+     "peak_MiB": 700.28125
+    }
+   ],
+   "cases": [
+    {
+     "key": [
+      16,
+      194338902,
+      "regular",
+      1.1,
+      0.001
+     ],
+     "policy": "simple",
+     "route": "physical coupling bound",
+     "error": 6.723346733645912e-05,
+     "cpu": 0.0007030000000000092,
+     "cold_wall": 1.5138677909853868,
+     "peak_MiB": 48.390625
+    },
+    {
+     "key": [
+      16,
+      194338902,
+      "regular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-full",
+     "route": "dense rank-eight",
+     "error": -3.534672554650342e-14,
+     "cpu": 0.228348,
+     "cold_wall": 1.4303350829868577,
+     "peak_MiB": 75.05859375
+    },
+    {
+     "key": [
+      16,
+      194338902,
+      "regular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-4",
+     "route": "fixed observable window",
+     "error": -1.3160944556389609e-11,
+     "cpu": 0.177334,
+     "cold_wall": 1.2189255420234986,
+     "peak_MiB": 56.3984375
+    },
+    {
+     "key": [
+      16,
+      194338902,
+      "regular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-6",
+     "route": "fixed observable window",
+     "error": 1.251776460264864e-14,
+     "cpu": 0.21709600000000007,
+     "cold_wall": 1.4904180830344558,
+     "peak_MiB": 71.44921875
+    },
+    {
+     "key": [
+      16,
+      194338902,
+      "regular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-8",
+     "route": "fixed observable window",
+     "error": -2.656208586415687e-14,
+     "cpu": 0.8137170000000001,
+     "cold_wall": 1.9892877920065075,
+     "peak_MiB": 176.140625
+    },
+    {
+     "key": [
+      16,
+      194338902,
+      "regular",
+      1.1,
+      0.001
+     ],
+     "policy": "variable",
+     "route": "physical coupling interval",
+     "error": 6.723346733645912e-05,
+     "cpu": 0.00033799999999994945,
+     "cold_wall": 0.9441136250388809,
+     "peak_MiB": 50.6640625
+    },
+    {
+     "key": [
+      16,
+      194338902,
+      "regular",
+      1.1,
+      0.001
+     ],
+     "policy": "portfolio",
+     "route": "physical coupling interval",
+     "error": 6.723346733645912e-05,
+     "cpu": 0.0003509999999999902,
+     "cold_wall": 0.8422042079619132,
+     "peak_MiB": 50.41796875
+    },
+    {
+     "key": [
+      16,
+      194338902,
+      "regular",
+      1.1,
+      1.75
+     ],
+     "policy": "simple",
+     "route": "full rank-eight entropy",
+     "error": -1.3787271768705978e-07,
+     "cpu": 0.23991099999999999,
+     "cold_wall": 1.2121963749523275,
+     "peak_MiB": 72.4921875
+    },
+    {
+     "key": [
+      16,
+      194338902,
+      "regular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-full",
+     "route": "dense rank-eight",
+     "error": -1.3787271768705978e-07,
+     "cpu": 0.215132,
+     "cold_wall": 1.2182862079935148,
+     "peak_MiB": 69.8984375
+    },
+    {
+     "key": [
+      16,
+      194338902,
+      "regular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-4",
+     "route": "fixed observable window",
+     "error": 2.9768259677709352e-05,
+     "cpu": 0.131876,
+     "cold_wall": 1.0274773749988526,
+     "peak_MiB": 56.015625
+    },
+    {
+     "key": [
+      16,
+      194338902,
+      "regular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-6",
+     "route": "fixed observable window",
+     "error": -9.16899569602947e-08,
+     "cpu": 0.1712729999999999,
+     "cold_wall": 0.9707324579940178,
+     "peak_MiB": 69.734375
+    },
+    {
+     "key": [
+      16,
+      194338902,
+      "regular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-8",
+     "route": "fixed observable window",
+     "error": -1.377683602754587e-07,
+     "cpu": 0.700856,
+     "cold_wall": 1.5763695419882424,
+     "peak_MiB": 180.42578125
+    },
+    {
+     "key": [
+      16,
+      194338902,
+      "regular",
+      1.1,
+      1.75
+     ],
+     "policy": "variable",
+     "route": "rank-eight observable-window estimate",
+     "error": -9.121374909604185e-05,
+     "cpu": 0.1666249999999999,
+     "cold_wall": 0.9875024170032702,
+     "peak_MiB": 55.5078125
+    },
+    {
+     "key": [
+      16,
+      194338902,
+      "regular",
+      1.1,
+      1.75
+     ],
+     "policy": "portfolio",
+     "route": "full entropy of rank-eight exterior",
+     "error": -1.3787271768705978e-07,
+     "cpu": 0.37995899999999994,
+     "cold_wall": 1.3534339999896474,
+     "peak_MiB": 79.59765625
+    },
+    {
+     "key": [
+      16,
+      387483812,
+      "irregular",
+      1.1,
+      0.001
+     ],
+     "policy": "simple",
+     "route": "physical coupling bound",
+     "error": 6.610286467741594e-05,
+     "cpu": 0.0008810000000000207,
+     "cold_wall": 1.0254693750175647,
+     "peak_MiB": 50.4609375
+    },
+    {
+     "key": [
+      16,
+      387483812,
+      "irregular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-full",
+     "route": "dense rank-eight",
+     "error": 6.525405216173397e-13,
+     "cpu": 0.20149800000000007,
+     "cold_wall": 1.1209905839641578,
+     "peak_MiB": 74.0
+    },
+    {
+     "key": [
+      16,
+      387483812,
+      "irregular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-4",
+     "route": "fixed observable window",
+     "error": 6.745833960875025e-10,
+     "cpu": 0.17043799999999998,
+     "cold_wall": 1.0106952909845859,
+     "peak_MiB": 58.74609375
+    },
+    {
+     "key": [
+      16,
+      387483812,
+      "irregular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-6",
+     "route": "fixed observable window",
+     "error": 1.0110768958182526e-09,
+     "cpu": 0.18882699999999997,
+     "cold_wall": 1.025285417039413,
+     "peak_MiB": 73.39453125
+    },
+    {
+     "key": [
+      16,
+      387483812,
+      "irregular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-8",
+     "route": "fixed observable window",
+     "error": 1.2018065015384494e-10,
+     "cpu": 0.704975,
+     "cold_wall": 1.5956453339895234,
+     "peak_MiB": 185.47265625
+    },
+    {
+     "key": [
+      16,
+      387483812,
+      "irregular",
+      1.1,
+      0.001
+     ],
+     "policy": "variable",
+     "route": "physical coupling interval",
+     "error": 6.610286467741594e-05,
+     "cpu": 0.0008469999999999311,
+     "cold_wall": 0.8741739160032012,
+     "peak_MiB": 50.27734375
+    },
+    {
+     "key": [
+      16,
+      387483812,
+      "irregular",
+      1.1,
+      0.001
+     ],
+     "policy": "portfolio",
+     "route": "physical coupling interval",
+     "error": 6.610286467741594e-05,
+     "cpu": 0.0008179999999999854,
+     "cold_wall": 0.8392911669798195,
+     "peak_MiB": 50.5234375
+    },
+    {
+     "key": [
+      16,
+      387483812,
+      "irregular",
+      1.1,
+      1.75
+     ],
+     "policy": "simple",
+     "route": "full rank-eight entropy",
+     "error": -1.5595745594509935e-05,
+     "cpu": 0.263066,
+     "cold_wall": 1.3882255829521455,
+     "peak_MiB": 70.265625
+    },
+    {
+     "key": [
+      16,
+      387483812,
+      "irregular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-full",
+     "route": "dense rank-eight",
+     "error": -1.5595745594509935e-05,
+     "cpu": 0.25812999999999997,
+     "cold_wall": 1.364320958033204,
+     "peak_MiB": 72.9140625
+    },
+    {
+     "key": [
+      16,
+      387483812,
+      "irregular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-4",
+     "route": "fixed observable window",
+     "error": 0.04566484762416323,
+     "cpu": 0.20170699999999997,
+     "cold_wall": 1.2518588750390336,
+     "peak_MiB": 59.04296875
+    },
+    {
+     "key": [
+      16,
+      387483812,
+      "irregular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-6",
+     "route": "fixed observable window",
+     "error": 0.0009786739070900552,
+     "cpu": 0.26635600000000015,
+     "cold_wall": 1.4879117090022191,
+     "peak_MiB": 73.33984375
+    },
+    {
+     "key": [
+      16,
+      387483812,
+      "irregular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-8",
+     "route": "fixed observable window",
+     "error": 2.1674231550861123e-05,
+     "cpu": 0.7203630000000001,
+     "cold_wall": 1.7212242909590714,
+     "peak_MiB": 180.3984375
+    },
+    {
+     "key": [
+      16,
+      387483812,
+      "irregular",
+      1.1,
+      1.75
+     ],
+     "policy": "variable",
+     "route": "rank-eight observable-window estimate",
+     "error": -0.000184722229160883,
+     "cpu": 0.35005,
+     "cold_wall": 1.2520069580059499,
+     "peak_MiB": 116.14453125
+    },
+    {
+     "key": [
+      16,
+      387483812,
+      "irregular",
+      1.1,
+      1.75
+     ],
+     "policy": "portfolio",
+     "route": "sampled rank-eight law",
+     "error": 0.0017431640650382718,
+     "cpu": 0.600712,
+     "cold_wall": 1.467590290994849,
+     "peak_MiB": 138.91796875
+    },
+    {
+     "key": [
+      20,
+      546602351,
+      "regular",
+      1.1,
+      0.001
+     ],
+     "policy": "simple",
+     "route": "physical coupling bound",
+     "error": 0.00011096014660464518,
+     "cpu": 0.0009050000000000447,
+     "cold_wall": 0.7885035410290584,
+     "peak_MiB": 50.33984375
+    },
+    {
+     "key": [
+      20,
+      546602351,
+      "regular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-full",
+     "route": "dense rank-eight",
+     "error": 3.421568584016654e-14,
+     "cpu": 1.396612,
+     "cold_wall": 2.6735059170168824,
+     "peak_MiB": 425.2890625
+    },
+    {
+     "key": [
+      20,
+      546602351,
+      "regular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-4",
+     "route": "fixed observable window",
+     "error": 2.9714106175582344e-11,
+     "cpu": 0.23744700000000007,
+     "cold_wall": 1.1998508750111796,
+     "peak_MiB": 57.12109375
+    },
+    {
+     "key": [
+      20,
+      546602351,
+      "regular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-6",
+     "route": "fixed observable window",
+     "error": 1.341982081015658e-14,
+     "cpu": 0.32730799999999993,
+     "cold_wall": 1.602387249993626,
+     "peak_MiB": 71.8984375
+    },
+    {
+     "key": [
+      20,
+      546602351,
+      "regular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-8",
+     "route": "fixed observable window",
+     "error": 4.184153024056059e-14,
+     "cpu": 1.098459,
+     "cold_wall": 2.059067291964311,
+     "peak_MiB": 200.73828125
+    },
+    {
+     "key": [
+      20,
+      546602351,
+      "regular",
+      1.1,
+      0.001
+     ],
+     "policy": "variable",
+     "route": "physical coupling interval",
+     "error": 0.00011096014660464518,
+     "cpu": 0.0005649999999999267,
+     "cold_wall": 0.8049659579992294,
+     "peak_MiB": 50.625
+    },
+    {
+     "key": [
+      20,
+      546602351,
+      "regular",
+      1.1,
+      0.001
+     ],
+     "policy": "portfolio",
+     "route": "physical coupling interval",
+     "error": 0.00011096014660464518,
+     "cpu": 0.0003810000000000757,
+     "cold_wall": 0.8979022910352796,
+     "peak_MiB": 50.87109375
+    },
+    {
+     "key": [
+      20,
+      546602351,
+      "regular",
+      1.1,
+      1.75
+     ],
+     "policy": "simple",
+     "route": "variable windows on rank eight",
+     "error": -3.196722951948061e-05,
+     "cpu": 0.22225499999999998,
+     "cold_wall": 1.026972374995239,
+     "peak_MiB": 59.421875
+    },
+    {
+     "key": [
+      20,
+      546602351,
+      "regular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-full",
+     "route": "dense rank-eight",
+     "error": 2.6245743356412277e-09,
+     "cpu": 1.203449,
+     "cold_wall": 2.093314833007753,
+     "peak_MiB": 443.94140625
+    },
+    {
+     "key": [
+      20,
+      546602351,
+      "regular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-4",
+     "route": "fixed observable window",
+     "error": 2.8192374809776766e-05,
+     "cpu": 0.20271800000000006,
+     "cold_wall": 1.0259677920257673,
+     "peak_MiB": 56.95703125
+    },
+    {
+     "key": [
+      20,
+      546602351,
+      "regular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-6",
+     "route": "fixed observable window",
+     "error": 1.2684590267042495e-07,
+     "cpu": 0.283393,
+     "cold_wall": 1.1264833750319667,
+     "peak_MiB": 76.9921875
+    },
+    {
+     "key": [
+      20,
+      546602351,
+      "regular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-8",
+     "route": "fixed observable window",
+     "error": 2.8974476151688577e-09,
+     "cpu": 1.125632,
+     "cold_wall": 2.200555457966402,
+     "peak_MiB": 177.71484375
+    },
+    {
+     "key": [
+      20,
+      546602351,
+      "regular",
+      1.1,
+      1.75
+     ],
+     "policy": "variable",
+     "route": "rank-eight observable-window estimate",
+     "error": -3.196722951948061e-05,
+     "cpu": 0.2563369999999999,
+     "cold_wall": 1.0969631660263985,
+     "peak_MiB": 59.296875
+    },
+    {
+     "key": [
+      20,
+      546602351,
+      "regular",
+      1.1,
+      1.75
+     ],
+     "policy": "portfolio",
+     "route": "sampled rank-eight law",
+     "error": -0.00012272306637051145,
+     "cpu": 0.575703,
+     "cold_wall": 1.3830310830380768,
+     "peak_MiB": 69.9609375
+    },
+    {
+     "key": [
+      20,
+      962848850,
+      "irregular",
+      1.1,
+      0.001
+     ],
+     "policy": "simple",
+     "route": "physical coupling bound",
+     "error": 0.00011815517080961913,
+     "cpu": 0.0005410000000000137,
+     "cold_wall": 0.8793257910292596,
+     "peak_MiB": 50.65234375
+    },
+    {
+     "key": [
+      20,
+      962848850,
+      "irregular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-full",
+     "route": "dense rank-eight",
+     "error": 2.634863854877878e-11,
+     "cpu": 1.373128,
+     "cold_wall": 2.5687792919925414,
+     "peak_MiB": 439.03515625
+    },
+    {
+     "key": [
+      20,
+      962848850,
+      "irregular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-4",
+     "route": "fixed observable window",
+     "error": 8.77250461162049e-09,
+     "cpu": 0.323157,
+     "cold_wall": 1.4023607080453075,
+     "peak_MiB": 63.109375
+    },
+    {
+     "key": [
+      20,
+      962848850,
+      "irregular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-6",
+     "route": "fixed observable window",
+     "error": 2.7193022278382273e-09,
+     "cpu": 0.35696499999999987,
+     "cold_wall": 1.4059430420165882,
+     "peak_MiB": 75.7421875
+    },
+    {
+     "key": [
+      20,
+      962848850,
+      "irregular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-8",
+     "route": "fixed observable window",
+     "error": -5.1921800192644696e-12,
+     "cpu": 1.177712,
+     "cold_wall": 2.3956039170152508,
+     "peak_MiB": 182.51953125
+    },
+    {
+     "key": [
+      20,
+      962848850,
+      "irregular",
+      1.1,
+      0.001
+     ],
+     "policy": "variable",
+     "route": "physical coupling interval",
+     "error": 0.00011815517080961913,
+     "cpu": 0.0004369999999999097,
+     "cold_wall": 0.9178992499946617,
+     "peak_MiB": 50.578125
+    },
+    {
+     "key": [
+      20,
+      962848850,
+      "irregular",
+      1.1,
+      0.001
+     ],
+     "policy": "portfolio",
+     "route": "physical coupling interval",
+     "error": 0.00011815517080961913,
+     "cpu": 0.0005230000000000512,
+     "cold_wall": 0.9959238329902291,
+     "peak_MiB": 50.1953125
+    },
+    {
+     "key": [
+      20,
+      962848850,
+      "irregular",
+      1.1,
+      1.75
+     ],
+     "policy": "simple",
+     "route": "variable windows on rank eight",
+     "error": 0.0005541784943687844,
+     "cpu": 1.461163,
+     "cold_wall": 2.492203916015569,
+     "peak_MiB": 520.9921875
+    },
+    {
+     "key": [
+      20,
+      962848850,
+      "irregular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-full",
+     "route": "dense rank-eight",
+     "error": 1.331616803668112e-05,
+     "cpu": 1.393644,
+     "cold_wall": 2.705425457970705,
+     "peak_MiB": 412.8203125
+    },
+    {
+     "key": [
+      20,
+      962848850,
+      "irregular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-4",
+     "route": "fixed observable window",
+     "error": 0.026206372834979064,
+     "cpu": 0.3365569999999999,
+     "cold_wall": 1.480978709005285,
+     "peak_MiB": 61.46484375
+    },
+    {
+     "key": [
+      20,
+      962848850,
+      "irregular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-6",
+     "route": "fixed observable window",
+     "error": 0.004000861468528072,
+     "cpu": 0.38711700000000004,
+     "cold_wall": 1.4910705829970539,
+     "peak_MiB": 78.6953125
+    },
+    {
+     "key": [
+      20,
+      962848850,
+      "irregular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-8",
+     "route": "fixed observable window",
+     "error": 0.0005541784943758898,
+     "cpu": 1.038918,
+     "cold_wall": 2.0517675830051303,
+     "peak_MiB": 178.12109375
+    },
+    {
+     "key": [
+      20,
+      962848850,
+      "irregular",
+      1.1,
+      1.75
+     ],
+     "policy": "variable",
+     "route": "rank-eight observable-window estimate",
+     "error": 0.0005541784943687844,
+     "cpu": 1.4365300000000003,
+     "cold_wall": 2.313780541997403,
+     "peak_MiB": 552.078125
+    },
+    {
+     "key": [
+      20,
+      962848850,
+      "irregular",
+      1.1,
+      1.75
+     ],
+     "policy": "portfolio",
+     "route": "full entropy of rank-eight exterior",
+     "error": 1.331616803668112e-05,
+     "cpu": 2.811562,
+     "cold_wall": 4.015622332983185,
+     "peak_MiB": 700.28125
+    }
+   ]
+  },
+  "retrospective": {
+   "methods": [
+    {
+     "method": "simple",
+     "passed_all": 8,
+     "passed_strong": 4,
+     "refused": 0,
+     "max_strong_error": 0.00013277812890244434,
+     "strong_cpu": 1.2984819999999981,
+     "all_cpu": 1.3010369999999996,
+     "strong_cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "method": "MPS8-full",
+     "passed_all": 8,
+     "passed_strong": 4,
+     "refused": 0,
+     "max_strong_error": 5.404729046176726e-05,
+     "strong_cpu": 2.9195819999999983,
+     "all_cpu": 5.893424999999997,
+     "strong_cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "method": "MPS8-4",
+     "passed_all": 6,
+     "passed_strong": 2,
+     "refused": 0,
+     "max_strong_error": 0.016058747497556425,
+     "strong_cpu": 0.8600410000000025,
+     "all_cpu": 1.642374000000004,
+     "strong_cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "method": "MPS8-6",
+     "passed_all": 6,
+     "passed_strong": 2,
+     "refused": 0,
+     "max_strong_error": 0.004291258550098043,
+     "strong_cpu": 1.0493629999999965,
+     "all_cpu": 1.9866709999999945,
+     "strong_cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "method": "MPS8-8",
+     "passed_all": 8,
+     "passed_strong": 4,
+     "refused": 0,
+     "max_strong_error": 7.71727753487994e-05,
+     "strong_cpu": 3.674787000000001,
+     "all_cpu": 7.1848690000000035,
+     "strong_cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "method": "variable",
+     "passed_all": 8,
+     "passed_strong": 4,
+     "refused": 0,
+     "max_strong_error": 0.00013277812890244434,
+     "strong_cpu": 1.6568459999999978,
+     "all_cpu": 1.659400999999999,
+     "strong_cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "method": "portfolio",
+     "passed_all": 7,
+     "passed_strong": 3,
+     "refused": 0,
+     "max_strong_error": 0.0010474485267941702,
+     "strong_cpu": 3.780950000000001,
+     "all_cpu": 3.782573,
+     "strong_cold_wall": null,
+     "peak_MiB": null
+    }
+   ],
+   "cases": [
+    {
+     "key": [
+      16,
+      129500433,
+      "regular",
+      1.1,
+      0.001
+     ],
+     "policy": "simple",
+     "route": "physical coupling interval",
+     "error": 7.315385536635915e-05,
+     "cpu": 0.0003469999999999862,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      16,
+      129500433,
+      "regular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-full",
+     "route": "dense rank-eight",
+     "error": -4.218153604185204e-14,
+     "cpu": 0.20323000000000002,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      16,
+      129500433,
+      "regular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-4",
+     "route": "fixed observable window",
+     "error": 1.542784650032658e-11,
+     "cpu": 0.13091399999999997,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      16,
+      129500433,
+      "regular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-6",
+     "route": "fixed observable window",
+     "error": 2.327998904760875e-14,
+     "cpu": 0.19062599999999996,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      16,
+      129500433,
+      "regular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-8",
+     "route": "fixed observable window",
+     "error": -3.001071613439876e-14,
+     "cpu": 0.691533,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      16,
+      129500433,
+      "regular",
+      1.1,
+      0.001
+     ],
+     "policy": "variable",
+     "route": "physical coupling interval",
+     "error": 7.315385536635915e-05,
+     "cpu": 0.0003469999999999862,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      16,
+      129500433,
+      "regular",
+      1.1,
+      0.001
+     ],
+     "policy": "portfolio",
+     "route": "physical coupling interval",
+     "error": 7.315385536635915e-05,
+     "cpu": 0.0002249999999999197,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      16,
+      129500433,
+      "regular",
+      1.1,
+      1.75
+     ],
+     "policy": "simple",
+     "route": "dense rank-eight",
+     "error": -9.756683994055493e-08,
+     "cpu": 0.182728,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      16,
+      129500433,
+      "regular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-full",
+     "route": "dense rank-eight",
+     "error": -9.756683994055493e-08,
+     "cpu": 0.182728,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      16,
+      129500433,
+      "regular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-4",
+     "route": "fixed observable window",
+     "error": 3.518470852093003e-05,
+     "cpu": 0.15735999999999972,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      16,
+      129500433,
+      "regular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-6",
+     "route": "fixed observable window",
+     "error": 3.250983482416814e-08,
+     "cpu": 0.2217629999999997,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      16,
+      129500433,
+      "regular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-8",
+     "route": "fixed observable window",
+     "error": -9.71271347793845e-08,
+     "cpu": 0.7664239999999998,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      16,
+      129500433,
+      "regular",
+      1.1,
+      1.75
+     ],
+     "policy": "variable",
+     "route": "rank-eight observable-window estimate",
+     "error": -3.86239369820629e-05,
+     "cpu": 0.179184,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      16,
+      129500433,
+      "regular",
+      1.1,
+      1.75
+     ],
+     "policy": "portfolio",
+     "route": "sampled rank-eight law",
+     "error": 0.0010474485267941702,
+     "cpu": 0.46188100000000043,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      16,
+      534657218,
+      "irregular",
+      1.1,
+      0.001
+     ],
+     "policy": "simple",
+     "route": "physical coupling interval",
+     "error": 7.341539507248326e-05,
+     "cpu": 0.0006529999999997926,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      16,
+      534657218,
+      "irregular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-full",
+     "route": "dense rank-eight",
+     "error": 4.150624288712379e-12,
+     "cpu": 0.1793819999999995,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      16,
+      534657218,
+      "irregular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-4",
+     "route": "fixed observable window",
+     "error": 2.7790857393128476e-09,
+     "cpu": 0.16520500000000027,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      16,
+      534657218,
+      "irregular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-6",
+     "route": "fixed observable window",
+     "error": 7.008050806334154e-10,
+     "cpu": 0.18927300000000002,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      16,
+      534657218,
+      "irregular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-8",
+     "route": "fixed observable window",
+     "error": 3.7714931178101097e-10,
+     "cpu": 0.6521220000000003,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      16,
+      534657218,
+      "irregular",
+      1.1,
+      0.001
+     ],
+     "policy": "variable",
+     "route": "physical coupling interval",
+     "error": 7.341539507248326e-05,
+     "cpu": 0.0006529999999997926,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      16,
+      534657218,
+      "irregular",
+      1.1,
+      0.001
+     ],
+     "policy": "portfolio",
+     "route": "physical coupling interval",
+     "error": 7.341539507248326e-05,
+     "cpu": 0.0005220000000001335,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      16,
+      534657218,
+      "irregular",
+      1.1,
+      1.75
+     ],
+     "policy": "simple",
+     "route": "dense rank-eight",
+     "error": -5.404729046176726e-05,
+     "cpu": 0.21607800000000044,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      16,
+      534657218,
+      "irregular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-full",
+     "route": "dense rank-eight",
+     "error": -5.404729046176726e-05,
+     "cpu": 0.21607800000000044,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      16,
+      534657218,
+      "irregular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-4",
+     "route": "fixed observable window",
+     "error": 0.014774927709166441,
+     "cpu": 0.18822700000000037,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      16,
+      534657218,
+      "irregular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-6",
+     "route": "fixed observable window",
+     "error": 0.004291258550098043,
+     "cpu": 0.2128589999999999,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      16,
+      534657218,
+      "irregular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-8",
+     "route": "fixed observable window",
+     "error": 6.608298546240121e-05,
+     "cpu": 0.7469979999999996,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      16,
+      534657218,
+      "irregular",
+      1.1,
+      1.75
+     ],
+     "policy": "variable",
+     "route": "rank-eight observable-window estimate",
+     "error": -5.8877056689610185e-05,
+     "cpu": 0.5779860000000001,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      16,
+      534657218,
+      "irregular",
+      1.1,
+      1.75
+     ],
+     "policy": "portfolio",
+     "route": "full entropy of rank-eight exterior",
+     "error": -5.404729046176726e-05,
+     "cpu": 0.6918799999999994,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      20,
+      880100976,
+      "regular",
+      1.1,
+      0.001
+     ],
+     "policy": "simple",
+     "route": "physical coupling interval",
+     "error": 0.0001151106825447247,
+     "cpu": 0.0006190000000003693,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      20,
+      880100976,
+      "regular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-full",
+     "route": "dense rank-eight",
+     "error": 1.1167455848948293e-13,
+     "cpu": 1.3867279999999997,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      20,
+      880100976,
+      "regular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-4",
+     "route": "fixed observable window",
+     "error": 2.245857666505202e-11,
+     "cpu": 0.2419500000000001,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      20,
+      880100976,
+      "regular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-6",
+     "route": "fixed observable window",
+     "error": 9.069134332406747e-14,
+     "cpu": 0.26468399999999903,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      20,
+      880100976,
+      "regular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-8",
+     "route": "fixed observable window",
+     "error": 1.1200762539687048e-13,
+     "cpu": 1.1208410000000004,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      20,
+      880100976,
+      "regular",
+      1.1,
+      0.001
+     ],
+     "policy": "variable",
+     "route": "physical coupling interval",
+     "error": 0.0001151106825447247,
+     "cpu": 0.0006190000000003693,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      20,
+      880100976,
+      "regular",
+      1.1,
+      0.001
+     ],
+     "policy": "portfolio",
+     "route": "physical coupling interval",
+     "error": 0.0001151106825447247,
+     "cpu": 0.0002799999999991698,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      20,
+      880100976,
+      "regular",
+      1.1,
+      1.75
+     ],
+     "policy": "simple",
+     "route": "rank-eight observable-window estimate",
+     "error": -4.9394199178820486e-05,
+     "cpu": 0.33596699999999835,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      20,
+      880100976,
+      "regular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-full",
+     "route": "dense rank-eight",
+     "error": 1.222259413680149e-07,
+     "cpu": 1.319025,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      20,
+      880100976,
+      "regular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-4",
+     "route": "fixed observable window",
+     "error": 3.640008851490961e-05,
+     "cpu": 0.24029400000000045,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      20,
+      880100976,
+      "regular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-6",
+     "route": "fixed observable window",
+     "error": 2.583499423280955e-07,
+     "cpu": 0.2843929999999997,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      20,
+      880100976,
+      "regular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-8",
+     "route": "fixed observable window",
+     "error": 1.2254823289481465e-07,
+     "cpu": 1.1030040000000003,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      20,
+      880100976,
+      "regular",
+      1.1,
+      1.75
+     ],
+     "policy": "variable",
+     "route": "rank-eight observable-window estimate",
+     "error": -4.9394199178820486e-05,
+     "cpu": 0.33596699999999835,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      20,
+      880100976,
+      "regular",
+      1.1,
+      1.75
+     ],
+     "policy": "portfolio",
+     "route": "sampled rank-eight law",
+     "error": 0.0006598319151791543,
+     "cpu": 0.6560459999999999,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      20,
+      1016551392,
+      "irregular",
+      1.1,
+      0.001
+     ],
+     "policy": "simple",
+     "route": "physical coupling interval",
+     "error": 0.00011500649966147785,
+     "cpu": 0.0009360000000011581,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      20,
+      1016551392,
+      "irregular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-full",
+     "route": "dense rank-eight",
+     "error": 1.2884832090165332e-12,
+     "cpu": 1.204502999999999,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      20,
+      1016551392,
+      "irregular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-4",
+     "route": "fixed observable window",
+     "error": -1.07562758352997e-08,
+     "cpu": 0.24426400000000115,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      20,
+      1016551392,
+      "irregular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-6",
+     "route": "fixed observable window",
+     "error": -2.2696330231886108e-10,
+     "cpu": 0.292724999999999,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      20,
+      1016551392,
+      "irregular",
+      1.1,
+      0.001
+     ],
+     "policy": "MPS8-8",
+     "route": "fixed observable window",
+     "error": 2.9976056359348746e-11,
+     "cpu": 1.045586000000002,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      20,
+      1016551392,
+      "irregular",
+      1.1,
+      0.001
+     ],
+     "policy": "variable",
+     "route": "physical coupling interval",
+     "error": 0.00011500649966147785,
+     "cpu": 0.0009360000000011581,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      20,
+      1016551392,
+      "irregular",
+      1.1,
+      0.001
+     ],
+     "policy": "portfolio",
+     "route": "physical coupling interval",
+     "error": 0.00011500649966147785,
+     "cpu": 0.0005959999999998189,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      20,
+      1016551392,
+      "irregular",
+      1.1,
+      1.75
+     ],
+     "policy": "simple",
+     "route": "rank-eight observable-window estimate",
+     "error": -0.00013277812890244434,
+     "cpu": 0.5637089999999993,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      20,
+      1016551392,
+      "irregular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-full",
+     "route": "dense rank-eight",
+     "error": 8.889880405149597e-07,
+     "cpu": 1.201750999999998,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      20,
+      1016551392,
+      "irregular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-4",
+     "route": "fixed observable window",
+     "error": 0.016058747497556425,
+     "cpu": 0.27416000000000196,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      20,
+      1016551392,
+      "irregular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-6",
+     "route": "fixed observable window",
+     "error": 0.0011167171344936833,
+     "cpu": 0.3303479999999972,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      20,
+      1016551392,
+      "irregular",
+      1.1,
+      1.75
+     ],
+     "policy": "MPS8-8",
+     "route": "fixed observable window",
+     "error": 7.71727753487994e-05,
+     "cpu": 1.0583610000000014,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      20,
+      1016551392,
+      "irregular",
+      1.1,
+      1.75
+     ],
+     "policy": "variable",
+     "route": "rank-eight observable-window estimate",
+     "error": -0.00013277812890244434,
+     "cpu": 0.5637089999999993,
+     "cold_wall": null,
+     "peak_MiB": null
+    },
+    {
+     "key": [
+      20,
+      1016551392,
+      "irregular",
+      1.1,
+      1.75
+     ],
+     "policy": "portfolio",
+     "route": "full entropy of rank-eight exterior",
+     "error": 8.889880405149597e-07,
+     "cpu": 1.9711430000000014,
+     "cold_wall": null,
+     "peak_MiB": null
+    }
+   ]
+  },
+  "response": [
+   {
+    "width": 16,
+    "shape": "regular",
+    "update": "1to2",
+    "initial": 0.0002908322403247102,
+    "mid": -0.005234021778364621,
+    "end": -0.010814163062559156,
+    "finite": -0.005243246895076936,
+    "integrated": -0.005243236322615488
+   },
+   {
+    "width": 16,
+    "shape": "regular",
+    "update": "2to3",
+    "initial": -0.0005239793005497632,
+    "mid": -0.0007943150399624863,
+    "end": -0.0010639917875724467,
+    "finite": -0.0007942051811351547,
+    "integrated": -0.0007942052079953592
+   },
+   {
+    "width": 16,
+    "shape": "irregular",
+    "update": "1to2",
+    "initial": -0.2444900239511362,
+    "mid": -0.04645354462062781,
+    "end": 0.3690475755595553,
+    "finite": -0.00952509080216224,
+    "integrated": -0.010209437812348685
+   },
+   {
+    "width": 16,
+    "shape": "irregular",
+    "update": "2to3",
+    "initial": -0.357032061200828,
+    "mid": -0.3022206775402873,
+    "end": -0.24421449984266558,
+    "finite": -0.30170076239415433,
+    "integrated": -0.3016882118674405
+   },
+   {
+    "width": 20,
+    "shape": "irregular",
+    "update": "1to2",
+    "initial": -0.003065780917708247,
+    "mid": 0.07618009190405997,
+    "end": 0.25722912005327503,
+    "finite": 0.09415546385289453,
+    "integrated": 0.09314728445863445
+   },
+   {
+    "width": 20,
+    "shape": "irregular",
+    "update": "2to3",
+    "initial": -0.22205840094815532,
+    "mid": -0.13892485837922772,
+    "end": -0.06409285338356648,
+    "finite": -0.14042107928524494,
+    "integrated": -0.14030844797477213
+   }
+  ],
+  "parity": {
+   "response": -1.318254331459388e-16,
+   "finite_delta": -0.094447006200854
+  },
+  "response_fd": 5.848332929048183e-11,
+  "intervals": [
+   {
+    "law": "dimer",
+    "k": 1,
+    "lo": 6.999829826842204,
+    "hi": 10.157211875895932,
+    "represented": 8.293348698651918,
+    "physical": 4.030601965250376
+   },
+   {
+    "law": "dimer",
+    "k": 2,
+    "lo": 8.29207814409586,
+    "hi": 8.294424282714365,
+    "represented": 8.293348698651918,
+    "physical": 4.030601965250376
+   },
+   {
+    "law": "dimer",
+    "k": 3,
+    "lo": 8.29334808765871,
+    "hi": 8.29334957345015,
+    "represented": 8.293348698651918,
+    "physical": 4.030601965250376
+   },
+   {
+    "law": "dimer",
+    "k": 4,
+    "lo": 8.293348697523967,
+    "hi": 8.293348699577756,
+    "represented": 8.293348698651918,
+    "physical": 4.030601965250376
+   },
+   {
+    "law": "MPS8-Markov3",
+    "k": 1,
+    "lo": 0.15036065165793389,
+    "hi": 8.555907227002141,
+    "represented": 4.026881626403345,
+    "physical": 4.030601965250376
+   },
+   {
+    "law": "MPS8-Markov3",
+    "k": 2,
+    "lo": 3.70012145598408,
+    "hi": 4.503413649282847,
+    "represented": 4.026881626403345,
+    "physical": 4.030601965250376
+   },
+   {
+    "law": "MPS8-Markov3",
+    "k": 3,
+    "lo": 3.966946921457387,
+    "hi": 4.119171274910633,
+    "represented": 4.026881626403345,
+    "physical": 4.030601965250376
+   },
+   {
+    "law": "MPS8-Markov3",
+    "k": 4,
+    "lo": 4.023888102425322,
+    "hi": 4.035460521879052,
+    "represented": 4.026881626403345,
+    "physical": 4.030601965250376
+   },
+   {
+    "law": "MPS8-Markov3",
+    "k": 5,
+    "lo": 4.026618603303331,
+    "hi": 4.027911045137431,
+    "represented": 4.026881626403345,
+    "physical": 4.030601965250376
+   }
+  ]
+ },
+ "input_sha256": {
+  "results/collective_information/public/imported.json": "222420193fce9c9906b788c19972c06c587e4935daa39819c709c5fb643cebad",
+  "results/comparative_loops/classical.json": "f50121c90ad42e74f238d5dc8195e700fc501582cfc767652faf179f8e9f641b",
+  "results/comparative_loops/figure-points.json": "ac97cf7b4caf3d409df87ed113ee581b18a3452e80f75236d41f7b27b8849b3c",
+  "results/boundary_entropy/exact.json": "e89d523d626045e5c3a4ea9278db053241ddfb2625bec6460fd2ee6efb178203",
+  "results/information_refinement/curvature-0.json": "ae7cca1b0df6c8954969e6303c87816b486f1daceef84a47471b00bdfa981804",
+  "results/information_refinement/curvature-1.json": "6de4eba13fd4bfa9638efd54e6c68daa51f10bd8a281cee4c0d14f1fcbb90a4e",
+  "results/information_refinement/curvature-6.json": "bd791edec3f179d75b593e7e62191c7174ba27d11644629ad9ed7e9198585599",
+  "results/information_refinement/small-controls.json": "b508cda901b7d6d5a657a1b485e2ac681a5cd8b9f46bb338c1c074c28d99f04f",
+  "results/boundary_entropy/environments.json": "ef9479308912cb17385e05e85db243dd49464d27be9995a7ce709525fe058a32",
+  "results/scientific_consolidation/joint-public.json": "d7ebf20f5eb7f891c699a32e98d9a49ad6747a58cf6a5072c9a66fa7397784fd",
+  "results/scientific_consolidation/joint-comparators.json": "37db38a11784ae67151a976a774c2e786ccef03d3e62f39714535536e96679b2",
+  "results/scientific_consolidation/scores.json": "d5d7c10e960ecbcd35b28b8585b32b71de9397869a3f27a92d6855d7ac969e5a",
+  "results/scientific_consolidation/predictions.json": "1f9cd6eb97354379b9ec203702a39d4a66523c4f709d86205a0ac46a581aabbf",
+  "results/information_refinement/scores.json": "558dba718a1273f1799a0b37338a85903f6274e17fb347e78996b567316c86a5",
+  "results/information_refinement/predictions.json": "d7f6d88ffcf5f74ae44c9ec8f95ec3db58b0ea8dc3c8145222a990e4a13ceef5"
+ }
+}

@@ -1,0 +1,1 @@
+{"rows":[{"label":"summarize public evidence","status":"ok","cpu_s":0.021252999999999994},{"label":"render public scientific figure","status":"ok","cpu_s":2.872515}],"cpu_s":24.229519,"child_cpu_s":21.335663,"wall_s":24.313704415995744,"peak_process_MiB":112.9765625,"provider_calls":0}

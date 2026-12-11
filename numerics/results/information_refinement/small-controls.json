@@ -1,0 +1,27 @@
+{
+ "random_networks": 60,
+ "max_response_or_fd_gap": 5.848332929048183e-11,
+ "minimum_slacks": [
+  0.008412315283177624,
+  0.001010530535749277,
+  0.021567824097184628
+ ],
+ "parity_mass_error": 0.0,
+ "sol_log_envelopes": [
+  0.5108256237659907,
+  0.125163142954006
+ ],
+ "stationary_parity": {
+  "response": -1.318254331459388e-16,
+  "finite_delta": -0.094447006200854
+ },
+ "luna": {
+  "cov": 0.01259136556833959,
+  "finite_difference": 0.012591365564085242
+ },
+ "nonuniform_score_gap": 4.440892098500626e-16,
+ "nonuniform_interval": [
+  1.6683961007342898,
+  2.036460307902787
+ ]
+}

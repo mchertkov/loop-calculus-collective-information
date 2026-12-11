@@ -1,0 +1,11 @@
+{
+  "job": "villain_dense",
+  "exit": 0,
+  "wall_seconds": 0.8068172910134308,
+  "cpu_seconds": 0.7357899999999999,
+  "peak_rss_bytes": 64753664,
+  "python": "3.12.7",
+  "platform": "macOS-26.7.3-x86_64-i386-64bit",
+  "threads": 1,
+  "sha256": "0ca8280cad06877325b4cab17d85a5b42da444010246be852c1c9518e0229240"
+}

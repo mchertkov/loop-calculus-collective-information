@@ -1,0 +1,11 @@
+{
+  "job": "islands",
+  "exit": 0,
+  "wall_seconds": 5.33703037496889,
+  "cpu_seconds": 5.195655,
+  "peak_rss_bytes": 185323520,
+  "python": "3.12.7",
+  "platform": "macOS-26.7.3-x86_64-i386-64bit",
+  "threads": 1,
+  "sha256": "4dec27c27890737ad5488d441daed888979633f157176ae09fe1f7d72fe423ea"
+}

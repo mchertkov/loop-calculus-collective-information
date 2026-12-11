@@ -1,0 +1,309 @@
+{
+  "rows": [
+    {
+      "n": 4,
+      "states": 65536,
+      "alpha": 0.1,
+      "gamma": 0.0,
+      "rows": [
+        {
+          "method": "pinned exterior",
+          "sites": 2,
+          "error": 6.506539209166543e-14,
+          "cpu_s": 0.00168299999999999
+        },
+        {
+          "method": "pinned exterior",
+          "sites": 4,
+          "error": 6.508265247152493e-14,
+          "cpu_s": 0.0029529999999999834
+        },
+        {
+          "method": "periodic row MPS",
+          "rank": 1,
+          "error": 6.501228001036152e-14,
+          "cpu_s": 0.005126999999999993
+        },
+        {
+          "method": "periodic row MPS",
+          "rank": 2,
+          "error": 6.500296552770974e-14,
+          "cpu_s": 0.005004999999999982
+        },
+        {
+          "method": "periodic row MPS",
+          "rank": 4,
+          "error": 6.504682437690497e-14,
+          "cpu_s": 0.005082000000000003
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "states": 65536,
+      "alpha": 0.1,
+      "gamma": 0.15,
+      "rows": [
+        {
+          "method": "pinned exterior",
+          "sites": 2,
+          "error": 0.18969487135222868,
+          "cpu_s": 0.0015290000000000026
+        },
+        {
+          "method": "pinned exterior",
+          "sites": 4,
+          "error": 0.1408045557874124,
+          "cpu_s": 0.001353999999999994
+        },
+        {
+          "method": "periodic row MPS",
+          "rank": 1,
+          "error": 0.000850948528360155,
+          "cpu_s": 0.004832000000000003
+        },
+        {
+          "method": "periodic row MPS",
+          "rank": 2,
+          "error": 0.00031059210562657525,
+          "cpu_s": 0.004938999999999999
+        },
+        {
+          "method": "periodic row MPS",
+          "rank": 4,
+          "error": 6.094861505181312e-15,
+          "cpu_s": 0.0048729999999999885
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "states": 65536,
+      "alpha": 0.1,
+      "gamma": 0.5,
+      "rows": [
+        {
+          "method": "pinned exterior",
+          "sites": 2,
+          "error": 0.15394495724621327,
+          "cpu_s": 0.0015730000000000188
+        },
+        {
+          "method": "pinned exterior",
+          "sites": 4,
+          "error": 0.1325648977267536,
+          "cpu_s": 0.0013309999999999989
+        },
+        {
+          "method": "periodic row MPS",
+          "rank": 1,
+          "error": 0.02861016882189951,
+          "cpu_s": 0.004826999999999998
+        },
+        {
+          "method": "periodic row MPS",
+          "rank": 2,
+          "error": 0.0014765031378878306,
+          "cpu_s": 0.004925999999999986
+        },
+        {
+          "method": "periodic row MPS",
+          "rank": 4,
+          "error": 2.958339455621276e-14,
+          "cpu_s": 0.00487700000000002
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "states": 65536,
+      "alpha": 0.1,
+      "gamma": 1.0,
+      "rows": [
+        {
+          "method": "pinned exterior",
+          "sites": 2,
+          "error": 0.007762756421910558,
+          "cpu_s": 0.0014339999999999908
+        },
+        {
+          "method": "pinned exterior",
+          "sites": 4,
+          "error": 0.006418731540669002,
+          "cpu_s": 0.0013199999999999878
+        },
+        {
+          "method": "periodic row MPS",
+          "rank": 1,
+          "error": 0.0017493000067284466,
+          "cpu_s": 0.004813999999999985
+        },
+        {
+          "method": "periodic row MPS",
+          "rank": 2,
+          "error": 0.00018883776318177594,
+          "cpu_s": 0.004923000000000011
+        },
+        {
+          "method": "periodic row MPS",
+          "rank": 4,
+          "error": 6.87414684828278e-16,
+          "cpu_s": 0.0048860000000000015
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "states": 65536,
+      "alpha": 0.4,
+      "gamma": 0.0,
+      "rows": [
+        {
+          "method": "pinned exterior",
+          "sites": 2,
+          "error": 3.907565142189385e-14,
+          "cpu_s": 0.0014979999999999993
+        },
+        {
+          "method": "pinned exterior",
+          "sites": 4,
+          "error": 3.9042546580164066e-14,
+          "cpu_s": 0.0013219999999999898
+        },
+        {
+          "method": "periodic row MPS",
+          "rank": 1,
+          "error": 3.9031362092905436e-14,
+          "cpu_s": 0.004759000000000013
+        },
+        {
+          "method": "periodic row MPS",
+          "rank": 2,
+          "error": 3.9072262779086673e-14,
+          "cpu_s": 0.004975000000000007
+        },
+        {
+          "method": "periodic row MPS",
+          "rank": 4,
+          "error": 3.9072262779086673e-14,
+          "cpu_s": 0.004854000000000025
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "states": 65536,
+      "alpha": 0.4,
+      "gamma": 0.15,
+      "rows": [
+        {
+          "method": "pinned exterior",
+          "sites": 2,
+          "error": 0.018808140305621546,
+          "cpu_s": 0.0020320000000000338
+        },
+        {
+          "method": "pinned exterior",
+          "sites": 4,
+          "error": 0.013182383690788635,
+          "cpu_s": 0.0013420000000000099
+        },
+        {
+          "method": "periodic row MPS",
+          "rank": 1,
+          "error": 0.0006018398610468648,
+          "cpu_s": 0.004946000000000006
+        },
+        {
+          "method": "periodic row MPS",
+          "rank": 2,
+          "error": 0.00035010726088876616,
+          "cpu_s": 0.0049859999999999904
+        },
+        {
+          "method": "periodic row MPS",
+          "rank": 4,
+          "error": 5.75454817077614e-15,
+          "cpu_s": 0.004952000000000012
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "states": 65536,
+      "alpha": 0.4,
+      "gamma": 0.5,
+      "rows": [
+        {
+          "method": "pinned exterior",
+          "sites": 2,
+          "error": 0.0065390051680738435,
+          "cpu_s": 0.001583000000000001
+        },
+        {
+          "method": "pinned exterior",
+          "sites": 4,
+          "error": 0.00468617667175342,
+          "cpu_s": 0.0017409999999999926
+        },
+        {
+          "method": "periodic row MPS",
+          "rank": 1,
+          "error": 0.0003965311157545288,
+          "cpu_s": 0.004814999999999958
+        },
+        {
+          "method": "periodic row MPS",
+          "rank": 2,
+          "error": 8.28433377646261e-05,
+          "cpu_s": 0.005425999999999986
+        },
+        {
+          "method": "periodic row MPS",
+          "rank": 4,
+          "error": 1.2403811765824562e-14,
+          "cpu_s": 0.006772
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "states": 65536,
+      "alpha": 0.4,
+      "gamma": 1.0,
+      "rows": [
+        {
+          "method": "pinned exterior",
+          "sites": 2,
+          "error": 0.00040998965218708264,
+          "cpu_s": 0.00172300000000003
+        },
+        {
+          "method": "pinned exterior",
+          "sites": 4,
+          "error": 0.0002838982143144176,
+          "cpu_s": 0.001503000000000032
+        },
+        {
+          "method": "periodic row MPS",
+          "rank": 1,
+          "error": 1.3268133199405296e-05,
+          "cpu_s": 0.005046999999999968
+        },
+        {
+          "method": "periodic row MPS",
+          "rank": 2,
+          "error": 5.581213591518141e-07,
+          "cpu_s": 0.005108000000000001
+        },
+        {
+          "method": "periodic row MPS",
+          "rank": 4,
+          "error": 1.1732954613588523e-15,
+          "cpu_s": 0.005066999999999988
+        }
+      ]
+    }
+  ],
+  "cpu_s": 0.255207
+}

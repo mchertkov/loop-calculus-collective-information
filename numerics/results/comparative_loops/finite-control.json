@@ -1,0 +1,11 @@
+{
+  "seed": 140125,
+  "assignments": 512,
+  "sectors": 4096,
+  "bp_iterations": 85,
+  "bp_residual": 1.925543058334256e-15,
+  "reparameterization_offset_range": 1.3322676295501878e-14,
+  "sum_abs_dangling": 1.1324180847660903e-18,
+  "logZ_error": 1.7763568394002505e-15,
+  "cpu_s": 0.10887600000000003
+}

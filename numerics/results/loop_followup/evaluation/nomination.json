@@ -1,0 +1,23 @@
+{
+  "base": "68a31fc5",
+  "methods": [
+    "free3",
+    "batch3",
+    "free7",
+    "batch7",
+    "exact_joint",
+    "coarse_mps8"
+  ],
+  "sources": {
+    "scripts/loop_followup/evaluation.py": "cfe6ea1b5bf0ef463d5967dbd15fe1512b0bc8bd9e366ee807ffd14b61a37cc5",
+    "scripts/loop_followup/batched.py": "9cb5d3255388093064ecc3bf922fd4a5171d8e2842504578b030b8af01ae9005",
+    "scripts/loop_followup/lab.py": "7b4e75eafd7a9196bbd43f4cc6c1cf4a87dd9c05e5e6495ab8d02d83083b26e6",
+    "configs/loop_followup/design.json": "328060f1de74540dd37145512298ad7834196895ee1f5f646f484556b8b5e0e9"
+  },
+  "T3": [
+    1e-08,
+    1e-06,
+    1e-06
+  ],
+  "development": "c26c03a06692e2b4fbdcb6af73a5c060ee4411dbf5e8d66f70f88d0ce9493f83"
+}

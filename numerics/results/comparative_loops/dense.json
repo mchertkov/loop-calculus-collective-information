@@ -1,0 +1,41 @@
+{
+  "rows": [
+    {
+      "L": 12,
+      "seed": 140124,
+      "epsilon": 0.03,
+      "boxes_with_interfaces": 8,
+      "global_tilts": 37,
+      "global_reference_cpu_s": 0.24523500000000004,
+      "global_variance": 0.02805007504005946,
+      "global_linear": 0.05278716552441316,
+      "bp_calibration_cpu_s": 0.007168999999999981,
+      "dressed_full_gradient_cpu_s": 0.06645699999999999,
+      "decomposition_and_independent_checks_cpu_s": 0.20411499999999994,
+      "signed_within": 0.010976928502022622,
+      "signed_collective": 0.01683743709257436,
+      "signed_linear": 0.052739739016984304,
+      "signed_variance": 0.027814365594597,
+      "max_patch_disagreement": 2.7755575615628914e-16
+    },
+    {
+      "L": 32,
+      "seed": 140124,
+      "epsilon": 0.03,
+      "boxes_with_interfaces": 133,
+      "global_tilts": 337,
+      "global_reference_cpu_s": 18.692869,
+      "global_variance": 0.25455896115290777,
+      "global_linear": 0.3113667697350248,
+      "bp_calibration_cpu_s": 0.01916399999999996,
+      "dressed_full_gradient_cpu_s": 0.9540350000000011,
+      "decomposition_and_independent_checks_cpu_s": 2.702916000000002,
+      "signed_within": 0.10098031418762084,
+      "signed_collective": 0.15350026122680066,
+      "signed_linear": 0.311452617723576,
+      "signed_variance": 0.25448057541442154,
+      "max_patch_disagreement": 9.08995101411847e-16
+    }
+  ],
+  "cpu_s": 22.894146
+}

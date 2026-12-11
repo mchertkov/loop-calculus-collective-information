@@ -1,0 +1,8 @@
+{
+  "seed": 150119,
+  "geometry": "3x3 spins, all nine order-two counted rectangles",
+  "assignments": 82,
+  "pointwise_max_gap": 3.552713678800501e-15,
+  "reconstructed_scalar_gap": 8.881784197001252e-16,
+  "off_shell_gradient_max": 0.8864903028612408
+}

@@ -1,0 +1,1 @@
+{"case":"II-32-regular-4-057","complete_cpu_s":1.6821860000000015,"complete_wall_s":2.3586488750297576,"digest":"b0cc29db667ea452302cd633f74c9c32876ab38da42852519c64fb462b03ba0f","meter":{"cpu_s":1.64089,"exit":0,"peak_MiB":56.02734375,"status":"ok","stderr":"","wall_s":2.3543418330373242},"pool":"reference","status":"ok"}

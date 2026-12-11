@@ -1,0 +1,11 @@
+{
+  "job": "aklt",
+  "exit": 0,
+  "wall_seconds": 0.5024627079837956,
+  "cpu_seconds": 0.45345799999999997,
+  "peak_rss_bytes": 67985408,
+  "python": "3.12.7",
+  "platform": "macOS-26.7.3-x86_64-i386-64bit",
+  "threads": 1,
+  "sha256": "65b5ecb0d7bc0aaeb2a7a8e8b9e185b423e8ae3ab82df16ccd6257ced92c278b"
+}

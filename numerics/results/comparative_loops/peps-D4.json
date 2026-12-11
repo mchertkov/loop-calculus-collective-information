@@ -1,0 +1,31 @@
+{
+  "quimb": "1.16.0",
+  "symmray": "0.5.0",
+  "D": 4,
+  "sites": 16,
+  "terms": 24,
+  "rows": [
+    {
+      "method": "boundary MPS",
+      "chi": 32,
+      "energy": -0.40770060568208477,
+      "archive": -0.40709840695521154,
+      "cpu_s": 6.267488
+    },
+    {
+      "method": "loop cluster product",
+      "sites": 6,
+      "energy": -0.4079665736066616,
+      "archive": -0.4073683076730829,
+      "cpu_s": 2.7134959999999992
+    }
+  ],
+  "gauge_cpu_s": 0.4142059999999992,
+  "checkpoint_paired_info": {
+    "('energy', 32, 'mps', False)": -0.407700605679706,
+    "('energy_gloop_expand', 6, 'alldangle')": -0.4079665733928043,
+    "('energy_gloop_expand_norm_sum', 6, 'alldangle')": -0.40813931467100617,
+    "('energy_gloop_expand_norm_sep', 6, 'alldangle')": -0.40801087366318134
+  },
+  "process_cpu_after_import_s": 9.759033
+}

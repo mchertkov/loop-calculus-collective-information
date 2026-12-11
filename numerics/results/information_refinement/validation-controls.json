@@ -1,0 +1,18 @@
+{
+ "parity_extrema": [
+  "15/16",
+  "17/16"
+ ],
+ "tight_TV": 0.29588160416130044,
+ "small_KL_ceiling_fraction": 0.9999998749998622,
+ "envelope_min_slack": -3.0531133177191805e-16,
+ "full_block_gap": 3.0531133177191805e-16,
+ "random_networks": 24,
+ "physical_assignment_gaps": [
+  4.996003610813204e-16,
+  1.2212453270876722e-15
+ ],
+ "accepted_archive_hashes": 4,
+ "matched_intervals": 20,
+ "max_float_interval_violation": 5.684341886080802e-14
+}

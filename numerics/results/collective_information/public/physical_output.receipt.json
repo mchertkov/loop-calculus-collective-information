@@ -1,0 +1,11 @@
+{
+  "job": "physical_output",
+  "exit": 0,
+  "wall_seconds": 0.8086040830239654,
+  "cpu_seconds": 0.5840339999999999,
+  "peak_rss_bytes": 112758784,
+  "python": "3.12.7",
+  "platform": "macOS-26.7.3-x86_64-i386-64bit",
+  "threads": 1,
+  "sha256": "35f4e12dad15aa194b023ced8dcda05a99695fa553f1fe437137de3f3ae0d32c"
+}

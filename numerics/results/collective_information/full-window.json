@@ -1,0 +1,17 @@
+{
+  "rows": [
+    {
+      "rank": null,
+      "cells": 256,
+      "maximum_cell_error": 4.5102810375396984e-17,
+      "logZ_error": 0.0
+    },
+    {
+      "rank": 1,
+      "cells": 256,
+      "maximum_cell_error": 4.5102810375396984e-17,
+      "logZ_error": 0.0
+    }
+  ],
+  "cpu_seconds": 0.566915
+}

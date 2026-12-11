@@ -1,0 +1,32 @@
+{
+  "task": "controls",
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 08:28:27) [Clang 14.0.6 ]",
+  "platform": "macOS-26.7.3-x86_64-i386-64bit",
+  "single_thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "jobs": [
+    {
+      "job": "joint",
+      "returncode": 0,
+      "wall_s": 0.9211594589869492,
+      "child_cpu_s": 0.48331399999999997
+    },
+    {
+      "job": "entropy",
+      "returncode": 0,
+      "wall_s": 0.8268851250177249,
+      "child_cpu_s": 0.783207
+    },
+    {
+      "job": "six-spin",
+      "returncode": 0,
+      "wall_s": 0.04380808299174532,
+      "child_cpu_s": 0.036643999999999954
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "seed": 140124,
+  "L": 12,
+  "order": 2,
+  "physical_configurations_per_tile": 65536,
+  "boxes": 9,
+  "patch_assignments": 263184,
+  "calibration_gap": 1.6009416015094757e-13,
+  "max_logweight_ratio_range": 1.4210854715202004e-13,
+  "bethe": 355.47810869895335,
+  "belief_CCE": 355.4899404289617,
+  "boundary_field_CCE": 355.48994042896186,
+  "scalar_gap": 1.7053025658242404e-13,
+  "cpu_s": 0.315095
+}

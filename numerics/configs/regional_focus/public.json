@@ -1,0 +1,14 @@
+{
+  "base": "e2284c0e", "scope": "offline public development only",
+  "workers": 1, "provider_calls": 0,
+  "seeds_calibration": [130101,130102,130103],
+  "seeds_comparison": [130111,130112,130113],
+  "sparse_primary": {"widths":[32,64],"geometries":["regular","irregular"],"bridge":0.65},
+  "dense_panel": {"widths":[8,12],"extra":[0.03,0.18],"seeds":[130111,130112]},
+  "general_fallback": {"families":["I","III"],"widths":[12,16],"seed":130113},
+  "target": {"F_per_site":1e-8,"site_MAE":1e-6,"bond_MAE":1e-6},
+  "ordering": "Validate exact identities first. Fit a response threshold on the calibration inputs only, then run fixed policies on public comparison seeds. Cost every attempted choice, rejected estimate, oracle and diagnostic. Report public development performance and abstentions.",
+  "reference": "Original positive transfer at small physical width; independent positive four-port transfer for sparse larger models; analytic response checked by direct enumeration, source perturbation and rotated traversal.",
+  "contracts": ["F","Fm","full","Cv"],
+  "comparison": ["port-rect7 Fm","marked-window7","joint exact","coarse MPS2/4/8","physical MPS8","two-level Fm","block BP with/without squares","GBP"]
+}

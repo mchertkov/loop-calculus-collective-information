@@ -1,0 +1,1 @@
+{"case":"II-32-irregular-1-019","complete_cpu_s":2.1096569999999986,"complete_wall_s":3.5564233330078423,"digest":"0a8555a0b923f2e05af4209663123c8d7ffec08b3be681b0d3c569bef2f72f9f","meter":{"cpu_s":2.047876,"exit":0,"peak_MiB":54.3671875,"status":"ok","stderr":"","wall_s":3.542504250013735},"pool":"reference","status":"ok"}

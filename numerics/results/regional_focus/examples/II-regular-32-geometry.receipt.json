@@ -1,0 +1,16 @@
+{
+  "solver": "geometry",
+  "task": "full",
+  "k": 7,
+  "input_sha256": "7c8ff33d3e3e280bc06cc6d8bdc5a5e91281148e6054c7eb5800acd41ecb9991",
+  "queries": [
+    {
+      "method": "rect7",
+      "trace": [],
+      "kernel_s": 0.054757
+    }
+  ],
+  "status": "ok",
+  "output_sha256": "76cf9815936f08cd14df9058bc678166755d97b1f35f1cfa3f0ca6d912da2527",
+  "in_process_cpu_s": 0.05996299999999999
+}

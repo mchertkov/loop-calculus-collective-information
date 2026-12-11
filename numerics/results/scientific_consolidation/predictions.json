@@ -1,0 +1,538 @@
+[
+ {
+  "key": [
+   16,
+   194338902,
+   "regular",
+   1.1,
+   0.001
+  ],
+  "methods": {
+   "simple": {
+    "I": 7.58867212489031e-05,
+    "route": "physical coupling bound",
+    "kernel_cpu_s": 0.0007030000000000092,
+    "cold_cpu_s": 0.782833,
+    "peak_MiB": 48.390625,
+    "cold_wall_s": 1.5138677909853868
+   },
+   "MPS8-full": {
+    "I": 8.653253877097256e-06,
+    "route": "dense rank-eight",
+    "kernel_cpu_s": 0.228348,
+    "cold_cpu_s": 0.984339,
+    "peak_MiB": 75.05859375,
+    "cold_wall_s": 1.4303350829868577
+   },
+   "MPS8-4": {
+    "I": 8.653240751499425e-06,
+    "route": "fixed observable window",
+    "kernel_cpu_s": 0.177334,
+    "cold_cpu_s": 0.888608,
+    "peak_MiB": 56.3984375,
+    "cold_wall_s": 1.2189255420234986
+   },
+   "MPS8-6": {
+    "I": 8.653253924961746e-06,
+    "route": "fixed observable window",
+    "kernel_cpu_s": 0.21709600000000007,
+    "cold_cpu_s": 0.979206,
+    "peak_MiB": 71.44921875,
+    "cold_wall_s": 1.4904180830344558
+   },
+   "MPS8-8": {
+    "I": 8.653253885881895e-06,
+    "route": "fixed observable window",
+    "kernel_cpu_s": 0.8137170000000001,
+    "cold_cpu_s": 1.524733,
+    "peak_MiB": 176.140625,
+    "cold_wall_s": 1.9892877920065075
+   },
+   "variable": {
+    "I": 7.58867212489031e-05,
+    "route": "physical coupling interval",
+    "kernel_cpu_s": 0.00033799999999994945,
+    "cold_cpu_s": 0.752399,
+    "peak_MiB": 50.6640625,
+    "cold_wall_s": 0.9441136250388809
+   },
+   "portfolio": {
+    "I": 7.58867212489031e-05,
+    "route": "physical coupling interval",
+    "kernel_cpu_s": 0.0003509999999999902,
+    "cold_cpu_s": 0.665504,
+    "peak_MiB": 50.41796875,
+    "cold_wall_s": 0.8422042079619132
+   }
+  }
+ },
+ {
+  "key": [
+   16,
+   194338902,
+   "regular",
+   1.1,
+   1.75
+  ],
+  "methods": {
+   "simple": {
+    "I": 8.327061553139785,
+    "route": "full rank-eight entropy",
+    "kernel_cpu_s": 0.23991099999999999,
+    "cold_cpu_s": 0.901418,
+    "peak_MiB": 72.4921875,
+    "cold_wall_s": 1.2121963749523275
+   },
+   "MPS8-full": {
+    "I": 8.327061553139785,
+    "route": "dense rank-eight",
+    "kernel_cpu_s": 0.215132,
+    "cold_cpu_s": 0.930486,
+    "peak_MiB": 69.8984375,
+    "cold_wall_s": 1.2182862079935148
+   },
+   "MPS8-4": {
+    "I": 8.32709145927218,
+    "route": "fixed observable window",
+    "kernel_cpu_s": 0.131876,
+    "cold_cpu_s": 0.81758,
+    "peak_MiB": 56.015625,
+    "cold_wall_s": 1.0274773749988526
+   },
+   "MPS8-6": {
+    "I": 8.327061599322546,
+    "route": "fixed observable window",
+    "kernel_cpu_s": 0.1712729999999999,
+    "cold_cpu_s": 0.839652,
+    "peak_MiB": 69.734375,
+    "cold_wall_s": 0.9707324579940178
+   },
+   "MPS8-8": {
+    "I": 8.327061553244143,
+    "route": "fixed observable window",
+    "kernel_cpu_s": 0.700856,
+    "cold_cpu_s": 1.380677,
+    "peak_MiB": 180.42578125,
+    "cold_wall_s": 1.5763695419882424
+   },
+   "variable": {
+    "I": 8.326970477263407,
+    "route": "rank-eight observable-window estimate",
+    "kernel_cpu_s": 0.1666249999999999,
+    "cold_cpu_s": 0.821042,
+    "peak_MiB": 55.5078125,
+    "cold_wall_s": 0.9875024170032702
+   },
+   "portfolio": {
+    "I": 8.327061553139785,
+    "route": "full entropy of rank-eight exterior",
+    "kernel_cpu_s": 0.37995899999999994,
+    "cold_cpu_s": 1.12895,
+    "peak_MiB": 79.59765625,
+    "cold_wall_s": 1.3534339999896474
+   }
+  }
+ },
+ {
+  "key": [
+   16,
+   387483812,
+   "irregular",
+   1.1,
+   0.001
+  ],
+  "methods": {
+   "simple": {
+    "I": 7.169616261832912e-05,
+    "route": "physical coupling bound",
+    "kernel_cpu_s": 0.0008810000000000207,
+    "cold_cpu_s": 0.771922,
+    "peak_MiB": 50.4609375,
+    "cold_wall_s": 1.0254693750175647
+   },
+   "MPS8-full": {
+    "I": 5.593298593453699e-06,
+    "route": "dense rank-eight",
+    "kernel_cpu_s": 0.20149800000000007,
+    "cold_cpu_s": 0.926336,
+    "peak_MiB": 74.0,
+    "cold_wall_s": 1.1209905839641578
+   },
+   "MPS8-4": {
+    "I": 5.593972524309265e-06,
+    "route": "fixed observable window",
+    "kernel_cpu_s": 0.17043799999999998,
+    "cold_cpu_s": 0.856741,
+    "peak_MiB": 58.74609375,
+    "cold_wall_s": 1.0106952909845859
+   },
+   "MPS8-6": {
+    "I": 5.594309017808996e-06,
+    "route": "fixed observable window",
+    "kernel_cpu_s": 0.18882699999999997,
+    "cold_cpu_s": 0.870978,
+    "peak_MiB": 73.39453125,
+    "cold_wall_s": 1.025285417039413
+   },
+   "MPS8-8": {
+    "I": 5.593418121563332e-06,
+    "route": "fixed observable window",
+    "kernel_cpu_s": 0.704975,
+    "cold_cpu_s": 1.417181,
+    "peak_MiB": 185.47265625,
+    "cold_wall_s": 1.5956453339895234
+   },
+   "variable": {
+    "I": 7.169616261832912e-05,
+    "route": "physical coupling interval",
+    "kernel_cpu_s": 0.0008469999999999311,
+    "cold_cpu_s": 0.726147,
+    "peak_MiB": 50.27734375,
+    "cold_wall_s": 0.8741739160032012
+   },
+   "portfolio": {
+    "I": 7.169616261832912e-05,
+    "route": "physical coupling interval",
+    "kernel_cpu_s": 0.0008179999999999854,
+    "cold_cpu_s": 0.688924,
+    "peak_MiB": 50.5234375,
+    "cold_wall_s": 0.8392911669798195
+   }
+  }
+ },
+ {
+  "key": [
+   16,
+   387483812,
+   "irregular",
+   1.1,
+   1.75
+  ],
+  "methods": {
+   "simple": {
+    "I": 4.552078744928515,
+    "route": "full rank-eight entropy",
+    "kernel_cpu_s": 0.263066,
+    "cold_cpu_s": 1.016765,
+    "peak_MiB": 70.265625,
+    "cold_wall_s": 1.3882255829521455
+   },
+   "MPS8-full": {
+    "I": 4.552078744928515,
+    "route": "dense rank-eight",
+    "kernel_cpu_s": 0.25812999999999997,
+    "cold_cpu_s": 0.998921,
+    "peak_MiB": 72.9140625,
+    "cold_wall_s": 1.364320958033204
+   },
+   "MPS8-4": {
+    "I": 4.597759188298273,
+    "route": "fixed observable window",
+    "kernel_cpu_s": 0.20170699999999997,
+    "cold_cpu_s": 0.94422,
+    "peak_MiB": 59.04296875,
+    "cold_wall_s": 1.2518588750390336
+   },
+   "MPS8-6": {
+    "I": 4.5530730145812,
+    "route": "fixed observable window",
+    "kernel_cpu_s": 0.26635600000000015,
+    "cold_cpu_s": 1.064726,
+    "peak_MiB": 73.33984375,
+    "cold_wall_s": 1.4879117090022191
+   },
+   "MPS8-8": {
+    "I": 4.5521160149056605,
+    "route": "fixed observable window",
+    "kernel_cpu_s": 0.7203630000000001,
+    "cold_cpu_s": 1.467658,
+    "peak_MiB": 180.3984375,
+    "cold_wall_s": 1.7212242909590714
+   },
+   "variable": {
+    "I": 4.551909618444949,
+    "route": "rank-eight observable-window estimate",
+    "kernel_cpu_s": 0.35005,
+    "cold_cpu_s": 1.050434,
+    "peak_MiB": 116.14453125,
+    "cold_wall_s": 1.2520069580059499
+   },
+   "portfolio": {
+    "I": 4.553837504739148,
+    "route": "sampled rank-eight law",
+    "kernel_cpu_s": 0.600712,
+    "cold_cpu_s": 1.256342,
+    "peak_MiB": 138.91796875,
+    "cold_wall_s": 1.467590290994849
+   }
+  }
+ },
+ {
+  "key": [
+   20,
+   546602351,
+   "regular",
+   1.1,
+   0.001
+  ],
+  "methods": {
+   "simple": {
+    "I": 0.0001229802915985663,
+    "route": "physical coupling bound",
+    "kernel_cpu_s": 0.0009050000000000447,
+    "cold_cpu_s": 0.641674,
+    "peak_MiB": 50.33984375,
+    "cold_wall_s": 0.7885035410290584
+   },
+   "MPS8-full": {
+    "I": 1.2020145028136808e-05,
+    "route": "dense rank-eight",
+    "kernel_cpu_s": 1.396612,
+    "cold_cpu_s": 2.078688,
+    "peak_MiB": 425.2890625,
+    "cold_wall_s": 2.6735059170168824
+   },
+   "MPS8-4": {
+    "I": 1.2020174708027298e-05,
+    "route": "fixed observable window",
+    "kernel_cpu_s": 0.23744700000000007,
+    "cold_cpu_s": 0.963539,
+    "peak_MiB": 57.12109375,
+    "cold_wall_s": 1.1998508750111796
+   },
+   "MPS8-6": {
+    "I": 1.2020145007340943e-05,
+    "route": "fixed observable window",
+    "kernel_cpu_s": 0.32730799999999993,
+    "cold_cpu_s": 1.111244,
+    "peak_MiB": 71.8984375,
+    "cold_wall_s": 1.602387249993626
+   },
+   "MPS8-8": {
+    "I": 1.2020145035762653e-05,
+    "route": "fixed observable window",
+    "kernel_cpu_s": 1.098459,
+    "cold_cpu_s": 1.770984,
+    "peak_MiB": 200.73828125,
+    "cold_wall_s": 2.059067291964311
+   },
+   "variable": {
+    "I": 0.0001229802915985663,
+    "route": "physical coupling interval",
+    "kernel_cpu_s": 0.0005649999999999267,
+    "cold_cpu_s": 0.652728,
+    "peak_MiB": 50.625,
+    "cold_wall_s": 0.8049659579992294
+   },
+   "portfolio": {
+    "I": 0.0001229802915985663,
+    "route": "physical coupling interval",
+    "kernel_cpu_s": 0.0003810000000000757,
+    "cold_cpu_s": 0.70328,
+    "peak_MiB": 50.87109375,
+    "cold_wall_s": 0.8979022910352796
+   }
+  }
+ },
+ {
+  "key": [
+   20,
+   546602351,
+   "regular",
+   1.1,
+   1.75
+  ],
+  "methods": {
+   "simple": {
+    "I": 11.101226847658891,
+    "route": "variable windows on rank eight",
+    "kernel_cpu_s": 0.22225499999999998,
+    "cold_cpu_s": 0.888361,
+    "peak_MiB": 59.421875,
+    "cold_wall_s": 1.026972374995239
+   },
+   "MPS8-full": {
+    "I": 11.101258817512985,
+    "route": "dense rank-eight",
+    "kernel_cpu_s": 1.203449,
+    "cold_cpu_s": 1.880935,
+    "peak_MiB": 443.94140625,
+    "cold_wall_s": 2.093314833007753
+   },
+   "MPS8-4": {
+    "I": 11.10128700726322,
+    "route": "fixed observable window",
+    "kernel_cpu_s": 0.20271800000000006,
+    "cold_cpu_s": 0.883291,
+    "peak_MiB": 56.95703125,
+    "cold_wall_s": 1.0259677920257673
+   },
+   "MPS8-6": {
+    "I": 11.101258941734313,
+    "route": "fixed observable window",
+    "kernel_cpu_s": 0.283393,
+    "cold_cpu_s": 0.976524,
+    "peak_MiB": 76.9921875,
+    "cold_wall_s": 1.1264833750319667
+   },
+   "MPS8-8": {
+    "I": 11.101258817785858,
+    "route": "fixed observable window",
+    "kernel_cpu_s": 1.125632,
+    "cold_cpu_s": 1.92422,
+    "peak_MiB": 177.71484375,
+    "cold_wall_s": 2.200555457966402
+   },
+   "variable": {
+    "I": 11.101226847658891,
+    "route": "rank-eight observable-window estimate",
+    "kernel_cpu_s": 0.2563369999999999,
+    "cold_cpu_s": 0.935003,
+    "peak_MiB": 59.296875,
+    "cold_wall_s": 1.0969631660263985
+   },
+   "portfolio": {
+    "I": 11.10113609182204,
+    "route": "sampled rank-eight law",
+    "kernel_cpu_s": 0.575703,
+    "cold_cpu_s": 1.228514,
+    "peak_MiB": 69.9609375,
+    "cold_wall_s": 1.3830310830380768
+   }
+  }
+ },
+ {
+  "key": [
+   20,
+   962848850,
+   "irregular",
+   1.1,
+   0.001
+  ],
+  "methods": {
+   "simple": {
+    "I": 0.0001265046168205326,
+    "route": "physical coupling bound",
+    "kernel_cpu_s": 0.0005410000000000137,
+    "cold_cpu_s": 0.715254,
+    "peak_MiB": 50.65234375,
+    "cold_wall_s": 0.8793257910292596
+   },
+   "MPS8-full": {
+    "I": 8.349472359552024e-06,
+    "route": "dense rank-eight",
+    "kernel_cpu_s": 1.373128,
+    "cold_cpu_s": 2.054635,
+    "peak_MiB": 439.03515625,
+    "cold_wall_s": 2.5687792919925414
+   },
+   "MPS8-4": {
+    "I": 8.358218515525095e-06,
+    "route": "fixed observable window",
+    "kernel_cpu_s": 0.323157,
+    "cold_cpu_s": 1.119932,
+    "peak_MiB": 63.109375,
+    "cold_wall_s": 1.4023607080453075
+   },
+   "MPS8-6": {
+    "I": 8.352165313141313e-06,
+    "route": "fixed observable window",
+    "kernel_cpu_s": 0.35696499999999987,
+    "cold_cpu_s": 1.136749,
+    "peak_MiB": 75.7421875,
+    "cold_wall_s": 1.4059430420165882
+   },
+   "MPS8-8": {
+    "I": 8.349440818733456e-06,
+    "route": "fixed observable window",
+    "kernel_cpu_s": 1.177712,
+    "cold_cpu_s": 1.94653,
+    "peak_MiB": 182.51953125,
+    "cold_wall_s": 2.3956039170152508
+   },
+   "variable": {
+    "I": 0.0001265046168205326,
+    "route": "physical coupling interval",
+    "kernel_cpu_s": 0.0004369999999999097,
+    "cold_cpu_s": 0.699336,
+    "peak_MiB": 50.578125,
+    "cold_wall_s": 0.9178992499946617
+   },
+   "portfolio": {
+    "I": 0.0001265046168205326,
+    "route": "physical coupling interval",
+    "kernel_cpu_s": 0.0005230000000000512,
+    "cold_cpu_s": 0.772374,
+    "peak_MiB": 50.1953125,
+    "cold_wall_s": 0.9959238329902291
+   }
+  }
+ },
+ {
+  "key": [
+   20,
+   962848850,
+   "irregular",
+   1.1,
+   1.75
+  ],
+  "methods": {
+   "simple": {
+    "I": 6.152169361397398,
+    "route": "variable windows on rank eight",
+    "kernel_cpu_s": 1.461163,
+    "cold_cpu_s": 2.200951,
+    "peak_MiB": 520.9921875,
+    "cold_wall_s": 2.492203916015569
+   },
+   "MPS8-full": {
+    "I": 6.151628499071066,
+    "route": "dense rank-eight",
+    "kernel_cpu_s": 1.393644,
+    "cold_cpu_s": 2.098457,
+    "peak_MiB": 412.8203125,
+    "cold_wall_s": 2.705425457970705
+   },
+   "MPS8-4": {
+    "I": 6.177821555738008,
+    "route": "fixed observable window",
+    "kernel_cpu_s": 0.3365569999999999,
+    "cold_cpu_s": 1.161599,
+    "peak_MiB": 61.46484375,
+    "cold_wall_s": 1.480978709005285
+   },
+   "MPS8-6": {
+    "I": 6.155616044371557,
+    "route": "fixed observable window",
+    "kernel_cpu_s": 0.38711700000000004,
+    "cold_cpu_s": 1.177017,
+    "peak_MiB": 78.6953125,
+    "cold_wall_s": 1.4910705829970539
+   },
+   "MPS8-8": {
+    "I": 6.152169361397405,
+    "route": "fixed observable window",
+    "kernel_cpu_s": 1.038918,
+    "cold_cpu_s": 1.763875,
+    "peak_MiB": 178.12109375,
+    "cold_wall_s": 2.0517675830051303
+   },
+   "variable": {
+    "I": 6.152169361397398,
+    "route": "rank-eight observable-window estimate",
+    "kernel_cpu_s": 1.4365300000000003,
+    "cold_cpu_s": 2.09625,
+    "peak_MiB": 552.078125,
+    "cold_wall_s": 2.313780541997403
+   },
+   "portfolio": {
+    "I": 6.151628499071066,
+    "route": "full entropy of rank-eight exterior",
+    "kernel_cpu_s": 2.811562,
+    "cold_cpu_s": 3.494032,
+    "peak_MiB": 700.28125,
+    "cold_wall_s": 4.015622332983185
+   }
+  }
+ }
+]

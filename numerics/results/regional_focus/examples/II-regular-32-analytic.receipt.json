@@ -1,0 +1,16 @@
+{
+  "solver": "analytic",
+  "task": "Cv",
+  "k": 8,
+  "input_sha256": "7c8ff33d3e3e280bc06cc6d8bdc5a5e91281148e6054c7eb5800acd41ecb9991",
+  "queries": [
+    {
+      "method": "analytic",
+      "trace": [],
+      "kernel_s": 0.02055499999999999
+    }
+  ],
+  "status": "ok",
+  "output_sha256": "21bb30a638a1cdb00a54d661d26dacd4268698dee4a1e05ef7cd17d09c4330d7",
+  "in_process_cpu_s": 0.025202000000000002
+}

@@ -1,0 +1,32 @@
+{
+  "task": "figures",
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 08:28:27) [Clang 14.0.6 ]",
+  "platform": "macOS-26.7.3-x86_64-i386-64bit",
+  "single_thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "jobs": [
+    {
+      "job": "make_figures",
+      "returncode": 0,
+      "wall_s": 24.616706917004194,
+      "child_cpu_s": 24.246346
+    },
+    {
+      "job": "make_new_schematics",
+      "returncode": 0,
+      "wall_s": 1.5773949170252308,
+      "child_cpu_s": 1.5168759999999994
+    },
+    {
+      "job": "make_collective_figures",
+      "returncode": 0,
+      "wall_s": 6.952546250016894,
+      "child_cpu_s": 6.910234999999998
+    }
+  ]
+}

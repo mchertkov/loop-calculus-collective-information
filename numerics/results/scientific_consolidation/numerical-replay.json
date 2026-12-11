@@ -1,0 +1,15 @@
+{
+ "registration": "d089fdaa0a0c3fb1d610fdf35bd668140a6e3dcf58f5456ecb122bb3e9d5f54c",
+ "completed_predictions": 56,
+ "references": 8,
+ "max_prediction_difference": 0.0,
+ "max_reference_difference": 0.0,
+ "tolerance": 1e-10,
+ "stage_wall_s": {
+  "predict": 148.27196458401158,
+  "score": 67.69215866702143
+ },
+ "total_wall_s": 215.9787136670202,
+ "prediction_cpu_to_worker_receipts_s": 107.632955,
+ "reference_cpu_s": 54.26662900000001
+}

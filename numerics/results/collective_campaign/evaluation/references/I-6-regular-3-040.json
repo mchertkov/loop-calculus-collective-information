@@ -1,0 +1,1 @@
+{"case":"I-6-regular-3-040","complete_cpu_s":0.9772190000000194,"complete_wall_s":1.4496271249954589,"digest":"5fa1a377862cb604a0e6b2abdbad48fdb0d0746087ee89fc10f2b4958a748778","meter":{"cpu_s":0.950691,"exit":0,"peak_MiB":53.92578125,"status":"ok","stderr":"","wall_s":1.4470965419895947},"pool":"reference","status":"ok"}

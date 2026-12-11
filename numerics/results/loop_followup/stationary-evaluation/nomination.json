@@ -1,0 +1,12 @@
+{
+  "sources": {
+    "stationary.py": "5ee85edf9398ec783bdb9d0338bb2fb4a861f8fc0883297f93261d78be6ede19",
+    "stationary_check.py": "2c9f839ca8a225acde3c4f9b8f2f233cefa75db02a5917715761c397577d644e",
+    "batched.py": "9cb5d3255388093064ecc3bf922fd4a5171d8e2842504578b030b8af01ae9005",
+    "lab.py": "7b4e75eafd7a9196bbd43f4cc6c1cf4a87dd9c05e5e6495ab8d02d83083b26e6"
+  },
+  "dependency_base": "68a31fc5",
+  "public": "8fd0a5e3988bcbe9828f2fadf9f22cbd8a93f97b62a2a4a2d30dff70b6fefa3e",
+  "comparison": "L12 sparse 3x3 tile laws, k=2; BP-adjoint vs fixed marks at stationary continuation; report both geometries. Reject residual>1e-8 or max field>6. No fallback.",
+  "endpoint": "per-site scalar error and all field and bond MAEs"
+}

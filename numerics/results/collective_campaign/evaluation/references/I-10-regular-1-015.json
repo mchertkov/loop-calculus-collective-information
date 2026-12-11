@@ -1,0 +1,1 @@
+{"case":"I-10-regular-1-015","complete_cpu_s":1.3950869999999895,"complete_wall_s":2.158746082975995,"digest":"41ff651bf549d940b3c3db0311e3687303b9d61cd7bd4cdced4e06b1429809b3","meter":{"cpu_s":1.350527,"exit":0,"peak_MiB":188.32421875,"status":"ok","stderr":"","wall_s":2.1504988750093617},"pool":"reference","status":"ok"}

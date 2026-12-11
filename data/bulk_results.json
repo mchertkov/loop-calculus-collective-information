@@ -1,0 +1,2117 @@
+{
+  "rows": [
+    {
+      "kind": "square_all",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 1,
+      "pressure": 0.8132616875182229,
+      "energy": -0.4621171572600098,
+      "entropy": 0.582203108888218
+    },
+    {
+      "kind": "square_all",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 2,
+      "pressure": 0.9074765317079302,
+      "energy": -0.7450867622154564,
+      "entropy": 0.534933150600202
+    },
+    {
+      "kind": "square_all",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 3,
+      "pressure": 0.8969743182755535,
+      "energy": -0.6943655926685475,
+      "entropy": 0.5497915219412798
+    },
+    {
+      "kind": "square_all",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 4,
+      "pressure": 0.8984834270510164,
+      "energy": -0.7048585156907907,
+      "entropy": 0.546054169205621
+    },
+    {
+      "kind": "square_all",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 5,
+      "pressure": 0.8983062304643433,
+      "energy": -0.7032868641284065,
+      "entropy": 0.5466627984001401
+    },
+    {
+      "kind": "square_all",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 6,
+      "pressure": 0.8983391088599147,
+      "energy": -0.7036987426767034,
+      "entropy": 0.546489737521563
+    },
+    {
+      "kind": "square_all",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 7,
+      "pressure": 0.8983352010883133,
+      "energy": -0.7036431937101071,
+      "entropy": 0.5465136042332598
+    },
+    {
+      "kind": "square_all",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 8,
+      "pressure": 0.8983359980638602,
+      "energy": -0.7036580350062369,
+      "entropy": 0.5465069805607418
+    },
+    {
+      "kind": "square_all",
+      "beta": 0.5,
+      "method": "bp",
+      "pressure": 0.8132616875182228,
+      "energy": -0.4621171572600098,
+      "entropy": 0.5822031088882179
+    },
+    {
+      "kind": "square_all",
+      "beta": 0.5,
+      "method": "bp_pair",
+      "pressure": 0.9172850869047118,
+      "energy": -0.80712865127678,
+      "entropy": 0.5137207612663217
+    },
+    {
+      "kind": "square_all",
+      "beta": 0.5,
+      "method": "gbp",
+      "pressure": 0.89784263346978,
+      "energy": -0.6986618286588117,
+      "entropy": 0.5485117191403742
+    },
+    {
+      "kind": "square_all",
+      "beta": 0.5,
+      "method": "exact",
+      "pressure": 0.8983359198792523,
+      "energy": -0.7036565364368698,
+      "entropy": 0.5465076516608174
+    },
+    {
+      "kind": "square_checker",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 1,
+      "pressure": 0.9100375958014589,
+      "energy": -0.7615941559557649,
+      "entropy": 0.5292405178235765
+    },
+    {
+      "kind": "square_checker",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 2,
+      "pressure": 0.8994120591677742,
+      "energy": -0.7142176749889104,
+      "entropy": 0.542303221673319
+    },
+    {
+      "kind": "square_checker",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 3,
+      "pressure": 0.8984475299997495,
+      "energy": -0.705325411860735,
+      "entropy": 0.545784824069382
+    },
+    {
+      "kind": "square_checker",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 4,
+      "pressure": 0.8983469909142324,
+      "energy": -0.7038815994325445,
+      "entropy": 0.5464061911979602
+    },
+    {
+      "kind": "square_checker",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 5,
+      "pressure": 0.8983369926294155,
+      "energy": -0.7036842066696058,
+      "entropy": 0.5464948892946125
+    },
+    {
+      "kind": "square_checker",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 6,
+      "pressure": 0.8983360229985554,
+      "energy": -0.7036597610996322,
+      "entropy": 0.5465061424487393
+    },
+    {
+      "kind": "square_checker",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 7,
+      "pressure": 0.8983359297857642,
+      "energy": -0.7036569003586131,
+      "entropy": 0.5465074796064576
+    },
+    {
+      "kind": "square_checker",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 8,
+      "pressure": 0.898335920833519,
+      "energy": -0.7036565766905358,
+      "entropy": 0.5465076324882511
+    },
+    {
+      "kind": "tri_all",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 1,
+      "pressure": 0.8837466549375186,
+      "energy": -0.6571577902066328,
+      "entropy": 0.5551677598342022
+    },
+    {
+      "kind": "tri_all",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 2,
+      "pressure": 0.9116533301337337,
+      "energy": -0.6930355847115004,
+      "entropy": 0.5651355377779835
+    },
+    {
+      "kind": "tri_all",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 3,
+      "pressure": 0.9180098917718976,
+      "energy": -0.7180629859522976,
+      "entropy": 0.5589783987957488
+    },
+    {
+      "kind": "tri_all",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 4,
+      "pressure": 0.9193982629937326,
+      "energy": -0.7266324188566062,
+      "entropy": 0.5560820535654295
+    },
+    {
+      "kind": "tri_all",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 5,
+      "pressure": 0.91971337532292,
+      "energy": -0.7292921933751648,
+      "entropy": 0.5550672786353376
+    },
+    {
+      "kind": "tri_all",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 6,
+      "pressure": 0.919789528735011,
+      "energy": -0.7301170750548156,
+      "entropy": 0.5547309912076032
+    },
+    {
+      "kind": "tri_all",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 7,
+      "pressure": 0.9198083874561557,
+      "energy": -0.7303672561341212,
+      "entropy": 0.5546247593890951
+    },
+    {
+      "kind": "tri_all",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 8,
+      "pressure": 0.9198130833572814,
+      "energy": -0.7304411204719781,
+      "entropy": 0.5545925231212924
+    },
+    {
+      "kind": "tri_all",
+      "beta": 0.5,
+      "method": "bp",
+      "pressure": 0.8491250590456848,
+      "energy": -0.5630729097078563,
+      "entropy": 0.5675886041917566
+    },
+    {
+      "kind": "tri_all",
+      "beta": 0.5,
+      "method": "bp_pair",
+      "pressure": 0.9529898467211857,
+      "energy": -0.8453275512041858,
+      "entropy": 0.5303260711190928
+    },
+    {
+      "kind": "tri_all",
+      "beta": 0.5,
+      "method": "gbp",
+      "pressure": 0.9185045436797896,
+      "energy": -0.7204691556112383,
+      "entropy": 0.5582699658741704
+    },
+    {
+      "kind": "tri_all",
+      "beta": 0.5,
+      "method": "exact",
+      "pressure": 0.9198146652445709,
+      "energy": -0.7304713777166733,
+      "entropy": 0.5545789763862343
+    },
+    {
+      "kind": "tri_up",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 1,
+      "pressure": 0.9495889362071998,
+      "energy": -0.827341868080015,
+      "entropy": 0.5359180021671923
+    },
+    {
+      "kind": "tri_up",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 2,
+      "pressure": 0.9283913648081477,
+      "energy": -0.7760063702445364,
+      "entropy": 0.5403881796858795
+    },
+    {
+      "kind": "tri_up",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 3,
+      "pressure": 0.9221125430435133,
+      "energy": -0.7480542691858851,
+      "entropy": 0.5480854084505707
+    },
+    {
+      "kind": "tri_up",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 4,
+      "pressure": 0.9204118426803619,
+      "energy": -0.736559988425167,
+      "entropy": 0.5521318484677784
+    },
+    {
+      "kind": "tri_up",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 5,
+      "pressure": 0.9199692126124049,
+      "energy": -0.7324552431307993,
+      "entropy": 0.5537415910470053
+    },
+    {
+      "kind": "tri_up",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 6,
+      "pressure": 0.9198546463331495,
+      "energy": -0.7310918875053272,
+      "entropy": 0.5543087025804859
+    },
+    {
+      "kind": "tri_up",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 7,
+      "pressure": 0.9198250060926209,
+      "energy": -0.7306598772642126,
+      "entropy": 0.5544950674605146
+    },
+    {
+      "kind": "tri_up",
+      "beta": 0.5,
+      "method": "rect",
+      "k": 8,
+      "pressure": 0.9198173427459418,
+      "energy": -0.7305274795731354,
+      "entropy": 0.5545536029593742
+    },
+    {
+      "kind": "square_all",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 1,
+      "pressure": 1.1269280110429727,
+      "energy": -0.7615941559557649,
+      "entropy": 0.36533385508720767
+    },
+    {
+      "kind": "square_all",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 2,
+      "pressure": 1.3398164259460388,
+      "energy": -0.9338073167460212,
+      "entropy": 0.4060091092000175
+    },
+    {
+      "kind": "square_all",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 3,
+      "pressure": 1.3078733323856677,
+      "energy": -0.9079856405553149,
+      "entropy": 0.39988769183035267
+    },
+    {
+      "kind": "square_all",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 4,
+      "pressure": 1.3165247418922301,
+      "energy": -0.9222795592206232,
+      "entropy": 0.3942451826716068
+    },
+    {
+      "kind": "square_all",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 5,
+      "pressure": 1.3150983815738293,
+      "energy": -0.920078305832339,
+      "entropy": 0.39502007574149023
+    },
+    {
+      "kind": "square_all",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 6,
+      "pressure": 1.3160445530719311,
+      "energy": -0.9232105878131196,
+      "entropy": 0.3928339652588114
+    },
+    {
+      "kind": "square_all",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 7,
+      "pressure": 1.3159076873179139,
+      "energy": -0.9228094851207524,
+      "entropy": 0.3930982021971613
+    },
+    {
+      "kind": "square_all",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 8,
+      "pressure": 1.3160578115903423,
+      "energy": -0.9236073092773003,
+      "entropy": 0.3924505023130419
+    },
+    {
+      "kind": "square_all",
+      "beta": 1.0,
+      "method": "bp",
+      "pressure": 1.1269280110429727,
+      "energy": -0.7615941559557649,
+      "entropy": 0.36533385508720767
+    },
+    {
+      "kind": "square_all",
+      "beta": 1.0,
+      "method": "bp_pair",
+      "pressure": 1.397748489559353,
+      "energy": -1.0409375728547252,
+      "entropy": 0.35681091670462767
+    },
+    {
+      "kind": "square_all",
+      "beta": 1.0,
+      "method": "gbp",
+      "pressure": 1.3084886893891021,
+      "energy": -0.90265374463576,
+      "entropy": 0.40583494475334214
+    },
+    {
+      "kind": "square_all",
+      "beta": 1.0,
+      "method": "exact",
+      "pressure": 1.3160706807889029,
+      "energy": -0.923785693335055,
+      "entropy": 0.3922849874538479
+    },
+    {
+      "kind": "square_checker",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 1,
+      "pressure": 1.3556485542388774,
+      "energy": -0.9640275800758169,
+      "entropy": 0.39162097416306063
+    },
+    {
+      "kind": "square_checker",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 2,
+      "pressure": 1.3279024433103865,
+      "energy": -0.9473002900197197,
+      "entropy": 0.38060215329066693
+    },
+    {
+      "kind": "square_checker",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 3,
+      "pressure": 1.3205244453488345,
+      "energy": -0.9375299263769054,
+      "entropy": 0.38299451897192927
+    },
+    {
+      "kind": "square_checker",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 4,
+      "pressure": 1.317868500144264,
+      "energy": -0.9315848303727895,
+      "entropy": 0.38628366977147444
+    },
+    {
+      "kind": "square_checker",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 5,
+      "pressure": 1.3168271864807064,
+      "energy": -0.9281019076696174,
+      "entropy": 0.38872527881108887
+    },
+    {
+      "kind": "square_checker",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 6,
+      "pressure": 1.316396860456491,
+      "energy": -0.9261201433653681,
+      "entropy": 0.3902767170911229
+    },
+    {
+      "kind": "square_checker",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 7,
+      "pressure": 1.3162133034732424,
+      "energy": -0.9250220882614038,
+      "entropy": 0.3911912152118385
+    },
+    {
+      "kind": "square_checker",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 8,
+      "pressure": 1.3161335500060911,
+      "energy": -0.9244284267283582,
+      "entropy": 0.39170512327773277
+    },
+    {
+      "kind": "tri_all",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 1,
+      "pressure": 1.279332222785463,
+      "energy": -0.8837955584232184,
+      "entropy": 0.39553666436224477
+    },
+    {
+      "kind": "tri_all",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 2,
+      "pressure": 1.3158288939703362,
+      "energy": -0.8912716140208186,
+      "entropy": 0.4245572799495177
+    },
+    {
+      "kind": "tri_all",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 3,
+      "pressure": 1.3330096765042323,
+      "energy": -0.9071687155352084,
+      "entropy": 0.42584096096902396
+    },
+    {
+      "kind": "tri_all",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 4,
+      "pressure": 1.3397668918713732,
+      "energy": -0.9171891284336297,
+      "entropy": 0.42257776343774345
+    },
+    {
+      "kind": "tri_all",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 5,
+      "pressure": 1.3425246756490852,
+      "energy": -0.922727079165867,
+      "entropy": 0.419797596483218
+    },
+    {
+      "kind": "tri_all",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 6,
+      "pressure": 1.3437904524957016,
+      "energy": -0.9260273921122248,
+      "entropy": 0.41776306038347666
+    },
+    {
+      "kind": "tri_all",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 7,
+      "pressure": 1.344402964209765,
+      "energy": -0.9280192697107972,
+      "entropy": 0.4163836944989677
+    },
+    {
+      "kind": "tri_all",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 8,
+      "pressure": 1.3447070833802268,
+      "energy": -0.9292124229135537,
+      "entropy": 0.41549466046667305
+    },
+    {
+      "kind": "tri_all",
+      "beta": 1.0,
+      "method": "bp",
+      "pressure": 1.2060306918544539,
+      "energy": -0.827341868080015,
+      "entropy": 0.378688823774439
+    },
+    {
+      "kind": "tri_all",
+      "beta": 1.0,
+      "method": "bp_pair",
+      "pressure": 1.425935284647481,
+      "energy": -0.9967029391096254,
+      "entropy": 0.4292323455378557
+    },
+    {
+      "kind": "tri_all",
+      "beta": 1.0,
+      "method": "gbp",
+      "pressure": 1.333843045109135,
+      "energy": -0.9055140502519123,
+      "entropy": 0.42832899485722276
+    },
+    {
+      "kind": "tri_all",
+      "beta": 1.0,
+      "method": "exact",
+      "pressure": 1.3450514432822063,
+      "energy": -0.931143213254168,
+      "entropy": 0.4139082300280382
+    },
+    {
+      "kind": "tri_up",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 1,
+      "pressure": 1.4115517597672453,
+      "energy": -0.9757273379195325,
+      "entropy": 0.43582442184771275
+    },
+    {
+      "kind": "tri_up",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 2,
+      "pressure": 1.3765409647714808,
+      "energy": -0.9651554284875316,
+      "entropy": 0.41138553628394914
+    },
+    {
+      "kind": "tri_up",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 3,
+      "pressure": 1.3604050350827812,
+      "energy": -0.9557406656832992,
+      "entropy": 0.40466436939948197
+    },
+    {
+      "kind": "tri_up",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 4,
+      "pressure": 1.3529284101118382,
+      "energy": -0.9486205099740463,
+      "entropy": 0.40430790013779166
+    },
+    {
+      "kind": "tri_up",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 5,
+      "pressure": 1.3492924382109495,
+      "energy": -0.9434690405088475,
+      "entropy": 0.40582339770210185
+    },
+    {
+      "kind": "tri_up",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 6,
+      "pressure": 1.3474156585755566,
+      "energy": -0.9397750172137426,
+      "entropy": 0.4076406413618139
+    },
+    {
+      "kind": "tri_up",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 7,
+      "pressure": 1.3464024737113842,
+      "energy": -0.9371448225777297,
+      "entropy": 0.4092576511336544
+    },
+    {
+      "kind": "tri_up",
+      "beta": 1.0,
+      "method": "rect",
+      "k": 8,
+      "pressure": 1.345837488436958,
+      "energy": -0.9352860803331926,
+      "entropy": 0.4105514081037652
+    },
+    {
+      "kind": "square_all",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 1,
+      "pressure": 2.01814992791781,
+      "energy": -0.9640275800758169,
+      "entropy": 0.090094767766176
+    },
+    {
+      "kind": "square_all",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 2,
+      "pressure": 2.311955229929192,
+      "energy": -0.9911557126640179,
+      "entropy": 0.32964380460115605
+    },
+    {
+      "kind": "square_all",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 3,
+      "pressure": 2.2718145490213417,
+      "energy": -0.9899561322185383,
+      "entropy": 0.29190228458426504
+    },
+    {
+      "kind": "square_all",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 4,
+      "pressure": 2.2888888762840827,
+      "energy": -0.9934756565057308,
+      "entropy": 0.30193756327262095
+    },
+    {
+      "kind": "square_all",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 5,
+      "pressure": 2.286903431114827,
+      "energy": -0.9935811097664555,
+      "entropy": 0.2997412115819158
+    },
+    {
+      "kind": "square_all",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 6,
+      "pressure": 2.29042077875485,
+      "energy": -0.9948953079322345,
+      "entropy": 0.3006301628903809
+    },
+    {
+      "kind": "square_all",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 7,
+      "pressure": 2.290159705807673,
+      "energy": -0.9949394733915069,
+      "entropy": 0.3002807590246589
+    },
+    {
+      "kind": "square_all",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 8,
+      "pressure": 2.291341634704038,
+      "energy": -0.9956043897189162,
+      "entropy": 0.30013285526620537
+    },
+    {
+      "kind": "square_all",
+      "beta": 2.0,
+      "method": "bp",
+      "pressure": 2.01814992791781,
+      "energy": -0.9640275800758169,
+      "entropy": 0.090094767766176
+    },
+    {
+      "kind": "square_all",
+      "beta": 2.0,
+      "method": "bp_pair",
+      "pressure": 2.4359751380486188,
+      "energy": -1.0192960070372952,
+      "entropy": 0.39738312397402853
+    },
+    {
+      "kind": "square_all",
+      "beta": 2.0,
+      "method": "gbp",
+      "pressure": 2.2677604893217698,
+      "energy": -0.9876644702751837,
+      "entropy": 0.29243154877140254
+    },
+    {
+      "kind": "square_all",
+      "beta": 2.0,
+      "method": "exact",
+      "pressure": 2.29242851859377,
+      "energy": -0.9969556041218688,
+      "entropy": 0.29851731035003226
+    },
+    {
+      "kind": "square_checker",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 1,
+      "pressure": 2.3467412934664207,
+      "energy": -0.999329299739067,
+      "entropy": 0.3480826939882865
+    },
+    {
+      "kind": "square_checker",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 2,
+      "pressure": 2.314561361691437,
+      "energy": -0.9989724956600278,
+      "entropy": 0.3166163703713815
+    },
+    {
+      "kind": "square_checker",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 3,
+      "pressure": 2.304315403940447,
+      "energy": -0.998718597362035,
+      "entropy": 0.30687820921637704
+    },
+    {
+      "kind": "square_checker",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 4,
+      "pressure": 2.299654381287696,
+      "energy": -0.9985179265176855,
+      "entropy": 0.30261852825232494
+    },
+    {
+      "kind": "square_checker",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 5,
+      "pressure": 2.2972076901963367,
+      "energy": -0.9983550013267493,
+      "entropy": 0.3004976875428382
+    },
+    {
+      "kind": "square_checker",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 6,
+      "pressure": 2.295781846268561,
+      "energy": -0.9982190077832973,
+      "entropy": 0.2993438307019661
+    },
+    {
+      "kind": "square_checker",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 7,
+      "pressure": 2.2948844653931495,
+      "energy": -0.9981029327358087,
+      "entropy": 0.2986785999215318
+    },
+    {
+      "kind": "square_checker",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 8,
+      "pressure": 2.294286199141192,
+      "energy": -0.9980021518049134,
+      "entropy": 0.29828189553136514
+    },
+    {
+      "kind": "tri_all",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 1,
+      "pressure": 2.2305097025655134,
+      "energy": -0.9851886244417523,
+      "entropy": 0.26013245368200894
+    },
+    {
+      "kind": "tri_all",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 2,
+      "pressure": 2.270425364589834,
+      "energy": -0.9864634436935733,
+      "entropy": 0.2974984772026873
+    },
+    {
+      "kind": "tri_all",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 3,
+      "pressure": 2.295297003203848,
+      "energy": -0.9891741346367187,
+      "entropy": 0.31694873393041056
+    },
+    {
+      "kind": "tri_all",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 4,
+      "pressure": 2.3074435421611383,
+      "energy": -0.9912357530736335,
+      "entropy": 0.32497203601387104
+    },
+    {
+      "kind": "tri_all",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 5,
+      "pressure": 2.313436443864865,
+      "energy": -0.9925417160421608,
+      "entropy": 0.3283530117805435
+    },
+    {
+      "kind": "tri_all",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 6,
+      "pressure": 2.316855745855131,
+      "energy": -0.9934735561225729,
+      "entropy": 0.3299086336099848
+    },
+    {
+      "kind": "tri_all",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 7,
+      "pressure": 2.318950771501438,
+      "energy": -0.9941691887562873,
+      "entropy": 0.3306123939888631
+    },
+    {
+      "kind": "tri_all",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 8,
+      "pressure": 2.3202741958307325,
+      "energy": -0.9946852360805389,
+      "entropy": 0.33090372366965437
+    },
+    {
+      "kind": "tri_all",
+      "beta": 2.0,
+      "method": "bp",
+      "pressure": 2.129956338974545,
+      "energy": -0.9757273379195325,
+      "entropy": 0.1785016631354799
+    },
+    {
+      "kind": "tri_all",
+      "beta": 2.0,
+      "method": "bp_pair",
+      "pressure": 2.4316164297474505,
+      "energy": -1.0041111974861918,
+      "entropy": 0.42339403477506676
+    },
+    {
+      "kind": "tri_all",
+      "beta": 2.0,
+      "method": "gbp",
+      "pressure": 2.293805998430862,
+      "energy": -0.9877145689009764,
+      "entropy": 0.31837686062890913
+    },
+    {
+      "kind": "tri_all",
+      "beta": 2.0,
+      "method": "exact",
+      "pressure": 2.3238323063426036,
+      "energy": -0.9973036870136724,
+      "entropy": 0.32922493231525873
+    },
+    {
+      "kind": "tri_up",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 1,
+      "pressure": 2.405576922732644,
+      "energy": -0.999552766506171,
+      "entropy": 0.40647138972030183
+    },
+    {
+      "kind": "tri_up",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 2,
+      "pressure": 2.36788817420869,
+      "energy": -0.9993465693321584,
+      "entropy": 0.3691950355443733
+    },
+    {
+      "kind": "tri_up",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 3,
+      "pressure": 2.349269855958546,
+      "energy": -0.9991478382720911,
+      "entropy": 0.35097417941436393
+    },
+    {
+      "kind": "tri_up",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 4,
+      "pressure": 2.339809361310313,
+      "energy": -0.9989804552158619,
+      "entropy": 0.34184845087858917
+    },
+    {
+      "kind": "tri_up",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 5,
+      "pressure": 2.3346316738098185,
+      "energy": -0.9988414905475808,
+      "entropy": 0.3369486927146569
+    },
+    {
+      "kind": "tri_up",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 6,
+      "pressure": 2.331548522063338,
+      "energy": -0.9987239568854582,
+      "entropy": 0.33410060829242155
+    },
+    {
+      "kind": "tri_up",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 7,
+      "pressure": 2.329583440865095,
+      "energy": -0.9986227200613988,
+      "entropy": 0.33233800074229713
+    },
+    {
+      "kind": "tri_up",
+      "beta": 2.0,
+      "method": "rect",
+      "k": 8,
+      "pressure": 2.3282615378394507,
+      "energy": -0.9985341322329322,
+      "entropy": 0.33119327337358606
+    },
+    {
+      "kind": "square_all",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 1,
+      "pressure": 3.0024756851377306,
+      "energy": -0.9950547536867305,
+      "entropy": 0.017311424077539092
+    },
+    {
+      "kind": "square_all",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 2,
+      "pressure": 3.3080960003222555,
+      "energy": -0.9987795614991065,
+      "entropy": 0.3117573158249357
+    },
+    {
+      "kind": "square_all",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 3,
+      "pressure": 3.267546131468007,
+      "energy": -0.9986867879238764,
+      "entropy": 0.2714857676963777
+    },
+    {
+      "kind": "square_all",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 4,
+      "pressure": 3.286208295460291,
+      "energy": -0.9992051985416917,
+      "entropy": 0.28859269983521596
+    },
+    {
+      "kind": "square_all",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 5,
+      "pressure": 3.284298446142844,
+      "energy": -0.9992388537447475,
+      "entropy": 0.2865818849086016
+    },
+    {
+      "kind": "square_all",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 6,
+      "pressure": 3.288423056524323,
+      "energy": -0.9994415347081959,
+      "entropy": 0.29009845239973525
+    },
+    {
+      "kind": "square_all",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 7,
+      "pressure": 3.2881937153917367,
+      "energy": -0.9994558508268536,
+      "entropy": 0.2898261629111756
+    },
+    {
+      "kind": "square_all",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 8,
+      "pressure": 3.2896926615232704,
+      "energy": -0.9995646732768164,
+      "entropy": 0.2909986416928211
+    },
+    {
+      "kind": "square_all",
+      "beta": 3.0,
+      "method": "bp",
+      "pressure": 3.00247568513773,
+      "energy": -0.9950547536867305,
+      "entropy": 0.01731142407753898
+    },
+    {
+      "kind": "square_all",
+      "beta": 3.0,
+      "method": "bp_pair",
+      "pressure": 3.4448124742229567,
+      "energy": -1.0029240792436296,
+      "entropy": 0.4360402364920676
+    },
+    {
+      "kind": "square_all",
+      "beta": 3.0,
+      "method": "gbp",
+      "pressure": 3.262450891871489,
+      "energy": -0.9983452207841274,
+      "entropy": 0.2674152295191069
+    },
+    {
+      "kind": "square_all",
+      "beta": 3.0,
+      "method": "exact",
+      "pressure": 3.291584612680171,
+      "energy": -0.9999129890382858,
+      "entropy": 0.29184564556531356
+    },
+    {
+      "kind": "square_checker",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 1,
+      "pressure": 3.3465766623767115,
+      "energy": -0.9999877116507956,
+      "entropy": 0.3466135274243249
+    },
+    {
+      "kind": "square_checker",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 2,
+      "pressure": 3.3143090402216018,
+      "energy": -0.9999811581678967,
+      "entropy": 0.31436556571791185
+    },
+    {
+      "kind": "square_checker",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 3,
+      "pressure": 3.304000566875177,
+      "energy": -0.9999764774329881,
+      "entropy": 0.30407113457621243
+    },
+    {
+      "kind": "square_checker",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 4,
+      "pressure": 3.2992900089717527,
+      "energy": -0.9999727591791855,
+      "entropy": 0.29937173143419615
+    },
+    {
+      "kind": "square_checker",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 5,
+      "pressure": 3.2968029678076007,
+      "energy": -0.9999697204660706,
+      "entropy": 0.296893806409389
+    },
+    {
+      "kind": "square_checker",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 6,
+      "pressure": 3.2953433078769727,
+      "energy": -0.9999671636120187,
+      "entropy": 0.29544181704091654
+    },
+    {
+      "kind": "square_checker",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 7,
+      "pressure": 3.294416926187763,
+      "energy": -0.9999649604553342,
+      "entropy": 0.29452204482176025
+    },
+    {
+      "kind": "square_checker",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 8,
+      "pressure": 3.293793341578292,
+      "energy": -0.9999630265625926,
+      "entropy": 0.2939042618905137
+    },
+    {
+      "kind": "tri_all",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 1,
+      "pressure": 3.2241357885970787,
+      "energy": -0.998014054395994,
+      "entropy": 0.23009362540909645
+    },
+    {
+      "kind": "tri_all",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 2,
+      "pressure": 3.2646264123611903,
+      "energy": -0.9982020200740545,
+      "entropy": 0.27002035213902725
+    },
+    {
+      "kind": "tri_all",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 3,
+      "pressure": 3.290692572681313,
+      "energy": -0.9985832814992945,
+      "entropy": 0.2949427281834291
+    },
+    {
+      "kind": "tri_all",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 4,
+      "pressure": 3.303756658791534,
+      "energy": -0.9988789558881974,
+      "entropy": 0.30711979112694165
+    },
+    {
+      "kind": "tri_all",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 5,
+      "pressure": 3.3103342633596684,
+      "energy": -0.9990684509026799,
+      "entropy": 0.31312891065162846
+    },
+    {
+      "kind": "tri_all",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 6,
+      "pressure": 3.3141739228551508,
+      "energy": -0.9992056480337165,
+      "entropy": 0.3165569787540013
+    },
+    {
+      "kind": "tri_all",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 7,
+      "pressure": 3.3165858665762755,
+      "energy": -0.9993100498953841,
+      "entropy": 0.31865571689012306
+    },
+    {
+      "kind": "tri_all",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 8,
+      "pressure": 3.3181465115000055,
+      "energy": -0.9993888492326011,
+      "entropy": 0.3199799638022023
+    },
+    {
+      "kind": "tri_all",
+      "beta": 3.0,
+      "method": "bp",
+      "pressure": 3.119434854793049,
+      "energy": -0.9966977256043935,
+      "entropy": 0.1293416779798682
+    },
+    {
+      "kind": "tri_all",
+      "beta": 3.0,
+      "method": "bp_pair",
+      "pressure": 3.4335376562051376,
+      "energy": -1.000646711979195,
+      "entropy": 0.43159752026755266
+    },
+    {
+      "kind": "tri_all",
+      "beta": 3.0,
+      "method": "gbp",
+      "pressure": 3.2885086647106085,
+      "energy": -0.9983461320392868,
+      "entropy": 0.29347026859274805
+    },
+    {
+      "kind": "tri_all",
+      "beta": 3.0,
+      "method": "exact",
+      "pressure": 3.323086749730803,
+      "energy": -0.9999235008705865,
+      "entropy": 0.32331624711904405
+    },
+    {
+      "kind": "tri_up",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 1,
+      "pressure": 3.4054671561768517,
+      "energy": -0.9999918077336406,
+      "entropy": 0.4054917329759299
+    },
+    {
+      "kind": "tri_up",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 2,
+      "pressure": 3.367727773447317,
+      "energy": -0.9999880267608966,
+      "entropy": 0.3677636931646272
+    },
+    {
+      "kind": "tri_up",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 3,
+      "pressure": 3.349060618746079,
+      "energy": -0.9999843773687538,
+      "entropy": 0.34910748663981744
+    },
+    {
+      "kind": "tri_up",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 4,
+      "pressure": 3.3395589495584246,
+      "energy": -0.9999812974185346,
+      "entropy": 0.33961505730282077
+    },
+    {
+      "kind": "tri_up",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 5,
+      "pressure": 3.3343470331554457,
+      "energy": -0.9999787336523382,
+      "entropy": 0.3344108321984308
+    },
+    {
+      "kind": "tri_up",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 6,
+      "pressure": 3.3312348845283974,
+      "energy": -0.9999765582697179,
+      "entropy": 0.33130520971924377
+    },
+    {
+      "kind": "tri_up",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 7,
+      "pressure": 3.329244779401167,
+      "energy": -0.9999746773711354,
+      "entropy": 0.32932074728776034
+    },
+    {
+      "kind": "tri_up",
+      "beta": 3.0,
+      "method": "rect",
+      "k": 8,
+      "pressure": 3.327900930861402,
+      "energy": -0.9999730242428051,
+      "entropy": 0.3279818581329865
+    },
+    {
+      "kind": "square_all",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 1,
+      "pressure": 4.000335406372896,
+      "energy": -0.999329299739067,
+      "entropy": 0.0030182074166276887
+    },
+    {
+      "kind": "square_all",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 2,
+      "pressure": 4.307567558408311,
+      "energy": -0.9998343232847976,
+      "entropy": 0.3082302652691214
+    },
+    {
+      "kind": "square_all",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 3,
+      "pressure": 4.266979716530373,
+      "energy": -0.9998231075921744,
+      "entropy": 0.26768728616167503
+    },
+    {
+      "kind": "square_all",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 4,
+      "pressure": 4.28586729837015,
+      "energy": -0.9998940774212944,
+      "entropy": 0.28629098868497155
+    },
+    {
+      "kind": "square_all",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 5,
+      "pressure": 4.283972623938305,
+      "energy": -0.9998990247378386,
+      "entropy": 0.2843765249869503
+    },
+    {
+      "kind": "square_all",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 6,
+      "pressure": 4.288185619117032,
+      "energy": -0.9999269308092468,
+      "entropy": 0.28847789588004474
+    },
+    {
+      "kind": "square_all",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 7,
+      "pressure": 4.287962753200082,
+      "energy": -0.9999290484119502,
+      "entropy": 0.28824655955228123
+    },
+    {
+      "kind": "square_all",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 8,
+      "pressure": 4.289509328657433,
+      "energy": -0.99994414095088,
+      "entropy": 0.28973276485391236
+    },
+    {
+      "kind": "square_all",
+      "beta": 4.0,
+      "method": "bp",
+      "pressure": 4.000335406372896,
+      "energy": -0.999329299739067,
+      "entropy": 0.0030182074166274666
+    },
+    {
+      "kind": "square_all",
+      "beta": 4.0,
+      "method": "bp_pair",
+      "pressure": 4.446086056789293,
+      "energy": -1.000401628372672,
+      "entropy": 0.4444795432986047
+    },
+    {
+      "kind": "square_all",
+      "beta": 4.0,
+      "method": "gbp",
+      "pressure": 4.261735903179045,
+      "energy": -0.9997763165630887,
+      "entropy": 0.2626306369266901
+    },
+    {
+      "kind": "square_all",
+      "beta": 4.0,
+      "method": "exact",
+      "pressure": 4.291561576553088,
+      "energy": -0.9999979886166998,
+      "entropy": 0.29156962208628867
+    },
+    {
+      "kind": "square_checker",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 1,
+      "pressure": 4.346573646547557,
+      "energy": -0.9999997749296758,
+      "entropy": 0.3465745468288534
+    },
+    {
+      "kind": "square_checker",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 2,
+      "pressure": 4.314304415988136,
+      "energy": -0.9999996548922715,
+      "entropy": 0.31430579641905076
+    },
+    {
+      "kind": "square_checker",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 3,
+      "pressure": 4.303994793822015,
+      "energy": -0.9999995691513771,
+      "entropy": 0.3039965172165066
+    },
+    {
+      "kind": "square_checker",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 4,
+      "pressure": 4.299283323283776,
+      "energy": -0.9999995010347174,
+      "entropy": 0.29928531914490614
+    },
+    {
+      "kind": "square_checker",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 5,
+      "pressure": 4.296795536231278,
+      "energy": -0.9999994453602269,
+      "entropy": 0.2967977547903707
+    },
+    {
+      "kind": "square_checker",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 6,
+      "pressure": 4.2953352486440775,
+      "energy": -0.9999993985073218,
+      "entropy": 0.2953376546147901
+    },
+    {
+      "kind": "square_checker",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 7,
+      "pressure": 4.294408326076763,
+      "energy": -0.9999993581286793,
+      "entropy": 0.29441089356204525
+    },
+    {
+      "kind": "square_checker",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 8,
+      "pressure": 4.293784266646069,
+      "energy": -0.9999993226778716,
+      "entropy": 0.2937869759345828
+    },
+    {
+      "kind": "tri_all",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 1,
+      "pressure": 4.223277749867377,
+      "energy": -0.999731575894082,
+      "entropy": 0.22435144629104892
+    },
+    {
+      "kind": "tri_all",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 2,
+      "pressure": 4.2638501401406215,
+      "energy": -0.9997573304775752,
+      "entropy": 0.26482081823032055
+    },
+    {
+      "kind": "tri_all",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 3,
+      "pressure": 4.290081579207393,
+      "energy": -0.9998092092154559,
+      "entropy": 0.2908447423455692
+    },
+    {
+      "kind": "tri_all",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 4,
+      "pressure": 4.303274005770219,
+      "energy": -0.9998495448654581,
+      "entropy": 0.30387582630838716
+    },
+    {
+      "kind": "tri_all",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 5,
+      "pressure": 4.309933925630872,
+      "energy": -0.9998754351819782,
+      "entropy": 0.31043218490295965
+    },
+    {
+      "kind": "tri_all",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 6,
+      "pressure": 4.313833237879225,
+      "energy": -0.9998942147977474,
+      "entropy": 0.31425637868823475
+    },
+    {
+      "kind": "tri_all",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 7,
+      "pressure": 4.316290631448844,
+      "energy": -0.9999085407440543,
+      "entropy": 0.31665646847262663
+    },
+    {
+      "kind": "tri_all",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 8,
+      "pressure": 4.317885618422894,
+      "energy": -0.9999193773238724,
+      "entropy": 0.31820810912740427
+    },
+    {
+      "kind": "tri_all",
+      "beta": 4.0,
+      "method": "bp",
+      "pressure": 4.118006664905343,
+      "energy": -0.999552766506171,
+      "entropy": 0.11979559888065806
+    },
+    {
+      "kind": "tri_all",
+      "beta": 4.0,
+      "method": "bp_pair",
+      "pressure": 4.433819919791446,
+      "energy": -1.000089194669904,
+      "entropy": 0.4334631411118305
+    },
+    {
+      "kind": "tri_all",
+      "beta": 4.0,
+      "method": "gbp",
+      "pressure": 4.287793899580169,
+      "energy": -0.9997763332374516,
+      "entropy": 0.2886885666303626
+    },
+    {
+      "kind": "tri_all",
+      "beta": 4.0,
+      "method": "exact",
+      "pressure": 4.323066406746097,
+      "energy": -0.9999981798913762,
+      "entropy": 0.3230736871805924
+    },
+    {
+      "kind": "tri_up",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 1,
+      "pressure": 4.405465145619889,
+      "energy": -0.999999849953106,
+      "entropy": 0.40546574580746486
+    },
+    {
+      "kind": "tri_up",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 2,
+      "pressure": 4.367724834950142,
+      "energy": -0.9999997807007179,
+      "entropy": 0.36772571214726985
+    },
+    {
+      "kind": "tri_up",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 3,
+      "pressure": 4.3490567845897115,
+      "energy": -0.999999713856576,
+      "entropy": 0.34905792916340705
+    },
+    {
+      "kind": "tri_up",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 4,
+      "pressure": 4.339554359485267,
+      "energy": -0.9999996574405364,
+      "entropy": 0.3395557297231215
+    },
+    {
+      "kind": "tri_up",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 5,
+      "pressure": 4.334341813838153,
+      "energy": -0.9999996104772755,
+      "entropy": 0.33434337192905045
+    },
+    {
+      "kind": "tri_up",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 6,
+      "pressure": 4.331229131275059,
+      "energy": -0.9999995706260992,
+      "entropy": 0.33123084877066167
+    },
+    {
+      "kind": "tri_up",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 7,
+      "pressure": 4.32923856447518,
+      "energy": -0.9999995361672154,
+      "entropy": 0.329240419806318
+    },
+    {
+      "kind": "tri_up",
+      "beta": 4.0,
+      "method": "rect",
+      "k": 8,
+      "pressure": 4.327894310153377,
+      "energy": -0.9999995058787423,
+      "entropy": 0.3278962866384082
+    },
+    {
+      "kind": "square_all",
+      "beta": "inf",
+      "method": "rect",
+      "k": 1,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": -1.1102230246251565e-16
+    },
+    {
+      "kind": "square_all",
+      "beta": "inf",
+      "method": "rect",
+      "k": 2,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.30748469974796044
+    },
+    {
+      "kind": "square_all",
+      "beta": "inf",
+      "method": "rect",
+      "k": 3,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.266891302782707
+    },
+    {
+      "kind": "square_all",
+      "beta": "inf",
+      "method": "rect",
+      "k": 4,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.2858144014617706
+    },
+    {
+      "kind": "square_all",
+      "beta": "inf",
+      "method": "rect",
+      "k": 5,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.283922216244603
+    },
+    {
+      "kind": "square_all",
+      "beta": "inf",
+      "method": "rect",
+      "k": 6,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.28814918320012584
+    },
+    {
+      "kind": "square_all",
+      "beta": "inf",
+      "method": "rect",
+      "k": 7,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.28792738328057854
+    },
+    {
+      "kind": "square_all",
+      "beta": "inf",
+      "method": "rect",
+      "k": 8,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.28948151938530653
+    },
+    {
+      "kind": "square_all",
+      "beta": "inf",
+      "method": "bp",
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.0
+    },
+    {
+      "kind": "square_all",
+      "beta": "inf",
+      "method": "bp_pair",
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.44628710262841953
+    },
+    {
+      "kind": "square_all",
+      "beta": "inf",
+      "method": "gbp",
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.2616240718822741
+    },
+    {
+      "kind": "square_all",
+      "beta": "inf",
+      "method": "exact",
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.291560904
+    },
+    {
+      "kind": "square_checker",
+      "beta": "inf",
+      "method": "rect",
+      "k": 1,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.3465735902799726
+    },
+    {
+      "kind": "square_checker",
+      "beta": "inf",
+      "method": "rect",
+      "k": 2,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.31430432971118705
+    },
+    {
+      "kind": "square_checker",
+      "beta": "inf",
+      "method": "rect",
+      "k": 3,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.30399468610981917
+    },
+    {
+      "kind": "square_checker",
+      "beta": "inf",
+      "method": "rect",
+      "k": 4,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.2992831985423815
+    },
+    {
+      "kind": "square_checker",
+      "beta": "inf",
+      "method": "rect",
+      "k": 5,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.2967953975712162
+    },
+    {
+      "kind": "square_checker",
+      "beta": "inf",
+      "method": "rect",
+      "k": 6,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.29533509827073334
+    },
+    {
+      "kind": "square_checker",
+      "beta": "inf",
+      "method": "rect",
+      "k": 7,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.2944081656086971
+    },
+    {
+      "kind": "square_checker",
+      "beta": "inf",
+      "method": "rect",
+      "k": 8,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.2937840973152336
+    },
+    {
+      "kind": "tri_all",
+      "beta": "inf",
+      "method": "rect",
+      "k": 1,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.22314355131420993
+    },
+    {
+      "kind": "tri_all",
+      "beta": "inf",
+      "method": "rect",
+      "k": 2,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.26372883142928805
+    },
+    {
+      "kind": "tri_all",
+      "beta": "inf",
+      "method": "rect",
+      "k": 3,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.28998622093663073
+    },
+    {
+      "kind": "tri_all",
+      "beta": "inf",
+      "method": "rect",
+      "k": 4,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.3031988279486314
+    },
+    {
+      "kind": "tri_all",
+      "beta": "inf",
+      "method": "rect",
+      "k": 5,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.3098717026172241
+    },
+    {
+      "kind": "tri_all",
+      "beta": "inf",
+      "method": "rect",
+      "k": 6,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.3137804130206997
+    },
+    {
+      "kind": "tri_all",
+      "beta": "inf",
+      "method": "rect",
+      "k": 7,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.3162449773107684
+    },
+    {
+      "kind": "tri_all",
+      "beta": "inf",
+      "method": "rect",
+      "k": 8,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.3178453893623202
+    },
+    {
+      "kind": "tri_all",
+      "beta": "inf",
+      "method": "bp",
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.11778303565638348
+    },
+    {
+      "kind": "tri_all",
+      "beta": "inf",
+      "method": "bp_pair",
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.4338645826298624
+    },
+    {
+      "kind": "tri_all",
+      "beta": "inf",
+      "method": "gbp",
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.2876820724517807
+    },
+    {
+      "kind": "tri_all",
+      "beta": "inf",
+      "method": "exact",
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.323065947
+    },
+    {
+      "kind": "tri_up",
+      "beta": "inf",
+      "method": "rect",
+      "k": 1,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.4054651081081645
+    },
+    {
+      "kind": "tri_up",
+      "beta": "inf",
+      "method": "rect",
+      "k": 2,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.36772478012531706
+    },
+    {
+      "kind": "tri_up",
+      "beta": "inf",
+      "method": "rect",
+      "k": 3,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.349056713053843
+    },
+    {
+      "kind": "tri_up",
+      "beta": "inf",
+      "method": "rect",
+      "k": 4,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.33955427384537973
+    },
+    {
+      "kind": "tri_up",
+      "beta": "inf",
+      "method": "rect",
+      "k": 5,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.3343417164574384
+    },
+    {
+      "kind": "tri_up",
+      "beta": "inf",
+      "method": "rect",
+      "k": 6,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.33122902393152553
+    },
+    {
+      "kind": "tri_up",
+      "beta": "inf",
+      "method": "rect",
+      "k": 7,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.329238448516909
+    },
+    {
+      "kind": "tri_up",
+      "beta": "inf",
+      "method": "rect",
+      "k": 8,
+      "pressure": null,
+      "energy": -1.0,
+      "entropy": 0.32789418662295755
+    }
+  ],
+  "cpu_s": 1.7800769619999999
+}

@@ -1,0 +1,1158 @@
+[
+ {
+  "key": [
+   16,
+   129500433,
+   "regular",
+   1.1,
+   0.001
+  ],
+  "fixture_cpu": 0.0015899999999999803,
+  "methods": {
+   "variable8": {
+    "I": 8.265416916582035e-05,
+    "kind": "physical coupling interval",
+    "interval": [
+     0.0,
+     0.0001653083383316407
+    ],
+    "trace": [
+     "physical coupling bound"
+    ],
+    "cpu": 0.0003469999999999862
+   },
+   "portfolio": {
+    "I": 8.265416916582035e-05,
+    "kind": "physical coupling interval",
+    "interval": [
+     0.0,
+     0.0001653083383316407
+    ],
+    "trace": [
+     "physical coupling bound"
+    ],
+    "cpu": 0.0002249999999999197
+   },
+   "MPS8-4": {
+    "I": 9.500329227307702e-06,
+    "kind": "fixed observable window",
+    "cpu": 0.13091399999999997
+   },
+   "MPS8-6": {
+    "I": 9.500313822741191e-06,
+    "kind": "fixed observable window",
+    "cpu": 0.19062599999999996
+   },
+   "MPS8-8": {
+    "I": 9.500313769450486e-06,
+    "kind": "fixed observable window",
+    "cpu": 0.691533
+   },
+   "MPS8-full": {
+    "I": 9.500313757279666e-06,
+    "kind": "dense rank-eight",
+    "cpu": 0.20323000000000002
+   }
+  }
+ },
+ {
+  "key": [
+   16,
+   129500433,
+   "regular",
+   1.1,
+   1.75
+  ],
+  "fixture_cpu": 0.002120000000000122,
+  "methods": {
+   "variable8": {
+    "I": 8.985741565943156,
+    "kind": "rank-eight observable-window estimate",
+    "trace": [
+     {
+      "moves": 73,
+      "I": 8.985741565943156,
+      "upper": [
+       10.527540186925807,
+       10.52265160539917,
+       12.06445022638182
+      ],
+      "lower": null,
+      "interval": null,
+      "orders": [
+       [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+       ],
+       [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+       ],
+       [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        4,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+       ]
+      ],
+      "live_table_entries": 255824
+     }
+    ],
+    "cpu": 0.179184
+   },
+   "portfolio": {
+    "I": 8.986827638406933,
+    "kind": "sampled rank-eight law",
+    "trace": [
+     {
+      "action": "information response",
+      "source": "positive memory two",
+      "probes": {
+       "rank8m2": {
+        "response": 1.0401901601795646e-05,
+        "approx_se": 4.832208133127317e-06
+       },
+       "rank8m3": {
+        "response": -0.0008254883047723734,
+        "approx_se": 0.0034839577598929808
+       },
+       "retained_MPS8": {
+        "response": -0.0014151179952137255,
+        "approx_se": 0.0038350424246886353
+       }
+      }
+     },
+     {
+      "action": "retain full rank-eight exterior; refine selected windows",
+      "estimate": {
+       "moves": 73,
+       "I": 8.985741565943156,
+       "upper": [
+        10.527540186925807,
+        10.52265160539917,
+        12.06445022638182
+       ],
+       "lower": null,
+       "interval": null,
+       "orders": [
+        [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         5,
+         5,
+         5,
+         5,
+         5,
+         5,
+         5,
+         5,
+         5
+        ],
+        [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         5,
+         5,
+         5,
+         5,
+         5,
+         5,
+         5,
+         5,
+         5
+        ],
+        [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         4,
+         5,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4
+        ]
+       ],
+       "live_table_entries": 255824
+      }
+     },
+     {
+      "action": "independent residual pilot",
+      "seed": 9937,
+      "n": 256,
+      "requested": 358,
+      "estimate": {
+       "I": 8.985418502356515,
+       "se": 0.0005906279748678736,
+       "variance": 8.930339960231055e-05
+      }
+     },
+     {
+      "action": "sample residual",
+      "seed": 9938,
+      "n": 358,
+      "estimate": {
+       "I": 8.986827638406933,
+       "se": 0.00048794775587376464,
+       "variance": 8.5237298461483e-05
+      }
+     }
+    ],
+    "cpu": 0.46188100000000043
+   },
+   "MPS8-4": {
+    "I": 8.98581537458866,
+    "kind": "fixed observable window",
+    "cpu": 0.15735999999999972
+   },
+   "MPS8-6": {
+    "I": 8.985780222389973,
+    "kind": "fixed observable window",
+    "cpu": 0.2217629999999997
+   },
+   "MPS8-8": {
+    "I": 8.985780092753004,
+    "kind": "fixed observable window",
+    "cpu": 0.7664239999999998
+   },
+   "MPS8-full": {
+    "I": 8.985780092313298,
+    "kind": "dense rank-eight",
+    "cpu": 0.182728
+   }
+  }
+ },
+ {
+  "key": [
+   16,
+   534657218,
+   "irregular",
+   1.1,
+   0.001
+  ],
+  "fixture_cpu": 0.020148999999999972,
+  "methods": {
+   "variable8": {
+    "I": 7.796516751716739e-05,
+    "kind": "physical coupling interval",
+    "interval": [
+     0.0,
+     0.00015593033503433478
+    ],
+    "trace": [
+     "physical coupling bound"
+    ],
+    "cpu": 0.0006529999999997926
+   },
+   "portfolio": {
+    "I": 7.796516751716739e-05,
+    "kind": "physical coupling interval",
+    "interval": [
+     0.0,
+     0.00015593033503433478
+    ],
+    "trace": [
+     "physical coupling bound"
+    ],
+    "cpu": 0.0005220000000001335
+   },
+   "MPS8-4": {
+    "I": 4.552551530423443e-06,
+    "kind": "fixed observable window",
+    "cpu": 0.16520500000000027
+   },
+   "MPS8-6": {
+    "I": 4.550473249764764e-06,
+    "kind": "fixed observable window",
+    "cpu": 0.18927300000000002
+   },
+   "MPS8-8": {
+    "I": 4.550149593995911e-06,
+    "kind": "fixed observable window",
+    "cpu": 0.6521220000000003
+   },
+   "MPS8-full": {
+    "I": 4.549776595308419e-06,
+    "kind": "dense rank-eight",
+    "cpu": 0.1793819999999995
+   }
+  }
+ },
+ {
+  "key": [
+   16,
+   534657218,
+   "irregular",
+   1.1,
+   1.75
+  ],
+  "fixture_cpu": 0.016407999999999312,
+  "methods": {
+   "variable8": {
+    "I": 4.033296002879672,
+    "kind": "rank-eight observable-window estimate",
+    "trace": [
+     {
+      "moves": 157,
+      "I": 4.033296002879672,
+      "upper": [
+       5.288094465332632,
+       5.592540648671492,
+       6.8473391111244535
+      ],
+      "lower": null,
+      "interval": null,
+      "orders": [
+       [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+       ],
+       [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+       ],
+       [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        6,
+        6,
+        8,
+        8,
+        7,
+        6,
+        7,
+        8
+       ]
+      ],
+      "live_table_entries": 15761744
+     }
+    ],
+    "cpu": 0.5779860000000001
+   },
+   "portfolio": {
+    "I": 4.0333008326458994,
+    "kind": "full entropy of rank-eight exterior",
+    "trace": [
+     {
+      "action": "information response",
+      "source": "positive memory two",
+      "probes": {
+       "rank8m2": {
+        "response": 0.0013589480547483814,
+        "approx_se": 0.0006526262105340702
+       },
+       "rank8m3": {
+        "response": 0.026879829994668467,
+        "approx_se": 0.032553418876563746
+       },
+       "retained_MPS8": {
+        "response": -0.14562571015033765,
+        "approx_se": 0.04019209047380874
+       }
+      }
+     },
+     {
+      "action": "retain full rank-eight exterior; refine selected windows",
+      "estimate": {
+       "moves": 157,
+       "I": 4.033296002879672,
+       "upper": [
+        5.288094465332632,
+        5.592540648671492,
+        6.8473391111244535
+       ],
+       "lower": null,
+       "interval": null,
+       "orders": [
+        [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         8,
+         8,
+         8,
+         8,
+         8,
+         8,
+         8,
+         8
+        ],
+        [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         8,
+         8,
+         8,
+         8,
+         8,
+         8,
+         8,
+         8
+        ],
+        [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         6,
+         6,
+         8,
+         8,
+         7,
+         6,
+         7,
+         8
+        ]
+       ],
+       "live_table_entries": 15761744
+      }
+     },
+     {
+      "action": "independent residual pilot",
+      "seed": 9937,
+      "n": 256,
+      "requested": 1436,
+      "estimate": {
+       "I": 4.031004768878941,
+       "se": 0.001183984324099977,
+       "variance": 0.00035886563320690676
+      }
+     },
+     {
+      "action": "dense rank-eight entropy within supported width",
+      "width": 16
+     }
+    ],
+    "cpu": 0.6918799999999994
+   },
+   "MPS8-4": {
+    "I": 4.048129807645528,
+    "kind": "fixed observable window",
+    "cpu": 0.18822700000000037
+   },
+   "MPS8-6": {
+    "I": 4.037646138486459,
+    "kind": "fixed observable window",
+    "cpu": 0.2128589999999999
+   },
+   "MPS8-8": {
+    "I": 4.033420962921824,
+    "kind": "fixed observable window",
+    "cpu": 0.7469979999999996
+   },
+   "MPS8-full": {
+    "I": 4.0333008326458994,
+    "kind": "dense rank-eight",
+    "cpu": 0.21607800000000044
+   }
+  }
+ },
+ {
+  "key": [
+   20,
+   880100976,
+   "regular",
+   1.1,
+   0.001
+  ],
+  "fixture_cpu": 0.003739000000000381,
+  "methods": {
+   "variable8": {
+    "I": 0.00012701944395806478,
+    "kind": "physical coupling interval",
+    "interval": [
+     0.0,
+     0.00025403888791612956
+    ],
+    "trace": [
+     "physical coupling bound"
+    ],
+    "cpu": 0.0006190000000003693
+   },
+   "portfolio": {
+    "I": 0.00012701944395806478,
+    "kind": "physical coupling interval",
+    "interval": [
+     0.0,
+     0.00025403888791612956
+    ],
+    "trace": [
+     "physical coupling bound"
+    ],
+    "cpu": 0.0002799999999991698
+   },
+   "MPS8-4": {
+    "I": 1.190878387191674e-05,
+    "kind": "fixed observable window",
+    "cpu": 0.2419500000000001
+   },
+   "MPS8-6": {
+    "I": 1.1908761504031418e-05,
+    "kind": "fixed observable window",
+    "cpu": 0.26468399999999903
+   },
+   "MPS8-8": {
+    "I": 1.19087615253477e-05,
+    "kind": "fixed observable window",
+    "cpu": 1.1208410000000004
+   },
+   "MPS8-full": {
+    "I": 1.1908761525014633e-05,
+    "kind": "dense rank-eight",
+    "cpu": 1.3867279999999997
+   }
+  }
+ },
+ {
+  "key": [
+   20,
+   880100976,
+   "regular",
+   1.1,
+   1.75
+  ],
+  "fixture_cpu": 0.0052520000000004785,
+  "methods": {
+   "variable8": {
+    "I": 11.24155407007794,
+    "kind": "rank-eight observable-window estimate",
+    "trace": [
+     {
+      "moves": 94,
+      "I": 11.24155407007794,
+      "upper": [
+       13.199997355845188,
+       13.195854046928067,
+       15.154297332695313
+      ],
+      "lower": null,
+      "interval": null,
+      "orders": [
+       [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+       ],
+       [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+       ],
+       [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        4
+       ]
+      ],
+      "live_table_entries": 386896
+     }
+    ],
+    "cpu": 0.33596699999999835
+   },
+   "portfolio": {
+    "I": 11.242263296192299,
+    "kind": "sampled rank-eight law",
+    "trace": [
+     {
+      "action": "information response",
+      "source": "positive memory two",
+      "probes": {
+       "rank8m2": {
+        "response": -3.7495285123085765e-05,
+        "approx_se": 6.307653497245715e-06
+       },
+       "rank8m3": {
+        "response": -0.00020274914113172166,
+        "approx_se": 0.004241341809279713
+       },
+       "retained_MPS8": {
+        "response": 0.001651022375841731,
+        "approx_se": 0.004568819347066796
+       }
+      }
+     },
+     {
+      "action": "retain full rank-eight exterior; refine selected windows",
+      "estimate": {
+       "moves": 94,
+       "I": 11.24155407007794,
+       "upper": [
+        13.199997355845188,
+        13.195854046928067,
+        15.154297332695313
+       ],
+       "lower": null,
+       "interval": null,
+       "orders": [
+        [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         5,
+         5,
+         5,
+         5,
+         5,
+         5,
+         5,
+         5,
+         5,
+         5,
+         5,
+         5,
+         5
+        ],
+        [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         5,
+         5,
+         5,
+         5,
+         5,
+         5,
+         5,
+         5,
+         5,
+         5,
+         5,
+         5,
+         5
+        ],
+        [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         4,
+         5,
+         4,
+         4,
+         5,
+         4,
+         4,
+         4
+        ]
+       ],
+       "live_table_entries": 386896
+      }
+     },
+     {
+      "action": "independent residual pilot",
+      "seed": 9937,
+      "n": 256,
+      "requested": 471,
+      "estimate": {
+       "I": 11.24201364975954,
+       "se": 0.0006781261164870679,
+       "variance": 0.00011772288764462906
+      }
+     },
+     {
+      "action": "sample residual",
+      "seed": 9938,
+      "n": 471,
+      "estimate": {
+       "I": 11.242263296192299,
+       "se": 0.0004847689527346469,
+       "variance": 0.0001106854415791952
+      }
+     }
+    ],
+    "cpu": 0.6560459999999999
+   },
+   "MPS8-4": {
+    "I": 11.241639864365634,
+    "kind": "fixed observable window",
+    "cpu": 0.24029400000000045
+   },
+   "MPS8-6": {
+    "I": 11.241603722627062,
+    "kind": "fixed observable window",
+    "cpu": 0.2843929999999997
+   },
+   "MPS8-8": {
+    "I": 11.241603586825352,
+    "kind": "fixed observable window",
+    "cpu": 1.1030040000000003
+   },
+   "MPS8-full": {
+    "I": 11.24160358650306,
+    "kind": "dense rank-eight",
+    "cpu": 1.319025
+   }
+  }
+ },
+ {
+  "key": [
+   20,
+   1016551392,
+   "irregular",
+   1.1,
+   0.001
+  ],
+  "fixture_cpu": 0.0275300000000005,
+  "methods": {
+   "variable8": {
+    "I": 0.00012107770637569636,
+    "kind": "physical coupling interval",
+    "interval": [
+     0.0,
+     0.00024215541275139272
+    ],
+    "trace": [
+     "physical coupling bound"
+    ],
+    "cpu": 0.0009360000000011581
+   },
+   "portfolio": {
+    "I": 0.00012107770637569636,
+    "kind": "physical coupling interval",
+    "interval": [
+     0.0,
+     0.00024215541275139272
+    ],
+    "trace": [
+     "physical coupling bound"
+    ],
+    "cpu": 0.0005959999999998189
+   },
+   "MPS8-4": {
+    "I": 6.060450438383214e-06,
+    "kind": "fixed observable window",
+    "cpu": 0.24426400000000115
+   },
+   "MPS8-6": {
+    "I": 6.0709797509161945e-06,
+    "kind": "fixed observable window",
+    "cpu": 0.292724999999999
+   },
+   "MPS8-8": {
+    "I": 6.071236690274873e-06,
+    "kind": "fixed observable window",
+    "cpu": 1.045586000000002
+   },
+   "MPS8-full": {
+    "I": 6.071208002701722e-06,
+    "kind": "dense rank-eight",
+    "cpu": 1.204502999999999
+   }
+  }
+ },
+ {
+  "key": [
+   20,
+   1016551392,
+   "irregular",
+   1.1,
+   1.75
+  ],
+  "fixture_cpu": 0.034900000000000375,
+  "methods": {
+   "variable8": {
+    "I": 6.53245417027979,
+    "kind": "rank-eight observable-window estimate",
+    "trace": [
+     {
+      "moves": 205,
+      "I": 6.53245417027979,
+      "upper": [
+       9.365650450888541,
+       9.855627532089871,
+       12.688823812698624
+      ],
+      "lower": null,
+      "interval": null,
+      "orders": [
+       [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        8,
+        8,
+        8,
+        8,
+        7,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+       ],
+       [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        8,
+        8,
+        7,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+       ],
+       [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        7,
+        6,
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        6,
+        7,
+        6,
+        7
+       ]
+      ],
+      "live_table_entries": 7487824
+     }
+    ],
+    "cpu": 0.5637089999999993
+   },
+   "portfolio": {
+    "I": 6.532587837396733,
+    "kind": "full entropy of rank-eight exterior",
+    "trace": [
+     {
+      "action": "information response",
+      "source": "positive memory two",
+      "probes": {
+       "rank8m2": {
+        "response": -0.0019753706290064153,
+        "approx_se": 0.0004454526149022831
+       },
+       "rank8m3": {
+        "response": -0.18940073745725688,
+        "approx_se": 0.04708505815003476
+       },
+       "retained_MPS8": {
+        "response": -0.18851024408346026,
+        "approx_se": 0.039195143326825894
+       }
+      }
+     },
+     {
+      "action": "retain full rank-eight exterior; refine selected windows",
+      "estimate": {
+       "moves": 205,
+       "I": 6.53245417027979,
+       "upper": [
+        9.365650450888541,
+        9.855627532089871,
+        12.688823812698624
+       ],
+       "lower": null,
+       "interval": null,
+       "orders": [
+        [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         8,
+         8,
+         8,
+         8,
+         7,
+         8,
+         8,
+         8,
+         8,
+         8,
+         8,
+         8
+        ],
+        [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         8,
+         8,
+         7,
+         8,
+         8,
+         8,
+         8,
+         8,
+         8,
+         8,
+         8,
+         8
+        ],
+        [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         7,
+         6,
+         6,
+         6,
+         6,
+         7,
+         7,
+         7,
+         6,
+         7,
+         6,
+         7
+        ]
+       ],
+       "live_table_entries": 7487824
+      }
+     },
+     {
+      "action": "independent residual pilot",
+      "seed": 9937,
+      "n": 256,
+      "requested": 1351,
+      "estimate": {
+       "I": 6.53246678041533,
+       "se": 0.0011482506341195745,
+       "variance": 0.0003375307568015373
+      }
+     },
+     {
+      "action": "dense rank-eight entropy within supported width",
+      "width": 20
+     }
+    ],
+    "cpu": 1.9711430000000014
+   },
+   "MPS8-4": {
+    "I": 6.548645695906249,
+    "kind": "fixed observable window",
+    "cpu": 0.27416000000000196
+   },
+   "MPS8-6": {
+    "I": 6.533703665543186,
+    "kind": "fixed observable window",
+    "cpu": 0.3303479999999972
+   },
+   "MPS8-8": {
+    "I": 6.532664121184041,
+    "kind": "fixed observable window",
+    "cpu": 1.0583610000000014
+   },
+   "MPS8-full": {
+    "I": 6.532587837396733,
+    "kind": "dense rank-eight",
+    "cpu": 1.201750999999998
+   }
+  }
+ }
+]

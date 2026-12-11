@@ -1,0 +1,77 @@
+{
+  "nomination": "85e2c30af8ea90473afc56089b5e76d8384b7fcb4d0701b9983e09cd7cc8833c",
+  "cases": [
+    {
+      "id": "p0r32",
+      "seed": 208306196,
+      "geometry": "regular",
+      "L": 32
+    },
+    {
+      "id": "p0r64",
+      "seed": 208306196,
+      "geometry": "regular",
+      "L": 64
+    },
+    {
+      "id": "p0i32",
+      "seed": 208306196,
+      "geometry": "irregular",
+      "L": 32
+    },
+    {
+      "id": "p0i64",
+      "seed": 208306196,
+      "geometry": "irregular",
+      "L": 64
+    },
+    {
+      "id": "p1r32",
+      "seed": 481474747,
+      "geometry": "regular",
+      "L": 32
+    },
+    {
+      "id": "p1r64",
+      "seed": 481474747,
+      "geometry": "regular",
+      "L": 64
+    },
+    {
+      "id": "p1i32",
+      "seed": 481474747,
+      "geometry": "irregular",
+      "L": 32
+    },
+    {
+      "id": "p1i64",
+      "seed": 481474747,
+      "geometry": "irregular",
+      "L": 64
+    },
+    {
+      "id": "p2r32",
+      "seed": 717121729,
+      "geometry": "regular",
+      "L": 32
+    },
+    {
+      "id": "p2r64",
+      "seed": 717121729,
+      "geometry": "regular",
+      "L": 64
+    },
+    {
+      "id": "p2i32",
+      "seed": 717121729,
+      "geometry": "irregular",
+      "L": 32
+    },
+    {
+      "id": "p2i64",
+      "seed": 717121729,
+      "geometry": "irregular",
+      "L": 64
+    }
+  ]
+}

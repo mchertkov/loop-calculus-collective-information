@@ -1,0 +1,16 @@
+{
+  "solver": "geometry",
+  "task": "full",
+  "k": 7,
+  "input_sha256": "bf28715704aec1b604e4d5cf08bda1dca530c200a35253c22032a5e0eb34c7b4",
+  "queries": [
+    {
+      "method": "physical exact",
+      "trace": [],
+      "kernel_s": 0.02026
+    }
+  ],
+  "status": "ok",
+  "output_sha256": "ef54f3a60b47bcf33733575442bf9294bc266636dcdd3ce3878b24062e711d0d",
+  "in_process_cpu_s": 0.024158000000000013
+}

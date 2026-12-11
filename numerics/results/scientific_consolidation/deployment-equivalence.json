@@ -1,0 +1,118 @@
+[
+ {
+  "key": [
+   16,
+   194338902,
+   "regular",
+   1.1,
+   0.001
+  ],
+  "I": 7.58867212489031e-05,
+  "interval": [
+   0.0,
+   0.0001517734424978062
+  ],
+  "difference_from_frozen": 0.0,
+  "cpu_including_fixture": 0.005031999999999925
+ },
+ {
+  "key": [
+   16,
+   194338902,
+   "regular",
+   1.1,
+   1.75
+  ],
+  "I": 8.327061553139785,
+  "interval": null,
+  "difference_from_frozen": 0.0,
+  "cpu_including_fixture": 0.34759300000000004
+ },
+ {
+  "key": [
+   16,
+   387483812,
+   "irregular",
+   1.1,
+   0.001
+  ],
+  "I": 7.169616261832912e-05,
+  "interval": [
+   0.0,
+   0.00014339232523665824
+  ],
+  "difference_from_frozen": 0.0,
+  "cpu_including_fixture": 0.035389000000000115
+ },
+ {
+  "key": [
+   16,
+   387483812,
+   "irregular",
+   1.1,
+   1.75
+  ],
+  "I": 4.552078744928515,
+  "interval": null,
+  "difference_from_frozen": 0.0,
+  "cpu_including_fixture": 0.39673500000000006
+ },
+ {
+  "key": [
+   20,
+   546602351,
+   "regular",
+   1.1,
+   0.001
+  ],
+  "I": 0.0001229802915985663,
+  "interval": [
+   0.0,
+   0.0002459605831971326
+  ],
+  "difference_from_frozen": 0.0,
+  "cpu_including_fixture": 0.0064109999999999445
+ },
+ {
+  "key": [
+   20,
+   546602351,
+   "regular",
+   1.1,
+   1.75
+  ],
+  "I": 11.101226847658891,
+  "interval": null,
+  "difference_from_frozen": 0.0,
+  "cpu_including_fixture": 0.5336320000000001
+ },
+ {
+  "key": [
+   20,
+   962848850,
+   "irregular",
+   1.1,
+   0.001
+  ],
+  "I": 0.0001265046168205326,
+  "interval": [
+   0.0,
+   0.0002530092336410652
+  ],
+  "difference_from_frozen": 0.0,
+  "cpu_including_fixture": 0.059182999999999986
+ },
+ {
+  "key": [
+   20,
+   962848850,
+   "irregular",
+   1.1,
+   1.75
+  ],
+  "I": 6.152169361397398,
+  "interval": null,
+  "difference_from_frozen": 0.0,
+  "cpu_including_fixture": 3.045333
+ }
+]

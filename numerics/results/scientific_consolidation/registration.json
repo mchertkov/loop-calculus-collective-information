@@ -1,0 +1,50 @@
+{
+ "base": "6bff4c78",
+ "sources": {
+  "scripts/scientific_consolidation/policy.py": "822106f00677d8ecfca4f18234f95f38d0950abf0dfcc686c051eaa91cf46e05",
+  "scripts/scientific_consolidation/compare.py": "6623e84bf794a66e44f41010d5cf74d6223854d9be1134b275e89f8d5a21e951"
+ },
+ "parents": [
+  [
+   16,
+   194338902,
+   "regular",
+   1.1
+  ],
+  [
+   16,
+   387483812,
+   "irregular",
+   1.1
+  ],
+  [
+   20,
+   546602351,
+   "regular",
+   1.1
+  ],
+  [
+   20,
+   962848850,
+   "irregular",
+   1.1
+  ]
+ ],
+ "scales": [
+  0.001,
+  1.75
+ ],
+ "methods": [
+  "simple",
+  "MPS8-full",
+  "MPS8-4",
+  "MPS8-6",
+  "MPS8-8",
+  "variable",
+  "portfolio"
+ ],
+ "threshold": "absolute MI error <= 0.001 nat on each setting",
+ "rule": "physical r^2/2 upper <= 0.002; otherwise full MPS8 entropy at <=16 bridges, variable MPS8 windows at 17 through 20",
+ "memory": "whole isolated child maximum RSS in MiB including Python, generation, arrays and inference; no baseline subtraction",
+ "timing": "cold wall includes interpreter startup/fixture; kernel CPU from physical arrays to MI. One timing per method/case. Paired seam settings, four disorder parents."
+}

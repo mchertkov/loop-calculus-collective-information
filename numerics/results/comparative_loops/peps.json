@@ -1,0 +1,46 @@
+{
+  "quimb": "1.16.0",
+  "symmray": "0.5.0",
+  "D": 2,
+  "sites": 16,
+  "terms": 24,
+  "rows": [
+    {
+      "method": "boundary MPS",
+      "chi": 8,
+      "energy": -0.18349197538584305,
+      "archive": -0.1751461422269965,
+      "cpu_s": 2.72387
+    },
+    {
+      "method": "boundary MPS",
+      "chi": 16,
+      "energy": -0.1834919753858438,
+      "archive": -0.17514614222687797,
+      "cpu_s": 0.5794990000000002
+    },
+    {
+      "method": "loop cluster product",
+      "sites": 0,
+      "energy": -0.1842064617869285,
+      "archive": -0.17538703363990749,
+      "cpu_s": 0.07791800000000038
+    },
+    {
+      "method": "loop cluster product",
+      "sites": 4,
+      "energy": -0.18348072216649916,
+      "archive": -0.1751427659376778,
+      "cpu_s": 0.2985869999999995
+    },
+    {
+      "method": "loop cluster product",
+      "sites": 6,
+      "energy": -0.18349217403022078,
+      "archive": -0.17514632334180136,
+      "cpu_s": 1.2269059999999996
+    }
+  ],
+  "gauge_cpu_s": 2.0587750000000007,
+  "process_cpu_after_import_s": 7.284222
+}

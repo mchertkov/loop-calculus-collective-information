@@ -1,0 +1,1 @@
+{"case":"II-64-irregular-2-037","complete_cpu_s":9.377962999999994,"complete_wall_s":12.565668040944729,"digest":"09817cb25134f3acc9f9a016c9723f0425219a14437023f27b4b79de3aaaa18b","meter":{"cpu_s":9.20917,"exit":0,"peak_MiB":294.00390625,"status":"ok","stderr":"","wall_s":12.560611916007474},"pool":"reference","status":"ok"}

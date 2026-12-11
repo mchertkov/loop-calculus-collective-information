@@ -1,0 +1,64 @@
+{
+ "rows": [
+  {
+   "shape": "regular",
+   "seed": 14173,
+   "width": 3,
+   "method": "shared-exact",
+   "maximum_cell_error": {
+    "singleton": 1.4432899320127035e-15,
+    "horizontal": 1.3322676295501878e-15,
+    "vertical": 1.609823385706477e-15
+   },
+   "MI_error": 0.0,
+   "crossing_TV_gap": 2.7755575615628914e-16,
+   "maximum_half_assignment_error": 8.326672684688674e-16
+  },
+  {
+   "shape": "regular",
+   "seed": 14173,
+   "width": 3,
+   "method": "shared-MPS8",
+   "maximum_cell_error": {
+    "singleton": 1.4432899320127035e-15,
+    "horizontal": 1.2212453270876722e-15,
+    "vertical": 1.6653345369377348e-15
+   },
+   "MI_error": 1.7763568394002505e-15,
+   "crossing_TV_gap": 2.914335439641036e-16,
+   "maximum_half_assignment_error": 8.326672684688674e-16
+  },
+  {
+   "shape": "irregular",
+   "seed": 14173,
+   "width": 3,
+   "method": "shared-exact",
+   "maximum_cell_error": {
+    "singleton": 1.5543122344752192e-15,
+    "horizontal": 1.6653345369377348e-15,
+    "vertical": 1.7763568394002505e-15
+   },
+   "MI_error": 1.7763568394002505e-15,
+   "crossing_TV_gap": 2.220446049250313e-16,
+   "maximum_half_assignment_error": 1.0547118733938987e-15
+  },
+  {
+   "shape": "irregular",
+   "seed": 14173,
+   "width": 3,
+   "method": "shared-MPS8",
+   "maximum_cell_error": {
+    "singleton": 2.1094237467877974e-15,
+    "horizontal": 2.3314683517128287e-15,
+    "vertical": 2.275957200481571e-15
+   },
+   "MI_error": 0.0,
+   "crossing_TV_gap": 4.85722573273506e-16,
+   "maximum_half_assignment_error": 1.0547118733938987e-15
+  }
+ ],
+ "cpu_s": 0.230124,
+ "precision": "float64",
+ "tolerance": 1e-10,
+ "oracle": "original physical column transfer, every singleton/NN probability and both open half vectors"
+}

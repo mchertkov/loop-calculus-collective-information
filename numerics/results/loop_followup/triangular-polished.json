@@ -1,0 +1,122 @@
+{
+  "rows": [
+    {
+      "level": 1,
+      "beta": 2.999,
+      "start_strength": 0.6,
+      "order": "reverse",
+      "sweeps": 691,
+      "overlap": 2.3787454911664214e-08,
+      "converged": true,
+      "entropy": 0.3096958969447559,
+      "pressure": 3.308580760113281,
+      "phase_distance": 1.555111680959935,
+      "cpu_s": 1.5665090000000002
+    },
+    {
+      "level": 1,
+      "beta": 3.0,
+      "start_strength": 0.6,
+      "order": "reverse",
+      "sweeps": 691,
+      "overlap": 2.378327323316221e-08,
+      "converged": true,
+      "entropy": 0.30969543768590446,
+      "pressure": 3.309580721679424,
+      "phase_distance": 1.555113449650416,
+      "cpu_s": 1.8144999999999998
+    },
+    {
+      "level": 1,
+      "beta": 3.0,
+      "start_strength": 0.15,
+      "order": "forward",
+      "sweeps": 710,
+      "overlap": 1.6421346879554456e-08,
+      "converged": true,
+      "entropy": 0.3096954977360429,
+      "pressure": 3.309580756448921,
+      "phase_distance": 1.5551131309064934,
+      "cpu_s": 1.5135579999999997
+    },
+    {
+      "level": 1,
+      "beta": 3.001,
+      "start_strength": 0.6,
+      "order": "reverse",
+      "sweeps": 691,
+      "overlap": 2.377910255986791e-08,
+      "converged": true,
+      "entropy": 0.30969498010472446,
+      "pressure": 3.3105806833984093,
+      "phase_distance": 1.5551152113000541,
+      "cpu_s": 1.49674
+    },
+    {
+      "level": 2,
+      "beta": 2.999,
+      "start_strength": 0.6,
+      "order": "reverse",
+      "sweeps": 4111,
+      "overlap": 2.1455376998029517e-08,
+      "converged": true,
+      "entropy": 0.3209261995780577,
+      "pressure": 3.3198118701536394,
+      "phase_distance": 1.4308509165042753,
+      "cpu_s": 51.874781000000006
+    },
+    {
+      "level": 2,
+      "beta": 3.0,
+      "start_strength": 0.6,
+      "order": "reverse",
+      "sweeps": 4111,
+      "overlap": 2.1453150571636465e-08,
+      "converged": true,
+      "entropy": 0.3209257416712046,
+      "pressure": 3.320811832107359,
+      "phase_distance": 1.4308548286740606,
+      "cpu_s": 51.847348
+    },
+    {
+      "level": 2,
+      "beta": 3.0,
+      "start_strength": 0.15,
+      "order": "forward",
+      "sweeps": 4200,
+      "overlap": 3.4208372174805445e-07,
+      "converged": false,
+      "entropy": 0.3209257415756379,
+      "pressure": 3.320811797127834,
+      "phase_distance": 1.430854828332076,
+      "cpu_s": 52.53950099999999
+    },
+    {
+      "level": 2,
+      "beta": 3.001,
+      "start_strength": 0.6,
+      "order": "reverse",
+      "sweeps": 4111,
+      "overlap": 2.1450938038345173e-08,
+      "converged": true,
+      "entropy": 0.32092528545159604,
+      "pressure": 3.3218117942134193,
+      "phase_distance": 1.4308587249596623,
+      "cpu_s": 52.40843799999999
+    }
+  ],
+  "checks": [
+    {
+      "level": 1,
+      "center_entropy": 0.30969543768590446,
+      "entropy_from_pressure": 0.30969579398677105,
+      "all_converged": true
+    },
+    {
+      "level": 2,
+      "center_entropy": 0.3209257416712046,
+      "entropy_from_pressure": 0.3209257424375247,
+      "all_converged": true
+    }
+  ]
+}

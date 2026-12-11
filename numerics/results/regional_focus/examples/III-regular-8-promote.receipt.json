@@ -1,0 +1,16 @@
+{
+  "solver": "promote",
+  "task": "full",
+  "k": 7,
+  "input_sha256": "225f1a30ebb48ddeebf5c254a92c9780b33694a93a32ceb5aa9d071046827cef",
+  "queries": [
+    {
+      "method": "promote",
+      "trace": [],
+      "kernel_s": 0.035501000000000005
+    }
+  ],
+  "status": "ok",
+  "output_sha256": "4a72e6674e1dd307ded84e7c7aa62c2940db81aa199e16d728ae2ec984ebda03",
+  "in_process_cpu_s": 0.039813000000000015
+}

@@ -1,0 +1,12 @@
+{
+ "hidden_paths": 3072,
+ "max_entropy_endpoint_error": 1.7763568394002505e-15,
+ "max_open_mass_gap": 1.3322676295501878e-15,
+ "full_band_assignment_errors": [
+  4.718447854656915e-16,
+  4.718447854656915e-16,
+  3.7470027081099033e-16
+ ],
+ "max_signed_window_error": 2.220446049250313e-15,
+ "cpu_s": 0.989847
+}

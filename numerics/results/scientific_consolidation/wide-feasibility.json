@@ -1,0 +1,22 @@
+{
+ "key": [
+  32,
+  311,
+  "irregular",
+  1.1,
+  1.75
+ ],
+ "I": 7.801190912738203,
+ "max_orders": [
+  8,
+  8,
+  8
+ ],
+ "live_table_entries": 94404944,
+ "previous_fixed_k": 8,
+ "previous_fixed_I": 7.801190912738216,
+ "physical_reference": null,
+ "kernel_cpu_s": 6.505312,
+ "fixture_cpu_s": 0.13453800000000005,
+ "peak_MiB": 815.09375
+}

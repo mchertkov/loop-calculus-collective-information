@@ -1,0 +1,592 @@
+{
+  "pointwise": [
+    {
+      "model": "villain",
+      "physical_states": 16,
+      "auxiliary_states": 256,
+      "max_logweight_gap": 1.7763568394002505e-15
+    },
+    {
+      "model": "triangular",
+      "physical_states": 16,
+      "auxiliary_states": 4096,
+      "max_logweight_gap": 2.6645352591003757e-15
+    }
+  ],
+  "majorization": [
+    {
+      "level": 2,
+      "inner_damping": 0.055,
+      "history": [
+        {
+          "pressure": 3.3174851408868387,
+          "inner_overlap": 1.976700362143944e-09,
+          "belief_change": 7.353258504591109e-05,
+          "inner_sweeps": 566
+        },
+        {
+          "pressure": 3.317486632445113,
+          "inner_overlap": 1.9897703860308914e-09,
+          "belief_change": 6.415289254041849e-05,
+          "inner_sweeps": 266
+        },
+        {
+          "pressure": 3.3174877536970264,
+          "inner_overlap": 1.9644338898931326e-09,
+          "belief_change": 5.832055144390015e-05,
+          "inner_sweeps": 266
+        },
+        {
+          "pressure": 3.3174885998095327,
+          "inner_overlap": 1.990040267157265e-09,
+          "belief_change": 5.344231954991234e-05,
+          "inner_sweeps": 263
+        },
+        {
+          "pressure": 3.3174892399823994,
+          "inner_overlap": 1.9748442226958643e-09,
+          "belief_change": 4.884771797450876e-05,
+          "inner_sweeps": 261
+        },
+        {
+          "pressure": 3.317489725514392,
+          "inner_overlap": 1.9898038717471766e-09,
+          "belief_change": 4.480574994171298e-05,
+          "inner_sweeps": 258
+        },
+        {
+          "pressure": 3.3174900945392007,
+          "inner_overlap": 1.997223661253831e-09,
+          "belief_change": 4.1252928354800725e-05,
+          "inner_sweeps": 255
+        },
+        {
+          "pressure": 3.3174903755537244,
+          "inner_overlap": 1.9977109735616475e-09,
+          "belief_change": 3.8527219802491575e-05,
+          "inner_sweeps": 252
+        },
+        {
+          "pressure": 3.3174905899224143,
+          "inner_overlap": 1.9924181112445483e-09,
+          "belief_change": 3.5885128999190994e-05,
+          "inner_sweeps": 249
+        },
+        {
+          "pressure": 3.3174907537127574,
+          "inner_overlap": 1.9822887119949438e-09,
+          "belief_change": 3.334652028097171e-05,
+          "inner_sweeps": 246
+        },
+        {
+          "pressure": 3.3174908790429,
+          "inner_overlap": 1.968137950237467e-09,
+          "belief_change": 3.0924575034929955e-05,
+          "inner_sweeps": 243
+        },
+        {
+          "pressure": 3.3174909750922073,
+          "inner_overlap": 1.9919670043496415e-09,
+          "belief_change": 2.862730632784495e-05,
+          "inner_sweeps": 239
+        },
+        {
+          "pressure": 3.3174910487701785,
+          "inner_overlap": 1.972032111785525e-09,
+          "belief_change": 2.6458763391959052e-05,
+          "inner_sweeps": 236
+        },
+        {
+          "pressure": 3.317491105383535,
+          "inner_overlap": 1.9907413073632583e-09,
+          "belief_change": 2.4419990595479814e-05,
+          "inner_sweeps": 232
+        },
+        {
+          "pressure": 3.3174911489073446,
+          "inner_overlap": 1.9663652145295096e-09,
+          "belief_change": 2.2509792662768543e-05,
+          "inner_sweeps": 229
+        },
+        {
+          "pressure": 3.3174911824344697,
+          "inner_overlap": 1.98143129361658e-09,
+          "belief_change": 2.085891850865511e-05,
+          "inner_sweeps": 225
+        },
+        {
+          "pressure": 3.3174912082796038,
+          "inner_overlap": 1.9961678240611093e-09,
+          "belief_change": 1.9343687471635352e-05,
+          "inner_sweeps": 221
+        },
+        {
+          "pressure": 3.317491228203947,
+          "inner_overlap": 1.9669537372915896e-09,
+          "belief_change": 1.79130854591739e-05,
+          "inner_sweeps": 218
+        },
+        {
+          "pressure": 3.317491243612686,
+          "inner_overlap": 1.9784405704240706e-09,
+          "belief_change": 1.656671640754462e-05,
+          "inner_sweeps": 214
+        },
+        {
+          "pressure": 3.3174912555314373,
+          "inner_overlap": 1.9902688833057636e-09,
+          "belief_change": 1.5303234017847878e-05,
+          "inner_sweeps": 210
+        },
+        {
+          "pressure": 3.3174912647378694,
+          "inner_overlap": 1.9581045000608936e-09,
+          "belief_change": 1.4120537620931535e-05,
+          "inner_sweeps": 207
+        },
+        {
+          "pressure": 3.317491271893757,
+          "inner_overlap": 1.9673446559030042e-09,
+          "belief_change": 1.3015978918681105e-05,
+          "inner_sweeps": 203
+        },
+        {
+          "pressure": 3.317491277450589,
+          "inner_overlap": 1.977497690798771e-09,
+          "belief_change": 1.1986517991660275e-05,
+          "inner_sweeps": 199
+        },
+        {
+          "pressure": 3.3174912817722975,
+          "inner_overlap": 1.98722033908356e-09,
+          "belief_change": 1.1028825158487566e-05,
+          "inner_sweeps": 195
+        },
+        {
+          "pressure": 3.3174912851396394,
+          "inner_overlap": 1.996983312082337e-09,
+          "belief_change": 1.0139398267456783e-05,
+          "inner_sweeps": 191
+        },
+        {
+          "pressure": 3.317491287738661,
+          "inner_overlap": 1.962190699282372e-09,
+          "belief_change": 9.314635784570884e-06,
+          "inner_sweeps": 188
+        },
+        {
+          "pressure": 3.317491289795175,
+          "inner_overlap": 1.970394366658636e-09,
+          "belief_change": 8.550913751630097e-06,
+          "inner_sweeps": 184
+        },
+        {
+          "pressure": 3.3174912914106267,
+          "inner_overlap": 1.9805537216167553e-09,
+          "belief_change": 7.844637540493537e-06,
+          "inner_sweeps": 180
+        },
+        {
+          "pressure": 3.3174912926844575,
+          "inner_overlap": 1.9908835613028064e-09,
+          "belief_change": 7.19225796433573e-06,
+          "inner_sweeps": 176
+        },
+        {
+          "pressure": 3.3174912936561256,
+          "inner_overlap": 1.956013901460229e-09,
+          "belief_change": 6.5903164377895555e-06,
+          "inner_sweeps": 173
+        },
+        {
+          "pressure": 3.317491294458959,
+          "inner_overlap": 1.9652728650302397e-09,
+          "belief_change": 6.035477917182099e-06,
+          "inner_sweeps": 169
+        },
+        {
+          "pressure": 3.317491295105384,
+          "inner_overlap": 1.977464433705956e-09,
+          "belief_change": 5.5245521069064e-06,
+          "inner_sweeps": 165
+        },
+        {
+          "pressure": 3.3174912956312204,
+          "inner_overlap": 1.9902329849117887e-09,
+          "belief_change": 5.054468015840517e-06,
+          "inner_sweeps": 161
+        },
+        {
+          "pressure": 3.317491296015719,
+          "inner_overlap": 1.9593522694758097e-09,
+          "belief_change": 4.62230635856152e-06,
+          "inner_sweeps": 158
+        },
+        {
+          "pressure": 3.317491296375467,
+          "inner_overlap": 1.9943388592419186e-09,
+          "belief_change": 4.2253040023494535e-06,
+          "inner_sweeps": 154
+        },
+        {
+          "pressure": 3.3174912966285577,
+          "inner_overlap": 1.980151162327702e-09,
+          "belief_change": 3.8608783505308264e-06,
+          "inner_sweeps": 151
+        },
+        {
+          "pressure": 3.3174912968358745,
+          "inner_overlap": 1.964728327506039e-09,
+          "belief_change": 3.526551399812001e-06,
+          "inner_sweeps": 148
+        },
+        {
+          "pressure": 3.3174912970087895,
+          "inner_overlap": 1.9508466970913516e-09,
+          "belief_change": 3.2200410326987186e-06,
+          "inner_sweeps": 145
+        },
+        {
+          "pressure": 3.3174912972178463,
+          "inner_overlap": 1.9929377412401425e-09,
+          "belief_change": 2.9391987875052023e-06,
+          "inner_sweeps": 141
+        },
+        {
+          "pressure": 3.3174912973480906,
+          "inner_overlap": 1.984295131568765e-09,
+          "belief_change": 2.6820380062921204e-06,
+          "inner_sweeps": 138
+        },
+        {
+          "pressure": 3.3174912974624142,
+          "inner_overlap": 1.974253694276442e-09,
+          "belief_change": 2.446637598140948e-06,
+          "inner_sweeps": 135
+        },
+        {
+          "pressure": 3.317491297566228,
+          "inner_overlap": 1.9662189352945125e-09,
+          "belief_change": 2.2312795864696886e-06,
+          "inner_sweeps": 132
+        },
+        {
+          "pressure": 3.317491297662592,
+          "inner_overlap": 1.9599805307849536e-09,
+          "belief_change": 2.0343475154961727e-06,
+          "inner_sweeps": 129
+        },
+        {
+          "pressure": 3.317491297754067,
+          "inner_overlap": 1.9555279057596647e-09,
+          "belief_change": 1.854341636386937e-06,
+          "inner_sweeps": 126
+        },
+        {
+          "pressure": 3.3174912978426985,
+          "inner_overlap": 1.9529734885480964e-09,
+          "belief_change": 1.68987296330796e-06,
+          "inner_sweeps": 123
+        },
+        {
+          "pressure": 3.3174912979301787,
+          "inner_overlap": 1.9524487699011775e-09,
+          "belief_change": 1.5396569127942944e-06,
+          "inner_sweeps": 120
+        },
+        {
+          "pressure": 3.3174912980179148,
+          "inner_overlap": 1.977797927169641e-09,
+          "belief_change": 1.4025068690310623e-06,
+          "inner_sweeps": 117
+        },
+        {
+          "pressure": 3.317491298014094,
+          "inner_overlap": 1.937662327710603e-09,
+          "belief_change": 1.2773511856583548e-06,
+          "inner_sweeps": 115
+        },
+        {
+          "pressure": 3.3174912980995144,
+          "inner_overlap": 1.9752335581509396e-09,
+          "belief_change": 1.1630830848003879e-06,
+          "inner_sweeps": 112
+        },
+        {
+          "pressure": 3.3174912980925084,
+          "inner_overlap": 1.947894986949469e-09,
+          "belief_change": 1.0589304498231491e-06,
+          "inner_sweeps": 110
+        },
+        {
+          "pressure": 3.317491298082544,
+          "inner_overlap": 1.9191939040813855e-09,
+          "belief_change": 9.639227038274172e-07,
+          "inner_sweeps": 108
+        },
+        {
+          "pressure": 3.3174912981691413,
+          "inner_overlap": 1.985830073382174e-09,
+          "belief_change": 8.782816973601357e-07,
+          "inner_sweeps": 105
+        },
+        {
+          "pressure": 3.317491298160137,
+          "inner_overlap": 1.972231942835394e-09,
+          "belief_change": 8.00292849323027e-07,
+          "inner_sweeps": 103
+        },
+        {
+          "pressure": 3.3174912981486644,
+          "inner_overlap": 1.95752406810419e-09,
+          "belief_change": 7.290672381507154e-07,
+          "inner_sweeps": 101
+        },
+        {
+          "pressure": 3.317491298137355,
+          "inner_overlap": 1.9489478663050804e-09,
+          "belief_change": 6.64104799466736e-07,
+          "inner_sweeps": 99
+        },
+        {
+          "pressure": 3.317491298126173,
+          "inner_overlap": 1.940985077536022e-09,
+          "belief_change": 6.048693324496007e-07,
+          "inner_sweeps": 97
+        },
+        {
+          "pressure": 3.3174912981151543,
+          "inner_overlap": 1.9336457007420113e-09,
+          "belief_change": 5.50866489397924e-07,
+          "inner_sweeps": 95
+        },
+        {
+          "pressure": 3.317491298104323,
+          "inner_overlap": 1.9269819497210967e-09,
+          "belief_change": 5.016429044341308e-07,
+          "inner_sweeps": 93
+        },
+        {
+          "pressure": 3.3174912980937705,
+          "inner_overlap": 1.9245707425678024e-09,
+          "belief_change": 4.5678313756748713e-07,
+          "inner_sweeps": 91
+        },
+        {
+          "pressure": 3.3174912980834765,
+          "inner_overlap": 1.925933977320012e-09,
+          "belief_change": 4.159066701091971e-07,
+          "inner_sweeps": 89
+        },
+        {
+          "pressure": 3.3174912980735503,
+          "inner_overlap": 1.9280440261988952e-09,
+          "belief_change": 3.786651382077483e-07,
+          "inner_sweeps": 87
+        },
+        {
+          "pressure": 3.3174912980639935,
+          "inner_overlap": 1.9309560843435887e-09,
+          "belief_change": 3.447397665474876e-07,
+          "inner_sweeps": 85
+        },
+        {
+          "pressure": 3.3174912980547653,
+          "inner_overlap": 1.9347289647933254e-09,
+          "belief_change": 3.1383897052371643e-07,
+          "inner_sweeps": 83
+        },
+        {
+          "pressure": 3.3174912980459528,
+          "inner_overlap": 1.939421944417232e-09,
+          "belief_change": 2.8569616382229474e-07,
+          "inner_sweeps": 81
+        },
+        {
+          "pressure": 3.3174912980375257,
+          "inner_overlap": 1.945097893676583e-09,
+          "belief_change": 2.600676970430891e-07,
+          "inner_sweeps": 79
+        },
+        {
+          "pressure": 3.317491298029518,
+          "inner_overlap": 1.9518240790483907e-09,
+          "belief_change": 2.3673097167477774e-07,
+          "inner_sweeps": 77
+        },
+        {
+          "pressure": 3.3174912980219293,
+          "inner_overlap": 1.959672273717475e-09,
+          "belief_change": 2.1548269075924903e-07,
+          "inner_sweeps": 75
+        },
+        {
+          "pressure": 3.3174912980147475,
+          "inner_overlap": 1.968715280831753e-09,
+          "belief_change": 1.9613724164634364e-07,
+          "inner_sweeps": 73
+        },
+        {
+          "pressure": 3.317491298008038,
+          "inner_overlap": 1.9790354379028215e-09,
+          "belief_change": 1.7852521016751796e-07,
+          "inner_sweeps": 71
+        },
+        {
+          "pressure": 3.317491298001765,
+          "inner_overlap": 1.990724430914172e-09,
+          "belief_change": 1.6249201114551847e-07,
+          "inner_sweeps": 69
+        },
+        {
+          "pressure": 3.317491297900215,
+          "inner_overlap": 1.910207215482865e-09,
+          "belief_change": 1.4835059234714058e-07,
+          "inner_sweeps": 68
+        },
+        {
+          "pressure": 3.317491297890787,
+          "inner_overlap": 1.92421577689355e-09,
+          "belief_change": 1.352961880091493e-07,
+          "inner_sweeps": 66
+        },
+        {
+          "pressure": 3.3174912978857716,
+          "inner_overlap": 1.9446903062477555e-09,
+          "belief_change": 1.2348616977678067e-07,
+          "inner_sweeps": 64
+        },
+        {
+          "pressure": 3.3174912978813813,
+          "inner_overlap": 1.966992250983826e-09,
+          "belief_change": 1.1271588446864651e-07,
+          "inner_sweeps": 62
+        },
+        {
+          "pressure": 3.317491297877403,
+          "inner_overlap": 1.9912874299252233e-09,
+          "belief_change": 1.028901084342654e-07,
+          "inner_sweeps": 60
+        },
+        {
+          "pressure": 3.3174912977830635,
+          "inner_overlap": 1.9196592255838556e-09,
+          "belief_change": 9.406509707724386e-08,
+          "inner_sweeps": 59
+        },
+        {
+          "pressure": 3.3174912977749695,
+          "inner_overlap": 1.940981829789719e-09,
+          "belief_change": 8.576951983601742e-08,
+          "inner_sweeps": 57
+        },
+        {
+          "pressure": 3.3174912977722277,
+          "inner_overlap": 1.9821850635719024e-09,
+          "belief_change": 7.830013316414457e-08,
+          "inner_sweeps": 55
+        },
+        {
+          "pressure": 3.317491297684114,
+          "inner_overlap": 1.9233988696372353e-09,
+          "belief_change": 7.163684572291159e-08,
+          "inner_sweeps": 54
+        },
+        {
+          "pressure": 3.317491297676968,
+          "inner_overlap": 1.9631480115168232e-09,
+          "belief_change": 6.530279864346258e-08,
+          "inner_sweeps": 52
+        },
+        {
+          "pressure": 3.3174912975938318,
+          "inner_overlap": 1.907460195816048e-09,
+          "belief_change": 5.977323502402005e-08,
+          "inner_sweeps": 51
+        },
+        {
+          "pressure": 3.3174912975873223,
+          "inner_overlap": 1.9498630928250233e-09,
+          "belief_change": 5.4476012089592986e-08,
+          "inner_sweeps": 49
+        },
+        {
+          "pressure": 3.3174912975093322,
+          "inner_overlap": 1.8977323482105905e-09,
+          "belief_change": 4.989326036607561e-08,
+          "inner_sweeps": 48
+        },
+        {
+          "pressure": 3.3174912975034143,
+          "inner_overlap": 1.9430359927904546e-09,
+          "belief_change": 4.545769602085355e-08,
+          "inner_sweeps": 46
+        },
+        {
+          "pressure": 3.3174912975040014,
+          "inner_overlap": 1.9989077774842783e-09,
+          "belief_change": 4.1501513027570714e-08,
+          "inner_sweeps": 44
+        },
+        {
+          "pressure": 3.3174912974322393,
+          "inner_overlap": 1.95242301825296e-09,
+          "belief_change": 3.806023289601348e-08,
+          "inner_sweeps": 43
+        },
+        {
+          "pressure": 3.317491297357628,
+          "inner_overlap": 1.8999908706701728e-09,
+          "belief_change": 3.481303429615918e-08,
+          "inner_sweeps": 42
+        },
+        {
+          "pressure": 3.3174912973525004,
+          "inner_overlap": 1.951514811973362e-09,
+          "belief_change": 3.167838802324337e-08,
+          "inner_sweeps": 40
+        },
+        {
+          "pressure": 3.3174912972887842,
+          "inner_overlap": 1.911274624578801e-09,
+          "belief_change": 2.9079340321302964e-08,
+          "inner_sweeps": 39
+        },
+        {
+          "pressure": 3.317491297285356,
+          "inner_overlap": 1.9685981285427217e-09,
+          "belief_change": 2.6446053437192212e-08,
+          "inner_sweeps": 37
+        },
+        {
+          "pressure": 3.3174912972262813,
+          "inner_overlap": 1.933333751864583e-09,
+          "belief_change": 2.4300477067558983e-08,
+          "inner_sweeps": 36
+        },
+        {
+          "pressure": 3.317491297223948,
+          "inner_overlap": 1.9962789744029883e-09,
+          "belief_change": 2.2094000860180744e-08,
+          "inner_sweeps": 34
+        },
+        {
+          "pressure": 3.317491297169477,
+          "inner_overlap": 1.96663483942194e-09,
+          "belief_change": 2.0374951919503336e-08,
+          "inner_sweeps": 33
+        },
+        {
+          "pressure": 3.3174912971111414,
+          "inner_overlap": 1.928802770298159e-09,
+          "belief_change": 1.8714249555700784e-08,
+          "inner_sweeps": 32
+        }
+      ],
+      "entropy": 0.3195776003401578,
+      "exact_equation_overlap": 1.9730709869105345e-08,
+      "pressure_decreases": 1.0154987961641382e-10
+    }
+  ],
+  "cpu_s": 60.887535
+}

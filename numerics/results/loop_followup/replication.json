@@ -1,0 +1,141 @@
+{
+  "square": {
+    "even_single": {
+      "10": 36,
+      "8": 9,
+      "4": 1,
+      "6": 2
+    },
+    "ordered_intersections": {
+      "8": 9,
+      "10": 48
+    },
+    "ordered_identical": {
+      "8": 1,
+      "10": 0
+    },
+    "linked": {
+      "4": 1.0,
+      "6": 2.0,
+      "8": 4.5,
+      "10": 12.0
+    },
+    "L10_extra_straight": 20,
+    "curves": [
+      {
+        "order": 0,
+        "bulk_gap": 0.016096740502000495,
+        "marker": 0.016092057297268977,
+        "effective_increment": null
+      },
+      {
+        "order": 4,
+        "bulk_gap": 0.0037510614896548184,
+        "marker": 0.003898603702549072,
+        "effective_increment": 0.9876697411723125
+      },
+      {
+        "order": 6,
+        "bulk_gap": 0.0010075772646891135,
+        "marker": 0.0012446330306608764,
+        "effective_increment": 1.9347446198064953
+      },
+      {
+        "order": 8,
+        "bulk_gap": 0.00032170620844768766,
+        "marker": 0.0005491227306649232,
+        "effective_increment": 4.563243078273452
+      },
+      {
+        "order": 10,
+        "bulk_gap": 0.00011848515474652266,
+        "marker": 0.00029868032248928745,
+        "effective_increment": 14.788373760363122
+      }
+    ]
+  },
+  "cdl": [
+    {
+      "alpha": 0.1,
+      "trace_strand": 2.758075023296331,
+      "tail_norm_squared": 0.8010212782683899,
+      "marker": 0.46702127659574466,
+      "suppressed_weight_implied": 0.8128355025017896,
+      "closure_error": 8.881784197001252e-16,
+      "double_error": 0.0,
+      "trials": [
+        {
+          "prescription": "Fig11c undressed opened sectors",
+          "weight": 1.0,
+          "error": 0.4568368450806103,
+          "marker_difference": -0.010184431515134373
+        },
+        {
+          "prescription": "Eq11 one species S=5, L=1",
+          "weight": 0.18932872329016331,
+          "error": 0.7697688144729485,
+          "marker_difference": 0.3027475378772039
+        },
+        {
+          "prescription": "exact intensive CDL f, S=5",
+          "weight": 0.0062657003740587995,
+          "error": 0.9372338567062855,
+          "marker_difference": 0.4702125801105408
+        },
+        {
+          "prescription": "Eq11 one species S=9, L=1",
+          "weight": 0.1292893062796036,
+          "error": 0.8228635728518713,
+          "marker_difference": 0.3558422962561266
+        },
+        {
+          "prescription": "exact intensive CDL f, S=9",
+          "weight": 0.00010827927058717044,
+          "error": 0.9430409999547572,
+          "marker_difference": 0.47601972335901255
+        }
+      ]
+    },
+    {
+      "alpha": 0.4,
+      "trace_strand": 1.252885488923118,
+      "tail_norm_squared": 0.04249436329577775,
+      "marker": 0.15857142857142856,
+      "suppressed_weight_implied": 0.4491940227062728,
+      "closure_error": 0.0,
+      "double_error": 0.0,
+      "trials": [
+        {
+          "prescription": "Fig11c undressed opened sectors",
+          "weight": 1.0,
+          "error": 0.040770671827784405,
+          "marker_difference": -0.11780075674364415
+        },
+        {
+          "prescription": "Eq11 one species S=5, L=1",
+          "weight": 0.5188789108984346,
+          "error": 0.13947422939950113,
+          "marker_difference": -0.019097199171927426
+        },
+        {
+          "prescription": "exact intensive CDL f, S=5",
+          "weight": 0.3239239830106186,
+          "error": 0.19349473674624093,
+          "marker_difference": 0.03492330817481237
+        },
+        {
+          "prescription": "Eq11 one species S=9, L=1",
+          "weight": 0.4012369726410278,
+          "error": 0.17186549945462484,
+          "marker_difference": 0.013294070883196285
+        },
+        {
+          "prescription": "exact intensive CDL f, S=9",
+          "weight": 0.1314611984273715,
+          "error": 0.24801792493063268,
+          "marker_difference": 0.08944649635920413
+        }
+      ]
+    }
+  ]
+}

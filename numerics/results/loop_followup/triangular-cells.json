@@ -1,0 +1,128 @@
+[
+  {
+    "level": 1,
+    "beta": 3.0,
+    "cell": "(x-y) mod 3",
+    "seed": 150143,
+    "strength": 0.0,
+    "order": "forward",
+    "orbit_counts": [
+      1,
+      1,
+      1
+    ],
+    "one_cell_entropy": 0.29347026921664554,
+    "sweeps": 1,
+    "overlap": 1.8472604557118188e-09,
+    "converged": true,
+    "entropy": 0.2934702690594484,
+    "pressure": 3.2885086603993505,
+    "phase_distance": 0.0,
+    "cpu_s": 0.004132999999999998
+  },
+  {
+    "level": 1,
+    "beta": 3.0,
+    "cell": "(x-y) mod 3",
+    "seed": 150143,
+    "strength": 0.15,
+    "order": "forward",
+    "orbit_counts": [
+      1,
+      1,
+      1
+    ],
+    "one_cell_entropy": 0.29347026921664554,
+    "sweeps": 710,
+    "overlap": 1.6421346879554456e-08,
+    "converged": true,
+    "entropy": 0.3096954977360429,
+    "pressure": 3.309580756448921,
+    "phase_distance": 1.5551131309064934,
+    "cpu_s": 1.6126580000000001
+  },
+  {
+    "level": 1,
+    "beta": 3.0,
+    "cell": "(x-y) mod 3",
+    "seed": 150143,
+    "strength": 0.6,
+    "order": "reverse",
+    "orbit_counts": [
+      1,
+      1,
+      1
+    ],
+    "one_cell_entropy": 0.29347026921664554,
+    "sweeps": 691,
+    "overlap": 2.378327323316221e-08,
+    "converged": true,
+    "entropy": 0.30969543768590446,
+    "pressure": 3.309580721679424,
+    "phase_distance": 1.555113449650416,
+    "cpu_s": 1.4930530000000002
+  },
+  {
+    "level": 2,
+    "beta": 3.0,
+    "cell": "(x-y) mod 3",
+    "seed": 150143,
+    "strength": 0.0,
+    "order": "forward",
+    "orbit_counts": [
+      1,
+      1,
+      1
+    ],
+    "one_cell_entropy": 0.31957759669838737,
+    "sweeps": 1,
+    "overlap": 2.9357847172316605e-09,
+    "converged": true,
+    "entropy": 0.31957759665726826,
+    "pressure": 3.317491297849552,
+    "phase_distance": 0.0,
+    "cpu_s": 0.020724999999998772
+  },
+  {
+    "level": 2,
+    "beta": 3.0,
+    "cell": "(x-y) mod 3",
+    "seed": 150143,
+    "strength": 0.15,
+    "order": "forward",
+    "orbit_counts": [
+      1,
+      1,
+      1
+    ],
+    "one_cell_entropy": 0.31957759669838737,
+    "sweeps": 950,
+    "overlap": 0.0002889709022503255,
+    "converged": false,
+    "entropy": 0.32090440905959405,
+    "pressure": 3.3207601598459817,
+    "phase_distance": 1.4299123503063238,
+    "cpu_s": 12.291
+  },
+  {
+    "level": 2,
+    "beta": 3.0,
+    "cell": "(x-y) mod 3",
+    "seed": 150143,
+    "strength": 0.6,
+    "order": "reverse",
+    "orbit_counts": [
+      1,
+      1,
+      1
+    ],
+    "one_cell_entropy": 0.31957759669838737,
+    "sweeps": 950,
+    "overlap": 1.5164393410814021e-05,
+    "converged": false,
+    "entropy": 0.3209168193059784,
+    "pressure": 3.320805702172021,
+    "phase_distance": 1.4309370274059894,
+    "cpu_s": 12.3569
+  }
+]

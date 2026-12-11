@@ -1,0 +1,69 @@
+{
+  "accepted": "2d633d60",
+  "provider_calls": 0,
+  "new_API_cost_usd": 0,
+  "historical": {
+    "T14": "unresolved",
+    "T37": "unresolved",
+    "latest_locally_available_export_end": "2026-12-01",
+    "accepted_usage_supported_usd": 1.697597,
+    "accepted_max_with_reservations_usd": 1.872597
+  },
+  "libraries": {
+    "python": "3.12.7",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1"
+  },
+  "operations": {
+    "wide_reference": {
+      "wall": 41.83,
+      "user": 32.5,
+      "system": 1.32,
+      "exit": 0
+    },
+    "wide_windows": {
+      "wall": 14.08,
+      "user": 9.76,
+      "system": 0.52,
+      "exit": 0
+    },
+    "regression": {
+      "wall": 60.33,
+      "user": 45.19,
+      "system": 6.21,
+      "exit": 0,
+      "tests_passed": 528,
+      "warnings": [
+        "SciPy SLSQP clipped intermediate values to bounds in test_csd_accuracy"
+      ]
+    },
+    "final_figure_regeneration": {
+      "wall": 4.0,
+      "user": 2.76,
+      "system": 0.29,
+      "exit": 0
+    },
+    "final_verification": {
+      "wall": 2.43,
+      "user": 0.82,
+      "system": 0.57,
+      "exit": 0,
+      "positive_brackets_checked": 156,
+      "public_exact_panel": 18,
+      "signed_refusals": 4,
+      "accepted_release_digest_matches": 4
+    }
+  },
+  "supplemental_sources": {
+    "figure.py": "5f8fdd9f69e08e1cead2dfdca6b3c108857ec0379ece3c0e33b7879fb8ca5cdc",
+    "verify.py": "b515d28465bee0a0de48253ba6b6828eef314cbfc87c17046897c0890c74eeb4",
+    "wide_reference.py": "32f345da9b2aa2f7908aac728b9e96f483d0b49cba7d28aeb59c67e7727a1adf",
+    "wide_windows.py": "fec65269740a3b42b17380aac9b5274fc24f55fc6a0fbfe3d5186a6a3510fe6d"
+  },
+  "supplemental_outputs": {
+    "wide-reference.json": "1ab5a3db102476178ea517f5cf5656510b543cae21cfb2195b4a6bd908425e0e",
+    "wide-windows.json": "0bd96e441291b2a42795505f1c9fb8ecc9e1f02fedb8324d6d8edb471392b59d",
+    "collective-redundancy.png": "b61489f2add3e03fa9d26d1f176deeaac5ada57f728b5c2aa4c0d6408a73fe66",
+    "residual-sampling.png": "72c37e9ce2c1792135bc1652d05eda1420d2a822381141ae76ba521ba7b9852a"
+  }
+}

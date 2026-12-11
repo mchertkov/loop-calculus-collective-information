@@ -1,0 +1,11 @@
+{
+  "job": "general_interface",
+  "exit": 0,
+  "wall_seconds": 0.7179184170090593,
+  "cpu_seconds": 0.49542299999999995,
+  "peak_rss_bytes": 64045056,
+  "python": "3.12.7",
+  "platform": "macOS-26.7.3-x86_64-i386-64bit",
+  "threads": 1,
+  "sha256": "00db8f138758423f37b97005a24fa232fc66c71bbed6557bf1a73d67ca7cdef4"
+}

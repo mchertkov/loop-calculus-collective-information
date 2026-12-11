@@ -1,0 +1,51 @@
+{
+ "parent": "8b26a86d",
+ "sources": {
+  "scripts/information_refinement/refine.py": "60141d666eb9aa1981301a1a45a08ef338f7ea92b5835d6369abd2ae5cf766a2",
+  "scripts/information_refinement/adaptive_windows.py": "35fe2039f77c732e087fe44c65c3dd1eaa976755a71998b78ab42afc68469160",
+  "scripts/information_refinement/response.py": "1c7cb0a590f5ea8fe8bb417bd2451520464e3b67391f0c65f78573fe2b31c401",
+  "scripts/information_refinement/common_refine.py": "75338368611a9a8c469164a495ff071cf724dfb66fe5362e33b173b7af8343e0",
+  "scripts/information_refinement/evaluate.py": "84742442afbd02b26a156eacf7999c3965e0898198c9c9b9b7b46b572a287598"
+ },
+ "parents": [
+  [
+   16,
+   129500433,
+   "regular",
+   1.1
+  ],
+  [
+   16,
+   534657218,
+   "irregular",
+   1.1
+  ],
+  [
+   20,
+   880100976,
+   "regular",
+   1.1
+  ],
+  [
+   20,
+   1016551392,
+   "irregular",
+   1.1
+  ]
+ ],
+ "scales": [
+  0.001,
+  1.75
+ ],
+ "tolerance": 0.001,
+ "methods": [
+  "variable8",
+  "portfolio",
+  "MPS8-4",
+  "MPS8-6",
+  "MPS8-8",
+  "MPS8-full"
+ ],
+ "endpoint": "Casewise physical MI absolute error <= .001, complete CPU and failures. Four independent parents; two settings per parent.",
+ "conditions": "Use every prediction, including refusals. Evaluate accepted physical exact cut after sealing all outputs. No claims of population generality."
+}

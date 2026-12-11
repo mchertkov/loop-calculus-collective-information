@@ -1,0 +1,11 @@
+{
+  "job": "cdl",
+  "exit": 0,
+  "wall_seconds": 0.520127166993916,
+  "cpu_seconds": 0.45149799999999995,
+  "peak_rss_bytes": 63373312,
+  "python": "3.12.7",
+  "platform": "macOS-26.7.3-x86_64-i386-64bit",
+  "threads": 1,
+  "sha256": "27269471d21b786385bd0121eb57495ac71a35824c17892b80983e0db0875693"
+}

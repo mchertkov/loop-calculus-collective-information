@@ -1,0 +1,186 @@
+[
+  {
+    "geometry": "regular",
+    "queries": 1,
+    "method": "free7",
+    "wall_per_query_s": 0.4033389590003935,
+    "kernel_s": [
+      0.048431999999999975
+    ],
+    "bytes": 62931
+  },
+  {
+    "geometry": "regular",
+    "queries": 1,
+    "method": "batch7",
+    "wall_per_query_s": 0.39333479199922294,
+    "kernel_s": [
+      0.08446300000000001
+    ],
+    "bytes": 62848
+  },
+  {
+    "geometry": "regular",
+    "queries": 1,
+    "method": "joint",
+    "wall_per_query_s": 0.4203656250001586,
+    "kernel_s": [
+      0.05870399999999998
+    ],
+    "bytes": 62853
+  },
+  {
+    "geometry": "regular",
+    "queries": 1,
+    "method": "coarse_mps8",
+    "wall_per_query_s": 0.5329141250003886,
+    "kernel_s": [
+      0.21041699999999997
+    ],
+    "bytes": 62925
+  },
+  {
+    "geometry": "regular",
+    "queries": 4,
+    "method": "free7",
+    "wall_per_query_s": 0.26056578125007945,
+    "kernel_s": [
+      0.08280000000000004,
+      0.04986299999999999,
+      0.05111399999999999,
+      0.048543
+    ],
+    "bytes": 251587
+  },
+  {
+    "geometry": "regular",
+    "queries": 4,
+    "method": "batch7",
+    "wall_per_query_s": 0.16410922925001614,
+    "kernel_s": [
+      0.08401999999999998,
+      0.08187499999999998,
+      0.081708,
+      0.08131199999999994
+    ],
+    "bytes": 251468
+  },
+  {
+    "geometry": "regular",
+    "queries": 4,
+    "method": "joint",
+    "wall_per_query_s": 0.13750591674988755,
+    "kernel_s": [
+      0.057344000000000006,
+      0.05551099999999998,
+      0.058143999999999973,
+      0.055701
+    ],
+    "bytes": 251460
+  },
+  {
+    "geometry": "regular",
+    "queries": 4,
+    "method": "coarse_mps8",
+    "wall_per_query_s": 0.25009022924996316,
+    "kernel_s": [
+      0.19533,
+      0.16028600000000004,
+      0.16013200000000005,
+      0.15974
+    ],
+    "bytes": 251461
+  },
+  {
+    "geometry": "irregular",
+    "queries": 1,
+    "method": "free7",
+    "wall_per_query_s": 0.36447516699990956,
+    "kernel_s": [
+      0.057842000000000005
+    ],
+    "bytes": 62899
+  },
+  {
+    "geometry": "irregular",
+    "queries": 1,
+    "method": "batch7",
+    "wall_per_query_s": 0.41687720800018724,
+    "kernel_s": [
+      0.110738
+    ],
+    "bytes": 62861
+  },
+  {
+    "geometry": "irregular",
+    "queries": 1,
+    "method": "joint",
+    "wall_per_query_s": 0.3662062089997562,
+    "kernel_s": [
+      0.05999099999999996
+    ],
+    "bytes": 62844
+  },
+  {
+    "geometry": "irregular",
+    "queries": 1,
+    "method": "coarse_mps8",
+    "wall_per_query_s": 0.5088428750004823,
+    "kernel_s": [
+      0.19875199999999998
+    ],
+    "bytes": 62842
+  },
+  {
+    "geometry": "irregular",
+    "queries": 4,
+    "method": "free7",
+    "wall_per_query_s": 0.1378207499999462,
+    "kernel_s": [
+      0.05996299999999999,
+      0.05731599999999998,
+      0.057777999999999996,
+      0.055925
+    ],
+    "bytes": 251625
+  },
+  {
+    "geometry": "irregular",
+    "queries": 4,
+    "method": "batch7",
+    "wall_per_query_s": 0.18884684375007055,
+    "kernel_s": [
+      0.11157300000000003,
+      0.10806700000000002,
+      0.10603599999999996,
+      0.10699700000000001
+    ],
+    "bytes": 251508
+  },
+  {
+    "geometry": "irregular",
+    "queries": 4,
+    "method": "joint",
+    "wall_per_query_s": 0.13991832299984708,
+    "kernel_s": [
+      0.060834,
+      0.05914799999999998,
+      0.059282999999999975,
+      0.059182999999999986
+    ],
+    "bytes": 251483
+  },
+  {
+    "geometry": "irregular",
+    "queries": 4,
+    "method": "coarse_mps8",
+    "wall_per_query_s": 0.2561725519999527,
+    "kernel_s": [
+      0.202162,
+      0.16966500000000007,
+      0.168725,
+      0.16863799999999995
+    ],
+    "bytes": 251388
+  }
+]

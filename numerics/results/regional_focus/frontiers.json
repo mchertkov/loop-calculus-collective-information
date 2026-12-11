@@ -1,0 +1,143 @@
+[
+  {
+    "case": "130111-32-irregular",
+    "T3_fastest": "joint",
+    "seconds": 0.059089999999997644,
+    "normalized_error_frontier": [
+      "rect3",
+      "rect5",
+      "rect7",
+      "joint"
+    ]
+  },
+  {
+    "case": "130111-32-regular",
+    "T3_fastest": "rect7",
+    "seconds": 0.046496000000004756,
+    "normalized_error_frontier": [
+      "rect3",
+      "rect5",
+      "rect7",
+      "joint"
+    ]
+  },
+  {
+    "case": "130111-64-irregular",
+    "T3_fastest": "joint",
+    "seconds": 1.8087240000000122,
+    "normalized_error_frontier": [
+      "rect3",
+      "rect5",
+      "rect7",
+      "joint",
+      "rank2",
+      "rank4"
+    ]
+  },
+  {
+    "case": "130111-64-regular",
+    "T3_fastest": "rect7",
+    "seconds": 0.26724999999999,
+    "normalized_error_frontier": [
+      "rect3",
+      "rect5",
+      "rect7",
+      "window7",
+      "joint"
+    ]
+  },
+  {
+    "case": "130112-32-irregular",
+    "T3_fastest": "joint",
+    "seconds": 0.059275999999997,
+    "normalized_error_frontier": [
+      "rect3",
+      "rect5",
+      "rect7",
+      "joint"
+    ]
+  },
+  {
+    "case": "130112-32-regular",
+    "T3_fastest": "rect7",
+    "seconds": 0.04698799999999892,
+    "normalized_error_frontier": [
+      "rect3",
+      "rect5",
+      "rect7",
+      "joint"
+    ]
+  },
+  {
+    "case": "130112-64-irregular",
+    "T3_fastest": "joint",
+    "seconds": 1.905920000000009,
+    "normalized_error_frontier": [
+      "rect3",
+      "rect5",
+      "rect7",
+      "joint",
+      "rank2",
+      "rank4"
+    ]
+  },
+  {
+    "case": "130112-64-regular",
+    "T3_fastest": "rect7",
+    "seconds": 0.26744500000000926,
+    "normalized_error_frontier": [
+      "rect3",
+      "rect5",
+      "rect7",
+      "window7",
+      "joint"
+    ]
+  },
+  {
+    "case": "130113-32-irregular",
+    "T3_fastest": "joint",
+    "seconds": 0.058157999999991716,
+    "normalized_error_frontier": [
+      "rect3",
+      "rect5",
+      "rect7",
+      "joint"
+    ]
+  },
+  {
+    "case": "130113-32-regular",
+    "T3_fastest": "rect7",
+    "seconds": 0.045785999999992555,
+    "normalized_error_frontier": [
+      "rect3",
+      "rect5",
+      "rect7",
+      "joint"
+    ]
+  },
+  {
+    "case": "130113-64-irregular",
+    "T3_fastest": "joint",
+    "seconds": 1.7861079999999845,
+    "normalized_error_frontier": [
+      "rect3",
+      "rect5",
+      "rect7",
+      "joint",
+      "rank2",
+      "rank4"
+    ]
+  },
+  {
+    "case": "130113-64-regular",
+    "T3_fastest": "rect7",
+    "seconds": 0.2641610000000014,
+    "normalized_error_frontier": [
+      "rect3",
+      "rect5",
+      "rect7",
+      "window7",
+      "joint"
+    ]
+  }
+]

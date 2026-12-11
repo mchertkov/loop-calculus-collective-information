@@ -1,0 +1,18 @@
+{
+  "32": {
+    "threshold": 0.07839269559848151,
+    "low": "rect7",
+    "high": "joint",
+    "calibration_misses": 0,
+    "calibration_seconds": 0.33662399999999637,
+    "policies_tested": 217
+  },
+  "64": {
+    "threshold": 0.09660278847761553,
+    "low": "rect7",
+    "high": "joint",
+    "calibration_misses": 0,
+    "calibration_seconds": 6.237773999999991,
+    "policies_tested": 217
+  }
+}

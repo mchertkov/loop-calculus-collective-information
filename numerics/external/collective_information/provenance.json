@@ -1,0 +1,18 @@
+{
+  "origin": "Independent user-supplied public exploratory calculations, attached December 9, 2026. Original member bytes retained.",
+  "archive_name": "ACADI_two_layer_GBP_controls (1).zip",
+  "archive_sha256": "755cc9b9f6d62d344e13f2b7aaba7e5fa3bc0b737a82c18a37ce39dfd8c046cc",
+  "members": {
+    "acadi_two_layer_gbp/README.md": "85d324c50f2a9dc89a92466a2e5b3a7a33e95d6d49040a98bc5741cda5622c9f",
+    "acadi_two_layer_gbp/two_layer.py": "90b8a704fbef68769630322141daf2d9cd083ece2bb7bdcd93b1d9eb7bfbc247",
+    "acadi_two_layer_gbp/finite.py": "9cb6eb18079cb6efa1d0b2eb6bff177128f42187282b5def8f598e7dc66ce948",
+    "acadi_two_layer_gbp/checker.py": "f984fedac237cf2f1262e5d62dcb35778f1600378142b05a574d50e6d841beb2",
+    "acadi_two_layer_gbp/dual.py": "f4b77788fa2b0d0cc9247d2966a3209efdb5052259be7e4d78ce114d51e774eb",
+    "acadi_two_layer_gbp/checks.py": "c9f39934726cd7e099b9ad247efd96ca043e0cd1fce62ee8fa74b94c07ee0f70",
+    "acadi_two_layer_gbp/bulk_results.json": "2a70bfe3246fb7765a6e5e0afab1e58f1815c21290d622efbdc36bcbb116b124",
+    "acadi_two_layer_gbp/finite_results.json": "fc74f8f8d4f4bb6c62434c7a79f4aaf251db7cfbb69e61a1c11811821939cda0",
+    "acadi_two_layer_gbp/checker_results.json": "b458e449514a49a042da7a63042d4f80900f5544ce2c4a5fa0888560eaa4b77b",
+    "acadi_two_layer_gbp/dual_results.json": "9611c06483b59177423a06ecd673769c90622d23afd7a0659a76c67b530d54a5",
+    "acadi_two_layer_gbp/extended.json": "d449e810d779c0945ba3bcfef7076b3a8a38d1bb120561e2a7b671ef28823ff2"
+  }
+}

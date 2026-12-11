@@ -1,0 +1,1 @@
+{"case":"III-8-irregular-0-012","complete_cpu_s":1.0411100000000104,"complete_wall_s":1.538973749964498,"digest":"eb17dc26a7f3cebb136fc8e7c1f78105f231ed2f99525b331a9f16b5fa3ddbe4","meter":{"cpu_s":1.006065,"exit":0,"peak_MiB":60.03125,"status":"ok","stderr":"","wall_s":1.532920291996561},"pool":"reference","status":"ok"}
